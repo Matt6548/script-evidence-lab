@@ -27,7 +27,13 @@ Help researchers, educators, students, and interested members of the public expl
 5. An educational area and controlled scientific contributions.
 6. A versioned evaluation suite and auditable knowledge-base updates.
 
-## Research Preview V3
+## Research Preview V4 · internal review
+
+[Open the review guide](docs/v4/README.md) · [Museum comparison](docs/v4/stela.jpg) · [Control results](docs/v4/methods.jpg) · [Manifest](docs/v4/manifest.json) · [Test output](docs/v4/results.txt)
+
+After installing the pinned dependencies, run `python -m preview.export review.zip`, then `python -S checks/verify_export.py review.zip`. Extract the entire archive and open **index.html**, **ru.html** or **uz.html**. The export needs no account, migration or worker. It presents the fixed Mentuwoser comparison, public-source examples and the frozen V3 tests. All three scientific screens remain HOLD. No hosting or public launch is approved.
+
+## Previous Research Preview V3
 
 [Start the guided demo](docs/v3/README.md) · [Watch the browser recording](docs/v3/tour.mp4) · [View screenshots](docs/v3/evidence.jpg)
 

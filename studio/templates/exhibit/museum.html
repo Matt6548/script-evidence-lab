@@ -1,0 +1,63 @@
+{% extends "exhibit/base.html" %}
+{% block main %}
+<div class="casebar"><a class="sup" href="{{ base }}">← {{ x.home }}</a><span>{{ x.saved }}</span></div>
+<div class="heading"><div><h1>{{ x.stela }}</h1><span>{{ x.metdate }}</span></div><a href="#provenance">{{ x.sourcehead }} ↓</a></div>
+<p id="photo-status" data-error="{{ x.error }}" role="status">{{ x.loading }}</p>
+<div class="grid stela" hidden data-image="{{ met.sha256 }}" data-xywh="{{ met.xywh|join:',' }}">
+<section class="inspect">
+  <div class="between"><span class="sup">{{ x.map }}</span><code>The Met · 12.184</code></div>
+  <canvas id="strip" width="1240" height="520" role="img" aria-label="{{ x.map }}"></canvas>
+  <div class="quick" role="group" aria-label="{{ x.compareDetail }}">{% for c in met.candidates %}<button aria-pressed="false">{{ c.id|upper }}</button>{% endfor %}</div>
+  <div class="duo pair">
+    <figure><figcaption><b class="tag">A1</b> {{ x.query }}</figcaption><div><canvas id="sample" width="500" height="400" role="img" aria-label="{{ x.query }} A1"></canvas></div></figure>
+    <figure><figcaption><b class="tag compare" id="name"></b> {{ x.match }}</figcaption><div><canvas id="detail" width="500" height="400" role="img" aria-label="{{ x.match }}"></canvas></div></figure>
+  </div>
+  <div class="between controls">
+    <label>{{ x.zoom }} <input id="scale" type="range" min="1" max="2.5" step="0.1" value="1"></label>
+    <label><input id="mono" type="checkbox"> {{ x.gray }}</label>
+    <label id="rotation" hidden><input id="aligned" type="checkbox" checked> {{ x.rotate }} · 90° ↺</label>
+  </div>
+  <p class="small">{{ x.viewnote }}</p>
+  <details class="full"><summary>{{ x.whole }}</summary><canvas id="full" width="1047" height="2000" role="img" aria-label="{{ x.stela }}"></canvas></details>
+</section>
+<section class="panel reader">
+  <div class="sup">A1 &nbsp; / &nbsp; {{ x.score }}</div>
+  <h2>{{ x.compareDetail }}</h2><p>{{ x.select3 }}</p>
+  <div class="options" role="group" aria-label="{{ x.compareDetail }}">
+    {% for c in met.candidates %}
+    <button data-xywh="{{ c.xywh|join:',' }}" data-id="{{ c.id|upper }}" data-turn="{{ c.ccw }}" aria-pressed="false" aria-controls="info-{{ c.id }}">
+      <canvas width="96" height="100" aria-hidden="true"></canvas><b>{{ c.id|upper }}</b>
+      <span>{% if c.ccw %}{{ x.counter }} · 90° ↺{% else %}0°{% endif %}</span><code>{{ c.context|floatformat:"4u" }}</code>
+    </button>
+    {% endfor %}
+  </div>
+  <div aria-live="polite">
+    {% for c in met.candidates %}
+    <div id="info-{{ c.id }}" class="explanation" hidden>
+      <p>{% if c.id == "a3" %}{{ x.a3 }}{% elif c.id == "a2" %}{{ x.a2 }}{% else %}{{ x.b1 }}{% endif %}</p>
+      <dl>{% for k,v in c.items %}{% if k == "context" or k == "gradient" or k == "surround" or k == "pixel" %}
+      <div><dt>{% if k == "context" %}{{ x.score }}{% elif k == "gradient" %}{{ x.gradient }}{% elif k == "pixel" %}{{ x.pixelscore }}{% else %}{{ x.surround }}{% endif %}</dt><dd><code>{{ v|floatformat:"8u" }}</code></dd></div>
+      {% endif %}{% endfor %}</dl>
+    </div>{% endfor %}
+  </div>
+  <p class="small">{{ x.notprob }}</p>
+</section></div>
+<div class="interpret"><div><div class="kicker">{{ x.argument }}</div>
+<h2>{{ x.possible }}</h2><p>{{ x.ankh }}</p></div><a class="btn" href="{{ base }}methods/">{{ x.bench }} →</a></div>
+<div class="grid" id="provenance">
+<section class="panel source"><div class="sup">{{ x.sources }} · 544320</div>
+<h2>The Met · 12.184</h2><p>{{ x.metcredit }}</p>
+<p>The Metropolitan Museum of Art, New York · Gift of Edward S. Harkness, 1912 · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></p>
+<p><a href="https://www.metmuseum.org/art/collection/search/544320">{{ x.open }} →</a></p>
+<a href="https://www.metmuseum.org/art/collection/search/548476">{{ x.other }} · 548476 →</a>
+</section>
+<section class="panel source"><div class="sup">VERITAS · {{ record.pin|slice:":8" }}</div>
+<h2>{{ x.method }}</h2><p>{{ x.procedure }}</p>
+<a href="{{ report_url }}results/met-544320.json">veritas.stela.context · 3.0 →</a>
+<details><summary>{{ x.dimensions }}</summary>
+<p><code>WebP 1047 × 2000 · SHA-256 {{ met.sha256 }}</code></p>
+<code>A1 #xywh=pixel:{{ met.xywh|join:',' }}</code><br>
+{% for c in met.candidates %}<code>{{ c.id|upper }} #xywh=pixel:{{ c.xywh|join:',' }}</code><br>{% endfor %}
+<p><code>VERITAS {{ record.pin }}</code></p></details>
+</section></div>
+{% endblock %}

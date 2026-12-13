@@ -1,0 +1,147 @@
+ASTRA | Linux x86_64 | 13 December 2026
+Source and test tree 3a6ecc4b854487058ea224bc347ece876f8b9d24
+Selected command output. Timings vary. Application event logs omitted.
+Python 3.12.16
+zlib 1.3.2
+
+$ python -m preview.audit
+11 context scores, max absolute discrepancy 6E-9
+Text {'tfidf': {'hits': 71, 'n': 120, 'answered': 112, 'wrong': 42, 'only': 18}, 'unigram': {'hits': 80, 'n': 120, 'only': 27}, 'majority': {'hits': 60, 'n': 120}, 'combined': {'hits': 42, 'n': 120, 'answered': 100, 'wrong': 62, 'only': 4}, 'forward': {'hits': 40, 'n': 120, 'only': 2}, 'frequency': {'hits': 19, 'n': 120}, 'shuffle': 33}
+Geometry {'fixed': {'hits': 16, 'n': 64}, 'pixels': {'hits': 64, 'n': 64}, 'posthoc': {'paired': 56, 'permuted': 0}, 'gradient': {'hits': 64, 'n': 64, 'answered': 64, 'wrong': 0}, 'negative': 6}
+HOLD × 3 · projection SHA-256 d985ad4d31dba65b48a44784f20684691f2b506acbf9169896f9f6900af6f00f
+
+$ python -m preview.worker
+km-r0-c29 candidates
+km-r0-c11 candidates
+km-r0-c22 candidates
+ISic000503 candidates
+ISic000545 insufficient_evidence
+
+$ python manage.py check
+System check identified no issues (0 silenced).
+
+$ LAB_MODE=visitor python manage.py check
+System check identified no issues (0 silenced).
+
+$ python manage.py makemigrations --check --dry-run
+No changes detected
+
+$ ruff check .
+All checks passed!
+
+$ ruff format --check .
+42 files already formatted
+
+$ python manage.py test (fresh checkout, summary)
+----------------------------------------------------------------------
+Ran 45 tests in 13.523s
+
+OK
+Destroying test database for alias 'default'...
+Found 45 test(s).
+System check identified no issues (0 silenced).
+
+$ CHROMIUM=/tmp/chromium python manage.py test checks.browser (summary)
+----------------------------------------------------------------------
+Ran 4 tests in 30.921s
+
+OK
+Destroying test database for alias 'default'...
+Found 4 test(s).
+System check identified no issues (0 silenced).
+
+$ python -m preview.export Script-Evidence-Lab-V4.zip
+42 pages · 1178970 bytes · SHA-256 0555e699f9c9a117c51774ec74773de95841bb0b1bc4f40f1c4ebd14fbc0e0bb
+
+$ python -S checks/verify_export.py Script-Evidence-Lab-V4.zip
+51 payloads + reviewed manifest OK
+ZIP SHA-256 0555e699f9c9a117c51774ec74773de95841bb0b1bc4f40f1c4ebd14fbc0e0bb
+
+$ python checks/visit.py
+Chromium 143.0.7499.0 108 layouts, guest routes, no cookies, failed asset check OK
+
+$ python -m checks.preview_v4 Script-Evidence-Lab-V4.zip
+Chromium 143.0.7499.0
+visitor: 36 layouts, no unexpected requests, browser errors or cookies
+file: 168 layouts, no unexpected requests, browser errors or cookies
+http: 42 layouts, no unexpected requests, browser errors or cookies
+
+$ python -m checks.accessibility Script-Evidence-Lab-V4.zip /tmp/access4/node_modules/axe-core/axe.min.js
+axe-core 4.14.1 84 scans
+Manual checks {}
+No automated violations reported
+
+QALQON #15 | same scripts via git show and python -B - (summaries)
+----------------------------------------------------------------------
+Ran 10 tests in 0.089s
+
+OK
+----------------------------------------------------------------------
+Ran 7 tests in 0.469s
+
+OK
+
+VERITAS corrected producer + unchanged QALQON #11
+----------------------------------------------------------------------
+Ran 29 tests in 0.710s
+
+OK
+data/kmnist/index.jsonl: OK
+data/kmnist/test.jsonl: OK
+data/sicily/gap.jsonl: OK
+data/sicily/index.jsonl: OK
+data/sicily/test.jsonl: OK
+results/controls.jsonl: OK
+results/gaps.jsonl: OK
+results/summary.json: OK
+results/trials.jsonl: OK
+
+VERITAS #13 | from the pinned preview directory
+----------------------------------------------------------------------
+Ran 13 tests in 0.291s
+
+OK
+PLAN.md: OK
+regions.json: OK
+assets/edh.jsonl: OK
+assets/grayscale.json: OK
+assets/museum.json: OK
+assets/selection.json: OK
+results/geometry.jsonl: OK
+results/met-544320.json: OK
+results/stela.jsonl: OK
+results/summary.json: OK
+results/text.jsonl: OK
+
+VERITAS #16 | from recorded measurements, separate from static preview
+----------------------------------------------------------------------
+Ran 12 tests in 2.225s
+
+OK
+PROTOCOL.md: OK
+README.md: OK
+RIGHTS.md: OK
+brief.py: OK
+check_visitor.py: OK
+cohort.py: OK
+diagnostics.py: OK
+measure.py: OK
+projection.py: OK
+report.py: OK
+test_v4.py: OK
+aggregate.json: OK
+revisions.json: OK
+inputs/edh.jsonl: OK
+inputs/photos.json: OK
+inputs/selection.json: OK
+results/diagnostics.json: OK
+results/summary.json: OK
+results/text.jsonl: OK
+results/visual.jsonl: OK
+d6e443a7891439bfb19c82b91b3f34606c0678f5df46077491c9abca916850dc  aggregate.json
+/visit/ru/museum/ GET 200, POST 405
+/visit/ru/methods/ GET 200, POST 405
+/visit/en/museum/ GET 200, POST 405
+/visit/en/methods/ GET 200, POST 405
+/visit/uz/museum/ GET 200, POST 405
+/visit/uz/methods/ GET 200, POST 405

@@ -1,0 +1,237 @@
+{
+  "comparison_revision": "6d942c2bd601cb127089aed2379b3b4fc54e8d56",
+  "files": {
+    "collection/544320.webp.js": {
+      "bytes": 1015180,
+      "sha256": "f85ad6ef63c2d4a0aa14343699889ca243d0dce97e0f0a86ba299b4cd80c5d4e"
+    },
+    "en-ISic000503-sources.html": {
+      "bytes": 4512,
+      "sha256": "abaa387c879ce208df3089479bba67851c56387aa6e47814f634cd25522e112a"
+    },
+    "en-ISic000503.html": {
+      "bytes": 4507,
+      "sha256": "debaa9b6b2d87466b81b1c7ba914c92bcd9fa264bbbff273c83515afa6b4efda"
+    },
+    "en-ISic000545-sources.html": {
+      "bytes": 4541,
+      "sha256": "5fd1581c615c50aaa620ba77ddc75d3bb391f2cc648512a9dd2aea331e9ac39e"
+    },
+    "en-ISic000545.html": {
+      "bytes": 3632,
+      "sha256": "158fda2af46b7eebb775520aa814ee1f3ac356f8eb7b6bac0108964a51d88b20"
+    },
+    "en-academy.html": {
+      "bytes": 2326,
+      "sha256": "95e64d3c807d67c29aa9046207a8e1ed2e0677205038b9dbb4a5a7d7e71e18e7"
+    },
+    "en-km-r0-c11-sources.html": {
+      "bytes": 4928,
+      "sha256": "1c3a45c37961b6a13b3c79a08be6c155f85f129857302ccd52bf2834f1b93bc2"
+    },
+    "en-km-r0-c11.html": {
+      "bytes": 5889,
+      "sha256": "5e0a50f8d6889fcbd7115c6a03856f4392786c7a63144b100bcf9ed9adf53f24"
+    },
+    "en-km-r0-c22-sources.html": {
+      "bytes": 4928,
+      "sha256": "b4f44b8eadddcdaae2cfcbb3b240abc99657b000e073c3fb63bf4fcb9a68d6c3"
+    },
+    "en-km-r0-c22.html": {
+      "bytes": 5888,
+      "sha256": "14faaff3c4884b54e79cfe75af336119f0e29f194c28614a375b132da3ca5e56"
+    },
+    "en-km-r0-c29-sources.html": {
+      "bytes": 4928,
+      "sha256": "795306117fa4289bcc0044dd49abe8a703b9ca706c5618533e09f3186da4a79d"
+    },
+    "en-km-r0-c29.html": {
+      "bytes": 5888,
+      "sha256": "4d78f3dc5384a65437a0ec7ffe145355551e6bdfa61ad09c1c91ca929d94e928"
+    },
+    "en-methods.html": {
+      "bytes": 10349,
+      "sha256": "85acd0c9e9691f3b907fb3c47890d98dbd2afdf9f33b9739678fcf0525f742e9"
+    },
+    "en-museum.html": {
+      "bytes": 8772,
+      "sha256": "dd63884c469543851fb844ca1b6c64322024e3207ebb4063bc1d1c27bda8c2aa"
+    },
+    "evidence/mark.svg": {
+      "bytes": 290,
+      "sha256": "484cc972b918aacf79946a13ab9458455901645219a839098be68dfd16099e60"
+    },
+    "evidence/museum.js": {
+      "bytes": 4915,
+      "sha256": "1b3f9eea885b9054427a73268384fa8cdbf06af2fccfafaa0ac1fb94e97776d7"
+    },
+    "evidence/plate.png.js": {
+      "bytes": 190475,
+      "sha256": "42d6bd8daa2996269e640940dcc2902e5d7371817255d16d976d19947921352b"
+    },
+    "evidence/site.css": {
+      "bytes": 213425,
+      "sha256": "56bfb01bbcd8b11b66f57ef9f8cf4ffe5bf240f3712352e84a62adef2ef91c7d"
+    },
+    "evidence/site.js": {
+      "bytes": 3695,
+      "sha256": "c78bea7bebc4a9c150915e197f1dccecf8b1ad615b6604f5de7ec8e232e004fc"
+    },
+    "ibm-plex-sans.txt": {
+      "bytes": 4429,
+      "sha256": "d0283623ef57e722fd0eb688a8041589670c608ab780cd3612d06ba6f153d3fd"
+    },
+    "index.html": {
+      "bytes": 4110,
+      "sha256": "8de8092e010f1ca8169ffea2a81ce94f6c18ff3c33883d488a106a0d4fbe4c72"
+    },
+    "notices.txt": {
+      "bytes": 2492,
+      "sha256": "a701474dd19a64932823fb92e5d0692ac926f124b70add1fa4b13af0a8fd8db6"
+    },
+    "ru-ISic000503-sources.html": {
+      "bytes": 5086,
+      "sha256": "36bb084ba4094d0bc012701d371df4605e4fe0ce200da3f0afafe88e76c2f72e"
+    },
+    "ru-ISic000503.html": {
+      "bytes": 5364,
+      "sha256": "1212caff45a688c61450cd6249a0a2fbd48975162e69f1952acbed8131496c36"
+    },
+    "ru-ISic000545-sources.html": {
+      "bytes": 5115,
+      "sha256": "5f4ae5338cb94415e1070ec5e318c5c576cde5c65f2b5061901dad2307175557"
+    },
+    "ru-ISic000545.html": {
+      "bytes": 4527,
+      "sha256": "802a54fa130eb5dc5a556bb05ab107706d5c5de5cb46560c72fc16a8af2ab447"
+    },
+    "ru-academy.html": {
+      "bytes": 2663,
+      "sha256": "b98db6ff053d746494b5521eac52bad6eada0098f39bebe2f93cca3f24a1f120"
+    },
+    "ru-km-r0-c11-sources.html": {
+      "bytes": 5566,
+      "sha256": "e9c0a178a240da3f2e358973e1828f46892dee321b94eed172a57ffcc093a951"
+    },
+    "ru-km-r0-c11.html": {
+      "bytes": 6737,
+      "sha256": "68019c3b8975efcffea405f6acf36aaa5d3529fbeb4837655e68e88eeed9af90"
+    },
+    "ru-km-r0-c22-sources.html": {
+      "bytes": 5566,
+      "sha256": "83ad891531b5197041ca84a496c6ac10e5528835be7a071fd342a073211ea0fb"
+    },
+    "ru-km-r0-c22.html": {
+      "bytes": 6756,
+      "sha256": "0035b3dbea09ea93d01561e8a708561cffed71d725906998e5e22c807a09e6f7"
+    },
+    "ru-km-r0-c29-sources.html": {
+      "bytes": 5566,
+      "sha256": "5e706f04b3fb8cbf5ac9bec93e6f1c03b1a71961c9632fdc2b945f920de85e3b"
+    },
+    "ru-km-r0-c29.html": {
+      "bytes": 6756,
+      "sha256": "0889dd6509295d0f79ce37e469f92a26d789c30899be1a9ff3d6b42b336c7096"
+    },
+    "ru-methods.html": {
+      "bytes": 13036,
+      "sha256": "0b22c7595f250175f8b18d941268dc1598dfbf0d43e379e28ec9c2ff9b75ec0d"
+    },
+    "ru-museum.html": {
+      "bytes": 10624,
+      "sha256": "3ff39ae22bf09e783006334a5cad6a52826fac9b593a77f695e85ff3dc8bfdea"
+    },
+    "ru.html": {
+      "bytes": 5232,
+      "sha256": "0e1cc209788a94d64f923b2088132a8440f9ed39b9a7760ca0f6b553f1dff09d"
+    },
+    "source-serif-4.txt": {
+      "bytes": 4314,
+      "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3"
+    },
+    "uz-ISic000503-sources.html": {
+      "bytes": 4511,
+      "sha256": "990d35988609ccd59ec7d9ceef6dfe392a1ab03ff668338a283e2cfdf67f02f6"
+    },
+    "uz-ISic000503.html": {
+      "bytes": 4529,
+      "sha256": "27330b2e114b0abadbf6e89e1c59f8cb303164e6cfa97a14c9184443ef65f246"
+    },
+    "uz-ISic000545-sources.html": {
+      "bytes": 4540,
+      "sha256": "7851abe7866a53de759ae0274dfe7cce969a76bed887543d3107062f30038c8b"
+    },
+    "uz-ISic000545.html": {
+      "bytes": 3627,
+      "sha256": "b803510b3eadd26b3fb12952ce2944334fe3d5604848a968968cbf454a92024f"
+    },
+    "uz-academy.html": {
+      "bytes": 2371,
+      "sha256": "ae9b0c35093e1934bc5fd88a76c653eb2ecb6ce9f47b57730071906f0bb0bd6d"
+    },
+    "uz-km-r0-c11-sources.html": {
+      "bytes": 4926,
+      "sha256": "78fbca6e8abab4325deb95022900e48e4c5deb4648b0228558194b20d899709e"
+    },
+    "uz-km-r0-c11.html": {
+      "bytes": 5903,
+      "sha256": "51a97a24f1ee77fea5c235316d4c077c569f3b97970df1a574ce84cbba4a9b4d"
+    },
+    "uz-km-r0-c22-sources.html": {
+      "bytes": 4926,
+      "sha256": "ac7b1fae1dc551083842c310481c3f6c1f58dd1fdbe54c82640a9b0a4f54ef17"
+    },
+    "uz-km-r0-c22.html": {
+      "bytes": 5913,
+      "sha256": "8c8ff5c3415c28c98beb1942465caf0218e9fcc8add4c809602c33b7184bf942"
+    },
+    "uz-km-r0-c29-sources.html": {
+      "bytes": 4926,
+      "sha256": "04cc884759b1608a5dc065486a9c284ef2ef56ed55015f4a6090bb8ff07c8b66"
+    },
+    "uz-km-r0-c29.html": {
+      "bytes": 5913,
+      "sha256": "696b9a096a14bd91e188a1618a45249d7e7ff1e23f2c1d0b7a3fc6f2445ae1d6"
+    },
+    "uz-methods.html": {
+      "bytes": 10742,
+      "sha256": "85b0dc15c8ad05ba64de70d1896ff39c6d66c67dc7e8b487703b363e3095af8a"
+    },
+    "uz-museum.html": {
+      "bytes": 8884,
+      "sha256": "5d35ae2b5f4d8c9ee509d9599fa5c0d9c4b930ff844fc17a54221e46b0176f9e"
+    },
+    "uz.html": {
+      "bytes": 4191,
+      "sha256": "92b604cc990a188d16d5bb8400e94687aa8971068359550a79778b10721dea3c"
+    }
+  },
+  "format": "sel.static.v1",
+  "links": [
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://creativecommons.org/publicdomain/zero/1.0/",
+    "https://doi.org/10.20676/00000341",
+    "https://doi.org/10.5281/zenodo.2556743",
+    "https://github.com/ISicily/ISicily/blob/5eb03dc9f7e712853b8539ad0f0b37c4fd37f788/inscriptions/ISic000503.xml",
+    "https://github.com/ISicily/ISicily/blob/5eb03dc9f7e712853b8539ad0f0b37c4fd37f788/inscriptions/ISic000545.xml",
+    "https://github.com/Matt6548/script-evidence-lab/blob/255a21f548759013d7bac46dd81feb5d416f0b97/research/veritas/README.md",
+    "https://github.com/Matt6548/script-evidence-lab/blob/255a21f548759013d7bac46dd81feb5d416f0b97/research/veritas/SOURCES.md",
+    "https://github.com/Matt6548/script-evidence-lab/blob/6d942c2bd601cb127089aed2379b3b4fc54e8d56/research/veritas/preview/PLAN.md",
+    "https://github.com/Matt6548/script-evidence-lab/blob/6d942c2bd601cb127089aed2379b3b4fc54e8d56/research/veritas/preview/README.md",
+    "https://github.com/Matt6548/script-evidence-lab/blob/6d942c2bd601cb127089aed2379b3b4fc54e8d56/research/veritas/preview/SOURCES.md",
+    "https://github.com/Matt6548/script-evidence-lab/blob/6d942c2bd601cb127089aed2379b3b4fc54e8d56/research/veritas/preview/results/met-544320.json",
+    "https://github.com/Matt6548/script-evidence-lab/issues/10",
+    "https://github.com/Matt6548/script-evidence-lab/issues/14",
+    "https://github.com/epigraphic-database-heidelberg/data/tree/45f166654ab4551a1954617a0df8e56fa7724ccb",
+    "https://github.com/rois-codh/kmnist/blob/eb78dc13345cb00a9ced461e9be277f845534dff/images/kmnist_examples.png",
+    "https://www.metmuseum.org/art/collection/search/322006",
+    "https://www.metmuseum.org/art/collection/search/322595",
+    "https://www.metmuseum.org/art/collection/search/324407",
+    "https://www.metmuseum.org/art/collection/search/327384",
+    "https://www.metmuseum.org/art/collection/search/544320",
+    "https://www.metmuseum.org/art/collection/search/548476"
+  ],
+  "replay_revision": "255a21f548759013d7bac46dd81feb5d416f0b97",
+  "review": "HOLD"
+}

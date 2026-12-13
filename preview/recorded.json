@@ -1,0 +1,176 @@
+{
+  "geometry": {
+    "fixed": {
+      "hits": 16,
+      "n": 64
+    },
+    "gradient": {
+      "answered": 64,
+      "hits": 64,
+      "n": 64,
+      "wrong": 0
+    },
+    "negative": 6,
+    "pixels": {
+      "hits": 64,
+      "n": 64
+    },
+    "posthoc": {
+      "paired": 56,
+      "permuted": 0
+    }
+  },
+  "museum": {
+    "candidates": [
+      {
+        "ccw": 0,
+        "context": 0.86412816,
+        "gradient": 0.86024321,
+        "id": "a3",
+        "pixel": 0.25100226,
+        "surround": 0.87966798,
+        "xywh": [
+          901,
+          255,
+          31,
+          55
+        ]
+      },
+      {
+        "ccw": 0,
+        "context": 0.77706766,
+        "gradient": 0.76192324,
+        "id": "a2",
+        "pixel": 0.22270755,
+        "surround": 0.83764532,
+        "xywh": [
+          699,
+          133,
+          29,
+          43
+        ]
+      },
+      {
+        "ccw": 90,
+        "context": 0.77247855,
+        "gradient": 0.78225095,
+        "id": "b1",
+        "pixel": 0.02175952,
+        "surround": 0.73338893,
+        "xywh": [
+          635,
+          134,
+          45,
+          53
+        ]
+      }
+    ],
+    "sha256": "577837f7cc1fabca01be8860e3f30cc8ac10e61e895e441351a8da6b74c5f05a",
+    "xywh": [
+      442,
+      133,
+      31,
+      52
+    ]
+  },
+  "pin": "6d942c2bd601cb127089aed2379b3b4fc54e8d56",
+  "text": {
+    "all": {
+      "combined": {
+        "answered": 100,
+        "hits": 42,
+        "n": 120,
+        "only": 4,
+        "wrong": 62
+      },
+      "forward": {
+        "hits": 40,
+        "n": 120,
+        "only": 2
+      },
+      "frequency": {
+        "hits": 19,
+        "n": 120
+      },
+      "majority": {
+        "hits": 60,
+        "n": 120
+      },
+      "shuffle": 33,
+      "tfidf": {
+        "answered": 112,
+        "hits": 71,
+        "n": 120,
+        "only": 18,
+        "wrong": 42
+      },
+      "unigram": {
+        "hits": 80,
+        "n": 120,
+        "only": 27
+      }
+    },
+    "dedication": {
+      "combined": {
+        "answered": 53,
+        "hits": 23,
+        "n": 60,
+        "wrong": 31
+      },
+      "forward": {
+        "hits": 21,
+        "n": 60
+      },
+      "frequency": {
+        "hits": 9,
+        "n": 60
+      },
+      "majority": {
+        "hits": 0,
+        "n": 60
+      },
+      "shuffle": 12,
+      "tfidf": {
+        "answered": 52,
+        "hits": 22,
+        "n": 60,
+        "wrong": 31
+      },
+      "unigram": {
+        "hits": 31,
+        "n": 60
+      }
+    },
+    "funerary": {
+      "combined": {
+        "answered": 47,
+        "hits": 19,
+        "n": 60,
+        "wrong": 31
+      },
+      "forward": {
+        "hits": 19,
+        "n": 60
+      },
+      "frequency": {
+        "hits": 10,
+        "n": 60
+      },
+      "majority": {
+        "hits": 60,
+        "n": 60
+      },
+      "shuffle": 21,
+      "tfidf": {
+        "answered": 60,
+        "hits": 49,
+        "n": 60,
+        "wrong": 11
+      },
+      "unigram": {
+        "hits": 49,
+        "n": 60
+      }
+    }
+  }
+}

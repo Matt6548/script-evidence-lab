@@ -60,3 +60,78 @@ loading|Loading specimen…|Загрузка материала…|Namuna yuklan
 read|Read-only · public sources|Только просмотр · открытые источники|Faqat ko‘rish · ochiq manbalar
 back|Back to study|К примеру|Tadqiqotga qaytish
 next|Next study|Следующий пример|Keyingi namuna
+skip|Skip to content|К содержанию|Asosiy qismga o‘tish
+museum|Stela|Стела|Stela
+methods|Methods|Методы|Usullar
+overview|Look closely at an Egyptian stela, compare Japanese handwriting and test proposed readings of Latin inscriptions. What can a similar shape tell us?|Рассмотрите египетскую стелу, сравните японские рукописные знаки и проверьте варианты чтения латинских надписей. О чём говорит сходство форм?|Misr stelasini ko‘zdan kechiring, yapon qo‘lyozma belgilarini solishtiring va lotin bitiklarining o‘qilish variantlarini tekshiring. Shakllar o‘xshashligi nimani anglatadi?
+explore|Explore the stela|Изучить стелу|Stelani o‘rganish
+bench|Compare methods|Сравнить методы|Usullarni solishtirish
+scope|What you can explore|Что здесь доступно|Bu yerda nimalar bor
+mission|Script Evidence Lab is a non-commercial project for studying historical writing and material culture. In this read-only preview, inspect selected images, follow sources and compare recorded results with simpler methods and controls.|Script Evidence Lab — некоммерческий проект об исторических письменностях и материальной культуре. Здесь можно изучать отобранные изображения, сверяться с источниками и сравнивать сохранённые результаты с простыми методами и контрольными примерами.|Script Evidence Lab tarixiy yozuv va moddiy madaniyatni o‘rganishga qaratilgan notijorat loyiha. Bu talqinda tanlangan tasvir va manbalarni ko‘rasiz, saqlangan natijalarni oddiy usullar va nazorat misollari bilan solishtirasiz.
+excluded|This edition has no accounts, uploads, live analysis or training. It offers no automatic decipherment, translation or dating. All three research tests await further work and independent review.|В этой версии нет аккаунтов, загрузки файлов, анализа новых данных и обучения моделей. Автоматическая дешифровка, перевод и датировка недоступны. Все три научные проверки требуют доработки и независимой оценки.|Bu talqinda hisob ochish, fayl yuklash, yangi tahlil yoki model o‘qitish imkoni yo‘q. Avtomatik o‘qish, tarjima va davrni aniqlash ko‘zda tutilmagan. Uchala ilmiy sinov ham takomillashtirish va mustaqil tekshiruvni talab qiladi.
+join|Invitation to collaborate|Приглашение к сотрудничеству|Hamkorlikka taklif
+stela|Stela of Mentuwoser|Стела Ментуусера|Mentuuser stelasi
+detail|Detail|Фрагмент|Lavha
+metdate|Egypt · c. 1944 BCE · Limestone and paint|Египет · около 1944 г. до н. э. · известняк, краска|Misr · mil. avv. taxm. 1944-yil · ohaktosh, bo‘yoq
+map|Location on the stela|Положение на стеле|Steladagi o‘rni
+whole|View the full stela|Стела целиком|Stelani to‘liq ko‘rish
+query|Reference|Образец|Namuna
+match|Comparison|Сравнение|Qiyos
+gray|Grayscale|Оттенки серого|Kulrang
+rotate|Use recorded rotation|Применить записанный поворот|Qayd etilgan burilishni qo‘llash
+counter|Counterexample|Контрпример|Qarshi misol
+compareDetail|Choose a detail|Выберите фрагмент|Lavhani tanlang
+select3|First 3 of 11 by context score. All regions come from one photograph. Our labels are provisional and await specialist review.|Первые 3 из 11 по оценке с контекстом. Все фрагменты взяты с одной фотографии. Наша разметка предварительная и требует проверки специалистом.|Kontekst bahosi bo‘yicha 11 tadan dastlabki 3 tasi. Barcha lavhalar bitta suratdan olingan. Dastlabki belgilarimiz mutaxassis tekshiruvini kutmoqda.
+a3|A loop, a crossbar and a stem recur in A1 and A3. Inspect the edges before deciding which lines belong together.|В A1 и A3 видны петля, перекладина и стержень. По краям фрагментов проверьте, какие линии относятся к одному знаку.|A1 va A3 da halqa, ko‘ndalang chiziq va tik chiziq ko‘rinadi. Qaysi chiziqlar bir belgiga tegishli ekanini chetlariga qarab tekshiring.
+a2|Compare A2 with B1. Their context scores differ by only 0.0046. The gradient alone ranks the bird-like shape higher at these angles.|Сравните A2 и B1. Разница оценок с контекстом всего 0,0046. При этих углах по одному градиенту контур птицы оказывается выше.|A2 ni B1 bilan solishtiring. Kontekst baholari farqi atigi 0,0046. Shu burchaklarda faqat gradient bo‘yicha qushga o‘xshash shakl yuqoriroq chiqadi.
+b1|B1 resembles a bird in the photograph. Compare the original view with a 90° counterclockwise turn. Similar edges can be misleading.|На фотографии B1 напоминает птицу. Сравните исходное положение с поворотом на 90° против часовой стрелки. Сходные края могут ввести в заблуждение.|Suratda B1 qushga o‘xshaydi. Asl holatni soat miliga teskari 90° burilgan holat bilan solishtiring. O‘xshash chetlar chalg‘itishi mumkin.
+score|Context score|Оценка с контекстом|Kontekst bahosi
+gradient|Gradient|Градиент|Gradient
+surround|Wider region|Широкая область|Kengroq soha
+pixelscore|Pixels|Пиксели|Piksellar
+viewnote|Zoom, color and rotation change the view only. Scores stay at the recorded angle.|Масштаб, цвет и поворот меняют только вид. Оценки относятся к записанному углу.|Masshtab, rang va burilish faqat ko‘rinishni o‘zgartiradi. Baho qayd etilgan burchakka tegishli.
+possible|An ankh?|Это анх?|Bu anxmi?
+ankh|The loop and bar suggest an ankh. A separate Met record links the ankh with life. That record concerns another object. The museum has not verified our selections or their interpretation.|Петля и перекладина напоминают анх. В другом каталожном описании Метрополитен-музея анх связан с жизнью. Там речь идёт о другом предмете. Музей не проверял нашу разметку и её толкование.|Halqa va ko‘ndalang chiziq anxni eslatadi. Met muzeyi boshqa buyum tavsifida anxni hayot bilan bog‘laydi. Muzey biz tanlagan lavhalar va talqinimizni tekshirmagan.
+procedure|The recorded comparison used 28 × 28 grayscale patches and four quarter-turns. At each angle, 80% of the score comes from the gradient in the crop and 20% from the wider region. The crop is part of the wider region. The best angle per candidate is shown. No probability or translation follows from the score.|Для сравнения взяты фрагменты 28 × 28 в оттенках серого и четыре положения с шагом 90°. Градиент фрагмента даёт 80% оценки, градиент более широкой области — 20%. Области перекрываются. Для каждого кандидата выбран лучший угол. Оценка не даёт вероятности или перевода.|Taqqoslashda 28 × 28 o‘lchamli kulrang lavhalar to‘rtta burchakda 90° qadam bilan tekshirildi. Bahoning 80% i lavha gradientidan, 20% i kengroq soha gradientidan olinadi. Sohalar ustma-ust tushadi. Har bir nomzodning eng yaxshi burchagi ko‘rsatilgan. Baho ehtimollik yoki tarjimani bildirmaydi.
+metcredit|Commemorative stela. Public-domain image converted to WebP, cropped and marked for inspection. Coordinates are pixels from the top left of the unrotated image.|Памятная стела. Снимок из общественного достояния преобразован в WebP. Для осмотра выделены и размечены фрагменты. Координаты в пикселях от левого верхнего угла снимка без поворота.|Xotira stelasi. Jamoat mulkidagi surat WebP ga o‘tkazildi, lavhalar ajratildi va belgilandi. Koordinatalar burilmagan suratning yuqori chap burchagidan pikselda berilgan.
+other|Ankh on a different object|Анх на другом предмете|Boshqa buyumdagi anx
+dimensions|Source coordinates and checksums|Координаты и контрольные суммы|Manba koordinatalari va nazorat yig‘indilari
+evaluation|How the methods performed|Как справились методы|Usullar qanday natija berdi?
+introEval|All three tests missed a preset requirement. HOLD means the evidence is insufficient for acceptance. Counts show how often the first choice was correct before abstention.|Во всех трёх испытаниях нарушено хотя бы одно условие. HOLD означает, что оснований для приёмки пока недостаточно. На шкалах показано число верных первых вариантов до отказа от ответа.|Uchala sinovda ham kamida bitta shart bajarilmadi. HOLD qabul qilish uchun dalil yetarli emasligini bildiradi. Shkalada javobdan voz kechishdan avval birinchi tanlov necha marta to‘g‘ri chiqqani ko‘rsatilgan.
+selectGroup|Latin inscriptions · EDH|Латинские надписи · EDH|Lotin bitiklari · EDH
+all|All|Все|Barchasi
+dedication|Dedicatory|Посвятительные|Bag‘ishlov
+funerary|Funerary|Надгробные|Qabrtosh
+groups|Filter both text tests. Decisions and paired comparisons refer to all 120 texts.|Фильтр меняет обе шкалы для текста. Решения и парные сравнения относятся ко всем 120 надписям.|Filtr ikkala matn sinoviga ta’sir qiladi. Qaror va juft taqqoslashlar barcha 120 ta bitikka tegishli.
+function|Finding a parallel|Поиск параллели|O‘xshash bitik izlash
+fnDesc|Does the nearest I.Sicily parallel have the same function as the EDH inscription? Unigrams count individual letters. TF-IDF weights sequences of two to four letters.|Совпадает ли назначение ближайшей надписи I.Sicily с назначением надписи EDH? Униграммы учитывают частоты букв, TF-IDF взвешивает последовательности из двух–четырёх букв.|I.Sicily dan topilgan eng yaqin bitikning vazifasi EDH bitiginikiga mosmi? Unigramma alohida harflarni sanaydi. TF-IDF ikki-to‘rt harfli ketma-ketliklarga vazn beradi.
+unigram|Unigram|Униграммы|Unigramma
+majority|Majority class|Частый класс|Ko‘pchilik sinfi
+combined|Both directions|Оба направления|Ikki yo‘nalish
+forward|Forward|Слева направо|Chapdan o‘ngga
+frequency|Frequency|Частота букв|Harf chastotasi
+fixed|Fixed angle|Без поворота|Burilmasdan
+rotPixels|Rotated pixels|Пиксели с поворотом|Burilgan piksellar
+rotGrad|Rotated gradients|Градиенты с поворотом|Burilgan gradientlar
+restore|One masked letter|Одна скрытая буква|Bitta yashirilgan harf
+restoreDesc|One known letter was hidden in each text. This tests synthetic loss. No damaged inscription was reconstructed.|В каждом тексте скрыли одну известную букву. Утрату моделировали. Повреждённые надписи не восстанавливали.|Har bir matnda bitta ma’lum harf yashirildi. Bu sun’iy bo‘shliq sinovi. Shikastlangan bitiklar tiklanmadi.
+geo|Patch and angle|Фрагмент и угол|Lavha va burchak
+geoDesc|Only four independent museum objects. Each trial uses part of the same photograph, blurred, shifted and rotated. The stela was excluded. This measures alignment, with no test of sign identity.|Всего четыре независимых музейных предмета. В каждом испытании фрагмент той же фотографии размывали, сдвигали и поворачивали. Стела исключена. Проверяли совмещение изображений. Значение знаков не определяли.|Faqat to‘rtta mustaqil muzey buyumi. Har sinovda o‘sha suratning bir qismi xiralashtirildi, siljitildi va burildi. Stela kiritilmadi. Tasvirlarni moslash tekshirildi. Belgilar aniqlanmadi.
+control|Negative control|Отрицательный контроль|Salbiy nazorat
+conditional|Errors among answers|Ошибки среди ответов|Javoblardagi xatolar
+shuffled|Shuffled texts admitted|Принято перемешанных текстов|Qabul qilingan aralashtirilgan matnlar
+tiles|Shuffled patches admitted|Принято перемешанных фрагментов|Qabul qilingan aralashtirilgan lavhalar
+allowed|Limit|Предел|Chegara
+answers|Answered|Дано ответов|Javob berildi
+wrong|Wrong|Ошибок|Xato
+paired|Correct only for one method|Верно только у одного метода|Faqat bitta usul to‘g‘ri topgan holatlar
+fnFail|TF-IDF lost to unigrams and admitted too many texts with shuffled letters.|TF-IDF уступил униграммам и слишком часто принимал тексты с переставленными буквами.|TF-IDF unigrammadan ortda qoldi va harflari aralashtirilgan juda ko‘p matnni qabul qildi.
+restoreFail|The two-direction method made too many errors. Two extra hits overall do not establish superiority. Minimum coverage was 50%.|Двунаправленный метод ошибался слишком часто. Два дополнительных попадания не доказывают превосходства. Минимальный охват — 50%.|Ikki yo‘nalishli usul juda ko‘p xato qildi. Ikkita qo‘shimcha to‘g‘ri javob ustunlikni isbotlamaydi. Eng kam qamrov 50% edi.
+geoFail|The gradient rule requires a score ≥ 0.80 and a lead ≥ 0.04. Too many controls with shuffled tiles passed it, even with equal brightness histograms.|Для градиента требовались оценка ≥ 0,80 и отрыв ≥ 0,04. Слишком много фрагментов с переставленными блоками и сохранённой гистограммой яркости прошли порог.|Gradient uchun baho ≥ 0,80 va farq ≥ 0,04 bo‘lishi kerak. Yorqinlik gistogrammasi saqlanib, bo‘laklari aralashtirilgan juda ko‘p lavha bu shartdan o‘tdi.
+posthoc|After the test · pixel diagnostic|После испытания · проверка пикселей|Sinovdan keyingi piksel tekshiruvi
+diagnostic|Applying the gradient cutoffs to pixel scores after seeing the results gives the counts below. The scores have different scales. This observation needs fresh data and leaves the decision unchanged.|Пороги градиента применили к пикселям уже после просмотра результатов. Шкалы различаются. Эти числа позволяют выдвинуть гипотезу для новых данных. Решение остаётся прежним.|Natijalar ko‘rilgach, gradient chegaralari piksel baholariga qo‘llandi. Shkalalar farq qiladi. Bu kuzatuvni yangi ma’lumotda sinash kerak. Qaror o‘zgarmaydi.
+positives|Paired patches admitted|Принято парных фрагментов|Qabul qilingan juft lavhalar
+rights|Sources and reuse|Источники и права|Manbalar va huquqlar
+rightsCopy|EDH text was selected, normalized and masked. This view shows aggregate counts. The four Met images supplied the alignment trials. The cases above use separate sources and provide no evidence of cultural contact.|Тексты EDH отобраны, нормализованы и частично скрыты. Здесь показаны сводные числа. Для совмещения использованы четыре фотографии The Met. Примеры из разных коллекций не свидетельствуют о контактах культур.|EDH matnlari tanlandi, bir shaklga keltirildi va qisman yashirildi. Bu yerda jamlangan sonlar berilgan. Moslash sinovida The Met muzeyining to‘rtta surati ishlatildi. Turli to‘plamlar misollari madaniy aloqani isbotlamaydi.
+plan|Frozen plan|Исходный протокол|Oldindan belgilangan reja
+audit|Arithmetic audit|Проверка расчётов|Hisob-kitob tekshiruvi

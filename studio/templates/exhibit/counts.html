@@ -1,0 +1,3 @@
+{% for name, result in rows %}
+<div class="row"><span>{{ name }}</span><meter min="0" max="{{ result.n }}" value="{{ result.hits }}" aria-label="{{ name }}"></meter><code>{{ result.hits }}/{{ result.n }}</code></div>
+{% endfor %}
