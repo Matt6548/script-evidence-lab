@@ -27,9 +27,15 @@ Help researchers, educators, students, and interested members of the public expl
 5. An educational area and controlled scientific contributions.
 6. A versioned evaluation suite and auditable knowledge-base updates.
 
-## Status
+## Research Preview V3
 
-ASTRA v1 is a local, reviewable Django preview. English, Russian and Uzbek interfaces share eight public museum objects. Researchers can register, save a museum record or upload a file, compare images and transcriptions, record evidence and invite a registered reviewer. A chronological atlas, material graph and three guided exercises are open to guests.
+[Start the guided demo](docs/v3/README.md) · [Watch the browser recording](docs/v3/tour.mp4) · [View screenshots](docs/v3/evidence.jpg)
+
+Use the visitor profile for a read-only walkthrough. It requires no database or research package. After installing the dependencies below, set `LAB_MODE=visitor` before starting Django. The default local profile separately supports authenticated reproductions on Linux. Stage the pinned worker with `python -m preview.worker` before the full tests. Follow [the V3 instructions](docs/v3/README.md) for prerequisites and exact revisions. No public deployment.
+
+## Local workspace
+
+The original ASTRA v1 workspace is a local, reviewable Django preview. English, Russian and Uzbek interfaces share eight public museum objects. Researchers can register, save a museum record or upload a file, compare images and transcriptions, record evidence and invite a registered reviewer. A chronological atlas, material graph and three guided exercises are open to guests.
 
 [Desktop](docs/screens/en1440home.jpg) · [Russian mobile](docs/screens/ru390home.jpg) · [Uzbek mobile](docs/screens/uz390library.jpg) · [Studio](docs/screens/studio.jpg) · [Atlas](docs/screens/en1440atlas.jpg)
 
