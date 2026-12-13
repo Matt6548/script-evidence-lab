@@ -1,1 +1,33 @@
-urlpatterns = []
+from django.urls import path
+from django.views.i18n import set_language
+from django.views.generic import TemplateView
+from studio import views as v
+
+urlpatterns = (
+    [
+        path("", v.home, name="home"),
+        path("language/", set_language),
+        path("library/", v.library, name="library"),
+        path("library/<int:pk>/", v.specimen, name="specimen"),
+        path("studio/", v.compare, name="studio"),
+        path("atlas/", v.atlas, name="atlas"),
+        path(
+            "academy/",
+            TemplateView.as_view(template_name="academy.html"),
+            name="academy",
+        ),
+        path("logout/", v.signout, name="logout"),
+        path("workspace/", v.workspace, name="workspace"),
+        path("upload/", v.upload, name="upload"),
+        path("record/<uuid:pk>/", v.record, name="record"),
+        path("record/<uuid:pk>/export/", v.export, name="export"),
+    ]
+    + [
+        path(f"{mode}/", v.auth, {"mode": mode}, name=mode)
+        for mode in ["register", "login", "account"]
+    ]
+    + [
+        path(f"record/<uuid:pk>/{mode}/", v.asset, {"mode": mode}, name=mode)
+        for mode in ["image", "original"]
+    ]
+)

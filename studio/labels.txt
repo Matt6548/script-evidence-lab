@@ -1,0 +1,100 @@
+library|Library|Библиотека|Kutubxona
+studio|Research Studio|Студия|Tadqiqot studiyasi
+atlas|Atlas|Атлас|Atlas
+academy|Academy|Академия|Akademiya
+workspace|Workspace|Мои исследования|Ish maydoni
+login|Sign in|Войти|Kirish
+register|Create account|Создать аккаунт|Ro‘yxatdan o‘tish
+account|Change password|Изменить пароль|Parolni o‘zgartirish
+logout|Sign out|Выйти|Chiqish
+language|Language|Язык|Til
+menu|Menu|Меню|Menyu
+kicker|Open heritage research|Открытые исследования наследия|Madaniy meros tadqiqotlari
+headline|Explore ancient scripts|Исследуйте древние|Qadimiy yozuvlarni
+headline2|through evidence.|письмена по источникам.|manbalar orqali o‘rganing.
+intro|Study inscriptions, compare manuscripts and trace the history of writing with open museum collections.|Изучайте надписи, сравнивайте рукописи и прослеживайте историю письма по открытым музейным коллекциям.|Ochiq muzey to‘plamlari orqali bitiklarni o‘rganing, qo‘lyozmalarni solishtiring va yozuv tarixini kuzating.
+browse|Explore library|В библиотеку|Kutubxonaga
+open|Open studio|Открыть студию|Studiyaga kirish
+featured|Featured artifacts|Избранные экспонаты|Tanlangan ashyolar
+all|View all|Смотреть все|Barchasi
+artifacts|Artifact library|Коллекция экспонатов|Ashyolar kutubxonasi
+stone|Stone|Камень|Tosh
+folio|Manuscript|Рукопись|Qo‘lyozma
+clay|Clay tablet|Глина|Loy lavha
+any|All materials|Все материалы|Barcha materiallar
+search|Search by title, material or accession number|Название, материал или инвентарный номер|Nom, material yoki inventar raqami
+find|Search|Найти|Izlash
+empty|No matching records.|Записей нет.|Hech narsa topilmadi.
+collection|The Met · Open Access|The Met · Открытый доступ|The Met · Ochiq kirish
+source|Source URL|Ссылка на источник|Manba havolasi
+originaltitle|Museum title|Название в каталоге музея|Muzeydagi nomi
+medium|Material|Материал|Material
+date|Dating|Датировка|Sana
+retrieved|Retrieved|Дата получения|Olingan sana
+visit|Museum record|Запись музея|Muzey qaydi
+compare|Compare|Сравнить|Solishtirish
+side|Side by side|Рядом|Yonma-yon
+wipe|Reveal|Шторка|Ajratgich
+opacity|Overlay|Наложение|Ustma-ust
+reset|Reset|Сбросить|Tiklash
+zoom|Zoom|Масштаб|Masshtab
+swap|Swap|Поменять местами|Almashtirish
+balance|Divider / opacity|Граница / прозрачность|Chegara / shaffoflik
+hint|Drag to pan or use arrow keys. Zoom is linked. Visual similarity alone cannot establish origin.|Перемещайте изображения мышью или стрелками. Масштаб общий. Одного сходства недостаточно, чтобы установить происхождение.|Siljiting yoki yo‘nalish tugmalaridan foydalaning. Masshtab umumiy. Faqat o‘xshashlik kelib chiqishni isbotlamaydi.
+timeline|Timeline|Хронология|Vaqt jadvali
+graph|Knowledge graph|Граф связей|Aloqalar grafigi
+connection|Connections show shared material categories only. Select a node to explore.|Связи показывают только общую категорию материала. Выберите узел для изучения.|Bog‘lanishlar faqat umumiy material turini ko‘rsatadi. Tugunni tanlang.
+learn|Reading the evidence|Как работать с источниками|Dalillarni o‘qish
+lesson1|Start with the source|Начните с источника|Manbadan boshlang
+body1|Locate the accession number and museum credit. Is a city in a manuscript’s title proof of where it was written?|Найдите инвентарный номер и сведения о поступлении. Доказывает ли город в названии рукописи место её создания?|Inventar raqami va muzey qaydini toping. Qo‘lyozma nomidagi shahar uning yozilgan joyini isbotlaydimi?
+answer1|No. The Met lists more than one possible origin for this folio. Keep the title separate from the attribution.|Нет. Музей указывает несколько возможных мест происхождения этого листа. Различайте название и атрибуцию.|Yo‘q. Muzey bu varaq uchun bir nechta taxminiy hududni ko‘rsatadi. Nom va kelib chiqishni ajrating.
+lesson2|Separate observation from interpretation|Отделите наблюдение от толкования|Kuzatuvni talqindan ajrating
+body2|Compare the two clay tablets. Which is directly observable, a circular impression or its meaning as a quantity?|Сравните две таблички. Что видно напрямую — круглое углубление или его значение как меры количества?|Ikki lavhani solishtiring. Qaysi birini bevosita ko‘rasiz — dumaloq iznimi yoki uning miqdor sifatidagi ma’nosinimi?
+answer2|The impression. To argue for a numerical reading, cite a parallel and record an alternative explanation.|Видно углубление. Для числового прочтения приведите аналог и укажите альтернативное объяснение.|Izni. Son sifatida talqin qilish uchun o‘xshash manba va muqobil izoh keltiring.
+lesson3|Preserve uncertainty|Сохраните неопределённость|Noaniqlikni saqlang
+body3|Find two objects with overlapping date ranges. Does an overlap show they were used together?|Найдите два предмета с пересекающимися датировками. Доказывает ли это совместное использование?|Sanalari kesishadigan ikki ashyoni toping. Bu ularning birga ishlatilganini ko‘rsatadimi?
+answer3|No. Compare the full ranges and look for an independent link, such as a documented excavation context.|Нет. Сопоставьте интервалы и найдите независимую связь, например документацию раскопок.|Yo‘q. Davrlarni solishtiring va qazishma qaydlari kabi mustaqil dalil izlang.
+answer|Check your answer|Проверить ответ|Javobni tekshirish
+private|Private|Личное|Shaxsiy
+invite|Invite reviewer|Пригласить рецензента|Taqrizchi taklif qilish
+revoke|Revoke access|Отозвать доступ|Ruxsatni bekor qilish
+shared|Review invitation|На рецензии|Taqrizga taklif
+upload|Add artifact|Добавить экспонат|Ashyo qo‘shish
+title|Title|Название|Nomi
+asset|File|Файл|Fayl
+synthetic|Synthetic material|Синтетический материал|Sun’iy material
+rights|Rights and attribution|Права и атрибуция|Huquqlar va mualliflik
+privacy|Private by default. Upload only material you have permission to store. Up to 25 records.|По умолчанию доступ только у вас. Загружайте материалы, которые вправе хранить. До 25 записей.|Dastlab faqat siz ko‘rasiz. Saqlashga ruxsatingiz bor fayllarni yuklang. 25 tagacha qayd.
+permissions|Permissions|Разрешения|Ruxsatlar
+public_consent|Allow consideration for a public collection|Разрешаю рассмотреть для открытой коллекции|Ochiq to‘plamga ko‘rib chiqishga ruxsat
+training_consent|Allow consideration for model training|Разрешаю рассмотреть для обучения моделей|Model o‘qitish uchun ko‘rib chiqishga ruxsat
+policy|Records your choices only. Nothing is published or trained here. Both require a documented source and rights review.|Здесь фиксируется только ваш выбор. Публикация и обучение отключены. Для обоих нужны источник и проверка прав.|Faqat tanlov saqlanadi. Nashr va model o‘qitish o‘chiq. Ikkalasi uchun ham manba va huquq tekshiruvi zarur.
+rights_needed|Provide a source and known rights when creating the record.|При создании записи укажите источник и известные права.|Qayd yaratishda manba va ma’lum huquqlarni kiriting.
+wrong_hash|The input hash does not match.|Хеш исходного файла не совпадает.|Fayl xeshi mos emas.
+invalid|Check the fields below.|Проверьте поля ниже.|Maydonlarni tekshiring.
+missing|Choose another registered username.|Укажите имя другого зарегистрированного пользователя.|Boshqa ro‘yxatdan o‘tgan foydalanuvchi nomini kiriting.
+note|Evidence note|Исследовательская заметка|Dalil qaydi
+observation|Observation|Наблюдение|Kuzatuv
+interpretation|Interpretation|Интерпретация|Talqin
+alternative|Alternative hypothesis|Альтернативная гипотеза|Muqobil faraz
+counterevidence|Counterevidence|Возражения|Qarshi dalillar
+citation|Citation or evidence reference|Ссылка на свидетельство|Dalilga havola
+run|Import unverified result|Импорт непроверенного результата|Tekshirilmagan natijani kiritish
+payload|JSON · sel.run.v1|JSON · sel.run.v1|JSON · sel.run.v1
+review|Peer review|Рецензия|Taqriz
+verdict|Assessment|Оценка|Baho
+revise|Needs revision|Нужна доработка|Tuzatish kerak
+support|Supported|Подтверждаю|Qo‘llab-quvvatlayman
+uncertain|Uncertain|Недостаточно данных|Noaniq
+comment|Review comments|Комментарий рецензента|Taqrizchi fikri
+username|Username|Имя пользователя|Foydalanuvchi nomi
+save|Save|Сохранить|Saqlash
+saved|Changes saved|Изменения сохранены|Saqlandi
+download|Original|Оригинал|Asl fayl
+history|Research log|Журнал исследования|Tadqiqot tarixi
+delete|Delete record|Удалить запись|Qaydni o‘chirish
+access|Reviewers can see the preview, metadata and research log, and add reviews. Originals stay private. Credentials are not verified.|Рецензенты видят превью, описание и журнал, могут писать отзывы. Оригинал доступен только вам. Квалификация не проверяется.|Taqrizchilar tasvir, tavsif va qaydlarni ko‘radi, taqriz yozadi. Asl fayl yopiq. Malaka tekshirilmaydi.
+danger|Enter your password to permanently delete this file and its log.|Введите пароль для безвозвратного удаления файла и журнала.|Fayl va tarixni butunlay o‘chirish uchun parolni kiriting.
+password|Password|Пароль|Parol
+passhint|Choose a unique password of at least 12 characters. Email recovery is unavailable in this preview.|Используйте уникальный пароль от 12 символов. Восстановление по почте пока недоступно.|Kamida 12 belgili noyob parol tanlang. Pochta orqali tiklash hozircha mavjud emas.
+mission|Independent, non-commercial research|Независимый некоммерческий проект|Mustaqil notijorat tadqiqot
