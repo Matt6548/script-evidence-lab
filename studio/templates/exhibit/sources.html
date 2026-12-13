@@ -5,7 +5,7 @@
 <div class="grid">
 <section class="source panel"><div class="sup">{{ slug }} · {{ row.license }}</div>
 {% if shape %}<h2>KMNIST</h2><p>KMNIST Dataset (CODH), adapted from Kuzushiji Dataset (NIJL and others). <a href="https://doi.org/10.20676/00000341">doi:10.20676/00000341</a></p>
-<img src="/static/evidence/plate.png" alt="{{ x.plate }}"><p>{{ x.pixels }} · xywh={{ row.xy.0 }},{{ row.xy.1 }},28,28</p><p>{{ x.maskmethod }}</p>
+<canvas id="plate-source" role="img" aria-label="{{ x.plate }}"></canvas><span id="status" role="status" data-error="{{ x.error }}">{{ x.loading }}</span><p>{{ x.pixels }} · xywh={{ row.xy.0 }},{{ row.xy.1 }},28,28</p><p>{{ x.maskmethod }}</p>
 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
 {% else %}<h2>I.Sicily</h2><p>Jonathan Prag et al. · University of Oxford · <a href="https://doi.org/10.5281/zenodo.2556743">I.Sicily</a> · {{ row.edition_resp }}</p><p>{{ x.change }}</p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{% endif %}
 <p><a class="link" href="{{ row.source }}">{{ x.open }} →</a></p>

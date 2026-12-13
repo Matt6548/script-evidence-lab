@@ -62,6 +62,12 @@ async function load() {
       "6b5bee58fa1272f2647f4b24534eae993d38fef531deb3fa5203cafceb139f1e",
       "image/png",
     );
+    const source = find("#plate-source");
+    if (source) {
+      source.width = plateImage.width;
+      source.height = plateImage.height;
+      source.getContext("2d").drawImage(plateImage, 0, 0);
+    }
     for (const c of all("[data-glyph]"))
       draw(c, c.dataset.glyph, c.hasAttribute("data-binary"));
     if (statusText) statusText.hidden = true;
@@ -70,7 +76,7 @@ async function load() {
     if (statusText) statusText.textContent = statusText.dataset.error;
   }
 }
-if (find("[data-glyph]")) load();
+if (find("[data-glyph],#plate-source")) load();
 if (find("#zoom"))
   find("#zoom").oninput = (e) => {
     for (const c of all(".duo canvas"))

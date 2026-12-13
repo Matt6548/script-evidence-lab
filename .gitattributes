@@ -4,3 +4,9 @@ preview/proofs.json text eol=lf
 *.webp binary
 *.mp4 binary
 preview/recorded.json text eol=lf
+preview/notices.txt text eol=lf
+studio/static/evidence/*.js text eol=lf
+studio/static/evidence/*.css text eol=lf
+studio/static/evidence/*.svg text eol=lf
+docs/licenses/*.txt text eol=lf
+*.zip binary

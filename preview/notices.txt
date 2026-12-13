@@ -1,0 +1,42 @@
+Script Evidence Lab | Offline research preview | Internal review only
+
+No release or redistribution authorization is implied. The readings, crop labels
+and comparisons require independent review. Open index.html, ru.html or uz.html.
+Links to primary sources and collaboration require a connection and, for
+restricted repositories, appropriate access. There is no analytics service.
+
+The Metropolitan Museum of Art, New York. Stela of the Steward Mentuwoser,
+12.184, Gift of Edward S. Harkness, 1912. Public-domain image, CC0 1.0.
+https://www.metmuseum.org/art/collection/search/544320
+https://creativecommons.org/publicdomain/zero/1.0/
+WebP derivative resized and stripped of metadata. The viewer draws crops,
+guide lines, zoom, grayscale and an optional 90 degree rotation. The museum
+has not reviewed these labels. The ankh reference is a different object.
+https://www.metmuseum.org/art/collection/search/548476
+
+KMNIST Dataset (CODH), adapted from Kuzushiji Dataset (NIJL and others).
+https://doi.org/10.20676/00000341
+https://github.com/rois-codh/kmnist/blob/eb78dc13345cb00a9ced461e9be277f845534dff/images/kmnist_examples.png
+Unchanged plate, selected crops, enlarged details and thresholded masks.
+The plate and its adaptations retain CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I.Sicily, University of Oxford and collaborators. Jonathan Prag, Alex Antoniou,
+James Chartrand, Alessia Coccato, Robert Crellin, Ilenia Gradante, Valentina
+Mignosa, Simona Stoyanova and Sophia Topf Aguiar De Medeiros. Editions by
+Jonathan Prag, ISic000503 and ISic000545. Normalized, uppercased, supplied
+letters masked, expansions, punctuation and line breaks removed. CC BY 4.0.
+https://doi.org/10.5281/zenodo.2556743
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/ISicily/ISicily/tree/5eb03dc9f7e712853b8539ad0f0b37c4fd37f788/inscriptions
+
+Epigraphische Datenbank Heidelberg, Heidelberg Academy of Sciences and
+Humanities. Aggregate comparison of selected, normalized, masked and shuffled
+texts. Adapted EDH material retains CC BY-SA 4.0. No trial rows included.
+https://github.com/epigraphic-database-heidelberg/data/tree/45f166654ab4551a1954617a0df8e56fa7724ccb
+https://creativecommons.org/licenses/by-sa/4.0/
+
+IBM Plex Sans and Source Serif 4. Unchanged Fontsource WOFF2 subsets
+embedded in site.css. See ibm-plex-sans.txt and source-serif-4.txt for the
+SIL Open Font License 1.1 and copyright notices.
+No museum, university or contributor endorsement is implied.

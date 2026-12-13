@@ -115,11 +115,11 @@ if MODE not in ("local", "visitor", "preview"):
     raise RuntimeError("Unknown LAB_MODE")
 GUEST_MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
-    "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.middleware.common.CommonMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
 if MODE == "visitor":
+    APPEND_SLASH = False
     ROOT_URLCONF = "preview.guest"
     DATABASES = {"default": {"ENGINE": "django.db.backends.dummy"}}
     MIDDLEWARE = GUEST_MIDDLEWARE
