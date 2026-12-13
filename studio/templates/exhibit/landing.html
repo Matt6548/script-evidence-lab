@@ -3,16 +3,16 @@
 <section class="hero">
 <div class="lead"><div class="kicker">{{ x.preview }}</div><h1>{{ x.title }}<br><em>{{ x.accent }}</em></h1>
 <p>{{ x.overview }}</p>
-<div class="actions"><a class="btn" href="{{ base }}museum/">{{ x.explore }} <span>→</span></a><a href="{{ base }}methods/">{{ x.bench }} →</a></div>
+<div class="actions"><a class="btn" href="{{ base }}museum/">{{ x.explore }}</a><a href="{{ base }}methods/">{{ x.bench }} →</a></div>
 </div>
-<a class="print" href="{{ base }}museum/" aria-label="{{ x.explore }}">
+<a class="print" href="{{ base }}museum/">
 <canvas id="cover" width="1440" height="912" role="img" aria-label="{{ x.stela }} · A1" data-image="{{ met.sha256 }}" data-xywh="{{ met.xywh|join:',' }}"></canvas>
 <span id="photo-status" role="status" data-error="{{ x.error }}">{{ x.loading }}</span>
 <div class="platefoot"><span>The Met &nbsp; / &nbsp; 12.184</span><span>{{ x.stela }} · {{ x.detail }}</span></div></a></section>
 <section class="studies"><h2>{{ x.studies }}</h2><div class="trio">
-<a href="{{ base }}km-r0-c11/"><div class="sup">01 &nbsp; / &nbsp; KMNIST</div><h3>{{ x.plate }} <span>→</span></h3><p>{{ x.study1 }}</p></a>
-<a href="{{ base }}ISic000503/"><div class="sup">02 &nbsp; / &nbsp; I.Sicily</div><h3>{{ x.latin }} <span>→</span></h3><p>{{ x.study2 }}</p></a>
-<a href="{{ base }}ISic000545/"><div class="sup">03 &nbsp; / &nbsp; I.Sicily</div><h3>{{ x.stop }} <span>→</span></h3><p>{{ x.study3 }}</p></a>
+<a href="{{ base }}km-r0-c11/"><div class="sup">01 &nbsp; / &nbsp; KMNIST</div><h3>{{ x.plate }}</h3><p>{{ x.study1 }}</p></a>
+<a href="{{ base }}ISic000503/"><div class="sup">02 &nbsp; / &nbsp; I.Sicily</div><h3>{{ x.latin }}</h3><p>{{ x.study2 }}</p></a>
+<a href="{{ base }}ISic000545/"><div class="sup">03 &nbsp; / &nbsp; I.Sicily</div><h3>{{ x.stop }}</h3><p>{{ x.study3 }}</p></a>
 </div></section>
 <section class="scope">
 <div><div class="kicker">{{ x.preview }}</div><h2>{{ x.scope }}</h2></div>

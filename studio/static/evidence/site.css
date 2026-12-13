@@ -248,8 +248,13 @@ html:not([lang="en"]) .hero h1 {
   opacity: 0.6;
   cursor: wait;
 }
-.btn span,
-h3 span {
+.hero .btn::after,
+.trio h3::after {
+  content: "→" / "";
+  font-size: 22px;
+  line-height: 1;
+}
+.btn span {
   font-size: 22px;
   line-height: 1;
 }
@@ -1076,4 +1081,12 @@ summary {
     font-size: 13px;
     padding: 6px;
   }
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

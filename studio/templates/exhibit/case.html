@@ -5,7 +5,7 @@
 <div class="grid">
 <section class="inspect">
 {% if shape %}
-<div class="between"><b>{{ x.crop }}</b><div class="picks">{% for crop in crops %}<a href="{{ base }}{{ crop }}/" aria-label="{{ x.crop }} {{ crop }}"><canvas data-glyph="{{ crop }}" width="28" height="28"></canvas>{% cycle 'A' 'B' 'C' %}</a>{% endfor %}</div></div>
+<div class="between"><b>{{ x.crop }}</b><div class="picks">{% for crop in crops %}<a href="{{ base }}{{ crop }}/"><span class="visually-hidden">{{ x.crop }} {{ crop }} · </span><canvas aria-hidden="true" data-glyph="{{ crop }}" width="28" height="28"></canvas>{% cycle 'A' 'B' 'C' %}</a>{% endfor %}</div></div>
 <div class="duo">
 <figure><figcaption>{{ x.original }}</figcaption><div><canvas width="28" height="28" data-glyph="{{ slug }}" aria-label="{{ x.original }} {{ slug }}"></canvas></div></figure>
 <figure><figcaption>{{ x.processed }}</figcaption><div><canvas data-binary width="28" height="28" data-glyph="{{ slug }}" aria-label="{{ x.processed }} {{ slug }}"></canvas></div></figure></div>
