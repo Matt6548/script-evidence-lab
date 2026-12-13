@@ -10,3 +10,4 @@ studio/static/evidence/*.css text eol=lf
 studio/static/evidence/*.svg text eol=lf
 docs/licenses/*.txt text eol=lf
 *.zip binary
+docs/v4/manifest.json text eol=lf
