@@ -1,0 +1,452 @@
+[
+  {
+    "accessionNumber": "12.184",
+    "creditLine": "Gift of Edward S. Harkness, 1912",
+    "dimensions": [
+      1047,
+      2000
+    ],
+    "group": "stone",
+    "isPublicDomain": true,
+    "labels": [
+      "Stela of Mentuwoser",
+      "Стела Ментуусера",
+      "Mentuuser stelasi"
+    ],
+    "license": "CC0-1.0",
+    "medium": "Limestone, paint",
+    "metadataDate": "2026-09-09T04:58:15.453Z",
+    "objectBeginDate": -1944,
+    "objectDate": "ca. 1944 B.C.",
+    "objectEndDate": -1944,
+    "objectID": 544320,
+    "objectURL": "https://www.metmuseum.org/art/collection/search/544320",
+    "patches": [
+      {
+        "key": "a1",
+        "sha256": "91af5331492892f5640fae3d5514d8b8e94ca710459a3224ddde73293e0ab528",
+        "xywh": [
+          426,
+          117,
+          63,
+          84
+        ]
+      },
+      {
+        "key": "a2",
+        "sha256": "dc0541c4aab68b1177dc63ddb3ea67017587ac7be43988b8c09adc61744609e2",
+        "xywh": [
+          686,
+          120,
+          55,
+          69
+        ]
+      },
+      {
+        "key": "a3",
+        "sha256": "64235ae2b3f62252e5607e0d25a5fc459f75a929b0cbc86a26f5ac608ed3f9b7",
+        "xywh": [
+          885,
+          239,
+          63,
+          87
+        ]
+      },
+      {
+        "key": "b1",
+        "sha256": "9bed5e27c64cdd736a69351693536610f82d23de1b7b2a7f2c52bd2e96d51c85",
+        "xywh": [
+          619,
+          118,
+          77,
+          85
+        ]
+      },
+      {
+        "key": "b2",
+        "sha256": "d410f564b683cb51ad7fd73849ca3659d75bd807de4fa48badc0f27a11ec3762",
+        "xywh": [
+          405,
+          237,
+          79,
+          87
+        ]
+      },
+      {
+        "key": "b3",
+        "sha256": "9c2531505569b0e28b1993bc6622a9113b330d27a01afafcddc8ccf66894cf9d",
+        "xywh": [
+          569,
+          236,
+          86,
+          92
+        ]
+      },
+      {
+        "key": "c1",
+        "sha256": "43cbfed9ac7b33b4023555e434b65d0ea0b7c5ad96f6889474c7b7c80a6865e5",
+        "xywh": [
+          300,
+          120,
+          69,
+          44
+        ]
+      },
+      {
+        "key": "c2",
+        "sha256": "f9520ef0a1680bc6fd5ffa0ffbca5b0c47038825657c01079bf8a8ba4c182945",
+        "xywh": [
+          156,
+          148,
+          76,
+          46
+        ]
+      },
+      {
+        "key": "c3",
+        "sha256": "04e2a9dc6c2aca817f878995866c9104b8478701243b387a4533cda4103433e7",
+        "xywh": [
+          348,
+          152,
+          69,
+          43
+        ]
+      },
+      {
+        "key": "d1",
+        "sha256": "53e16361c4d1325c583c9d6f091f7873b2277513749d2af20e704f8b475ef967",
+        "xywh": [
+          725,
+          181,
+          108,
+          69
+        ]
+      },
+      {
+        "key": "d2",
+        "sha256": "fd14a64395153d08e3fa547aeb2f7682aaa1f953cab87627557f83dc05d83fa3",
+        "xywh": [
+          507,
+          235,
+          100,
+          61
+        ]
+      },
+      {
+        "key": "d3",
+        "sha256": "58fb238b7f964529763b3dd05a23c16388df069bc6734d2e7aeb25c2ac9bcf0b",
+        "xywh": [
+          320,
+          239,
+          79,
+          45
+        ]
+      }
+    ],
+    "primaryImage": "https://images.metmuseum.org/CRDImages/eg/original/DP322064.jpg",
+    "retrieved": "2026-12-13",
+    "review": "pending",
+    "revision": "48b07dabc3784753f317d85aa958953be3beff4d",
+    "rights": "The Metropolitan Museum of Art, New York · Open Access · CC0",
+    "sha256": "577837f7cc1fabca01be8860e3f30cc8ac10e61e895e441351a8da6b74c5f05a",
+    "source_sha256": "5ebf0ffc0d2a8611e8f1874d40eeb1d3b8fe5aedadc91b212acd251d114ec119",
+    "title": "Stela of the Steward Mentuwoser",
+    "training": false
+  },
+  {
+    "accessionNumber": "86.11.388",
+    "creditLine": "Purchase, 1886",
+    "dimensions": [
+      1599,
+      2000
+    ],
+    "group": "clay",
+    "isPublicDomain": true,
+    "labels": [
+      "Sealed Babylonian tablet",
+      "Вавилонская табличка с печатью",
+      "Muhrli Bobil lavhasi"
+    ],
+    "license": "CC0-1.0",
+    "medium": "Clay",
+    "metadataDate": "2026-05-22T04:54:49.817Z",
+    "objectBeginDate": -1745,
+    "objectDate": "ca. 1745 BCE",
+    "objectEndDate": -1745,
+    "objectID": 322006,
+    "objectURL": "https://www.metmuseum.org/art/collection/search/322006",
+    "patches": [
+      {
+        "key": "322006-0",
+        "sha256": "fb88dd5173561a5d57301328608613c6cc7ed9f74ec7857ed3983c843411fa7d",
+        "xywh": [
+          575,
+          736,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "322006-1",
+        "sha256": "09fcf927ccb467e4fe507cb873a60422eac0fa8ae178c8c6fe6c7c094f877d9f",
+        "xywh": [
+          575,
+          1136,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "322006-2",
+        "sha256": "681b1a0d45c0d497389d9c0463606936a8c73ac3a3a6b75e99da8a4d2f2d7e70",
+        "xywh": [
+          895,
+          736,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "322006-3",
+        "sha256": "791ca25232c949ba9879dc1a8748637452f8db4bdffc8673628b50a5186f3665",
+        "xywh": [
+          895,
+          1136,
+          128,
+          128
+        ]
+      }
+    ],
+    "primaryImage": "https://images.metmuseum.org/CRDImages/an/original/DP-32725-001.jpg",
+    "retrieved": "2026-12-13",
+    "review": "pending",
+    "revision": "48b07dabc3784753f317d85aa958953be3beff4d",
+    "rights": "The Metropolitan Museum of Art, New York · Open Access · CC0",
+    "sha256": "4575bb3e47462b683c58901b0bc453ce509ac6595017f0a40d8a166e803687d3",
+    "source_sha256": "4c625787ee534622c9a317fd79791cd887780fc439e0730c359b132d71d1491a",
+    "title": "Cuneiform tablet impressed with cylinder seal: docket",
+    "training": false
+  },
+  {
+    "accessionNumber": "31.72.3",
+    "creditLine": "Gift of John D. Rockefeller Jr., 1931",
+    "dimensions": [
+      1592,
+      2000
+    ],
+    "group": "stone",
+    "isPublicDomain": true,
+    "labels": [
+      "Assyrian relief panel",
+      "Ассирийский рельеф",
+      "Ossuriya bo‘rtma tasviri"
+    ],
+    "license": "CC0-1.0",
+    "medium": "Gypsum alabaster",
+    "metadataDate": "2026-08-08T04:52:42.977Z",
+    "objectBeginDate": -883,
+    "objectDate": "ca. 883–859 BCE",
+    "objectEndDate": -859,
+    "objectID": 322595,
+    "objectURL": "https://www.metmuseum.org/art/collection/search/322595",
+    "patches": [
+      {
+        "key": "322595-0",
+        "sha256": "2863fc145ef865e6912663941f7366c4d4cee71543ef936a15a92cf7fa5a7822",
+        "xywh": [
+          572,
+          736,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "322595-1",
+        "sha256": "a7c6904c74404a6e3a7b2c6f1e10147c3e72c84ae5e093667de7f05835beb38a",
+        "xywh": [
+          572,
+          1136,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "322595-2",
+        "sha256": "16772c027f0e99b0a8446d19e40e7cfe68afc05f2ed33df8538df06ecda6b6b0",
+        "xywh": [
+          891,
+          736,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "322595-3",
+        "sha256": "a3498df666b1fc40dde404ce3d8485ed4d41bf02d939dd5f7bf1f3f9709911b2",
+        "xywh": [
+          891,
+          1136,
+          128,
+          128
+        ]
+      }
+    ],
+    "primaryImage": "https://images.metmuseum.org/CRDImages/an/original/DP355696.jpg",
+    "retrieved": "2026-12-13",
+    "review": "pending",
+    "revision": "48b07dabc3784753f317d85aa958953be3beff4d",
+    "rights": "The Metropolitan Museum of Art, New York · Open Access · CC0",
+    "sha256": "ab7459024afc84eef79b1876974d0632af998b104e377c71201a9fa75664dc4e",
+    "source_sha256": "e70aa82f26f9f6d65b8967da573b51c463f44b897e7c21cdbe2443ebd398be7f",
+    "title": "Relief panel",
+    "training": false
+  },
+  {
+    "accessionNumber": "54.136.2a–d",
+    "creditLine": "Gift of Edith A. Van Wyck, 1954",
+    "dimensions": [
+      1499,
+      2000
+    ],
+    "group": "stone",
+    "isPublicDomain": true,
+    "labels": [
+      "Cuneiform fragment",
+      "Фрагмент клинописной надписи",
+      "Mixxat parchasi"
+    ],
+    "license": "CC0-1.0",
+    "medium": "Stone",
+    "metadataDate": "2025-06-10T04:50:22.027Z",
+    "objectBeginDate": -700,
+    "objectDate": "ca. 7th century BCE",
+    "objectEndDate": -600,
+    "objectID": 324407,
+    "objectURL": "https://www.metmuseum.org/art/collection/search/324407",
+    "patches": [
+      {
+        "key": "324407-0",
+        "sha256": "3354747037b6fd8c1a3b01cfcb26ee422692246a4a03a57da767b9f122a6d132",
+        "xywh": [
+          535,
+          736,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "324407-1",
+        "sha256": "d62da911d5bf1c0a34bd17a3397f5e00e6c5cfb171886c6fa58b0eb04a278267",
+        "xywh": [
+          535,
+          1136,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "324407-2",
+        "sha256": "50641aa9d34caace911e41be03f573a62957da51dcc06188a6fb5867749c9668",
+        "xywh": [
+          835,
+          736,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "324407-3",
+        "sha256": "03ea3969f8c019fbf9d49a64a6234b72f17a95d4b58bf167b0d54ee173b070b6",
+        "xywh": [
+          835,
+          1136,
+          128,
+          128
+        ]
+      }
+    ],
+    "primaryImage": "https://images.metmuseum.org/CRDImages/an/original/DP-40496-001.jpg",
+    "retrieved": "2026-12-13",
+    "review": "pending",
+    "revision": "48b07dabc3784753f317d85aa958953be3beff4d",
+    "rights": "The Metropolitan Museum of Art, New York · Open Access · CC0",
+    "sha256": "956016fdfaacf153c66985ab3688fef21cf5bb777111a92cd51e0faee116c4ed",
+    "source_sha256": "36d06785edbb5643582651d4da46faba029e5fedfd000296c7348a7ed55c7bf6",
+    "title": "Fragmentary cuneiform inscription",
+    "training": false
+  },
+  {
+    "accessionNumber": "1988.433.2",
+    "creditLine": "Purchase, Raymond and Beverly Sackler Gift, 1988",
+    "dimensions": [
+      1500,
+      2000
+    ],
+    "group": "clay",
+    "isPublicDomain": true,
+    "labels": [
+      "Sumerian grain tablet",
+      "Шумерская табличка учёта зерна",
+      "Shumer don hisobi lavhasi"
+    ],
+    "license": "CC0-1.0",
+    "medium": "Clay",
+    "metadataDate": "2026-10-06T04:59:37.62Z",
+    "objectBeginDate": -3100,
+    "objectDate": "ca. 3100–2900 BCE",
+    "objectEndDate": -2900,
+    "objectID": 327384,
+    "objectURL": "https://www.metmuseum.org/art/collection/search/327384",
+    "patches": [
+      {
+        "key": "327384-0",
+        "sha256": "b133d4de80b0ef1ccf0d6f21c1c49880b80f081bff7af018b389eeaf7e4f1f6c",
+        "xywh": [
+          536,
+          736,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "327384-1",
+        "sha256": "a81278847f91fd547ab27de24514e459d9adcee1ae63bd7d4937e13beff07851",
+        "xywh": [
+          536,
+          1136,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "327384-2",
+        "sha256": "556eab37fe6f125dca74c82f4fff43602f72d0d9d4e054b7666ea70c2d6c67d6",
+        "xywh": [
+          836,
+          736,
+          128,
+          128
+        ]
+      },
+      {
+        "key": "327384-3",
+        "sha256": "dde7b35dec194d5ab16be9093c7340fec22061b3b34ace14fa42e1be93797915",
+        "xywh": [
+          836,
+          1136,
+          128,
+          128
+        ]
+      }
+    ],
+    "primaryImage": "https://images.metmuseum.org/CRDImages/an/original/DP297593.jpg",
+    "retrieved": "2026-12-13",
+    "review": "pending",
+    "revision": "48b07dabc3784753f317d85aa958953be3beff4d",
+    "rights": "The Metropolitan Museum of Art, New York · Open Access · CC0",
+    "sha256": "0f4cd78e747a7e410fac932dced9c806b46bf16f9a531cb0779b0ca06f20f3f0",
+    "source_sha256": "f98bec6fec708b7450f646175cd52c9b4dd649915f15a508f4c7bef42dd1c81d",
+    "title": "Cuneiform tablet: administrative account concerning the distribution of barley and emmer",
+    "training": false
+  }
+]
