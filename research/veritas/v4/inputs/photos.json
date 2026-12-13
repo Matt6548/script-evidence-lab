@@ -1,0 +1,571 @@
+{
+  "museum": {
+    "brickstamp": {
+      "license": "CC-BY-NC-SA-4.0",
+      "license_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6",
+      "n": 146,
+      "photos": [
+        {
+          "index": 18,
+          "path": "images/DSCN3207.JPG",
+          "sha256": "bf64fe64bec39f451db9d2c794f10d712182cdeb7ca4b3bd96b55237cbc60ec7",
+          "size": [
+            4000,
+            3000
+          ]
+        },
+        {
+          "index": 19,
+          "path": "images/DSCN3208.JPG",
+          "sha256": "2b5a34a00a1f09e48e008c69b6fee4f8c7bf7f569916b8afff07f729bf03a3e8",
+          "size": [
+            4000,
+            3000
+          ]
+        },
+        {
+          "index": 54,
+          "path": "images/DSCN3243.JPG",
+          "sha256": "bcab8616253e2c13525aebc7ae53f9d86f7a4e2212b233113132fe6201ef6ba9",
+          "size": [
+            4000,
+            3000
+          ]
+        },
+        {
+          "index": 55,
+          "path": "images/DSCN3244.JPG",
+          "sha256": "46f1a9a8ba75742a3606ff8a580b98add57b7575143b6899753d1db3ae5deeac",
+          "size": [
+            4000,
+            3000
+          ]
+        },
+        {
+          "index": 90,
+          "path": "images/IMG_20170124_114200.jpg",
+          "sha256": "5f5a726c3cf93de7e54d4350814a43127352d27020f5e5f99f92c1c6871bd94b",
+          "size": [
+            3036,
+            4048
+          ]
+        },
+        {
+          "index": 91,
+          "path": "images/IMG_20170124_114202.jpg",
+          "sha256": "eb31711d7d8e03fb46ccbd5d559e0c9857f544e3c057f371f3ec0d5e049e307c",
+          "size": [
+            3036,
+            4048
+          ]
+        },
+        {
+          "index": 126,
+          "path": "images/IMG_20170124_115019.jpg",
+          "sha256": "262b726b7beda6397cdf7528f299ffbd3c8cc17c59dfa51111c9cf00efbd5caf",
+          "size": [
+            3036,
+            4048
+          ]
+        },
+        {
+          "index": 127,
+          "path": "images/IMG_20170124_115021.jpg",
+          "sha256": "ce53616fa6bae964f6f2c4706e53b59da78f64eee9ff4f2caf28e11ed4fdf009",
+          "size": [
+            3036,
+            4048
+          ]
+        }
+      ],
+      "source": "https://github.com/BritishMuseumDH/brickstamp/tree/28ce7a0bbfd31434318d52b0e3cb6a752d152af0"
+    },
+    "cippus": {
+      "license": "CC-BY-NC-SA-4.0",
+      "license_sha256": "58032a8173195237068ab02d429948bc3233d8e6858d1b9ddfdc47e3bbc3d847",
+      "n": 145,
+      "photos": [
+        {
+          "index": 18,
+          "path": "images/IMG_20161101_152635.jpg",
+          "sha256": "ac8bf2552e895dfabdd6b82b7c00a6e657e2bc8a1620036b2ae24500ad2be15f",
+          "size": [
+            2610,
+            4640
+          ]
+        },
+        {
+          "index": 19,
+          "path": "images/IMG_20161101_152637.jpg",
+          "sha256": "138adab0db97e01385a498c60572c08511e4ed55c7fd57204305c5876c5dbf79",
+          "size": [
+            2610,
+            4640
+          ]
+        },
+        {
+          "index": 54,
+          "path": "images/IMG_20161101_152750.jpg",
+          "sha256": "d5e98470b80a8387f543005c5264af5b79c0e0f4db6d8555ac93779225bee4ad",
+          "size": [
+            2610,
+            4640
+          ]
+        },
+        {
+          "index": 55,
+          "path": "images/IMG_20161101_152751.jpg",
+          "sha256": "5efc203db4ba302e3c54ce0174671036afd435a6f6d615339de6579be50a688a",
+          "size": [
+            2610,
+            4640
+          ]
+        },
+        {
+          "index": 90,
+          "path": "images/IMG_20161101_152950.jpg",
+          "sha256": "e99681b0180640446ec0d687763e74e7a8d47ce550366d4c8c84ea923d668be3",
+          "size": [
+            2610,
+            4640
+          ]
+        },
+        {
+          "index": 91,
+          "path": "images/IMG_20161101_152952.jpg",
+          "sha256": "ff40b1e5981ae45af4bfedc47bdcf0efb19a02c777eef483e3c115442d430085",
+          "size": [
+            2610,
+            4640
+          ]
+        },
+        {
+          "index": 126,
+          "path": "images/IMG_20161101_153133.jpg",
+          "sha256": "1e6c5b4ab595fb56a4e99377ce24868f09bbab061bacad133b98057d7602c398",
+          "size": [
+            2610,
+            4640
+          ]
+        },
+        {
+          "index": 127,
+          "path": "images/IMG_20161101_153134.jpg",
+          "sha256": "0e22fc622d524dd8b8e3981595d749f4d5693dc64673c62e18edb6a82feaa6b4",
+          "size": [
+            2610,
+            4640
+          ]
+        }
+      ],
+      "source": "https://github.com/BritishMuseumDH/cippus/tree/a780e2b38767d9e66530e5d7d87088f683b43411"
+    },
+    "claudiaOlympias": {
+      "license": "CC-BY-NC-SA-4.0",
+      "license_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6",
+      "n": 138,
+      "photos": [
+        {
+          "index": 16,
+          "path": "images/DSC_1082.JPG",
+          "sha256": "350348c04e416f3224dacf96816bb54a6db6ec651a8860dd55fcc51826f8eb3f",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 17,
+          "path": "images/DSC_1083.JPG",
+          "sha256": "45a91d56cdc25248b98ffb383dee428a5a967c1eae633d2e71e253257a0ed76b",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 50,
+          "path": "images/DSC_1116.JPG",
+          "sha256": "dd2d4d379e8606151cb84492d2cfa389401ef37dc80bf0781e5ec09e54c9d01d",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 51,
+          "path": "images/DSC_1117.JPG",
+          "sha256": "21a59b4baaa9e4b2838fe67ff01ebdcb54d8582cb3de9c47a0c4ed0a09199048",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 86,
+          "path": "images/DSC_1152.JPG",
+          "sha256": "a6ba4267dbd54d7eeba92c6c4f569b3f2c1db6b3e27368b7f6b8adb872925e34",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 87,
+          "path": "images/DSC_1153.JPG",
+          "sha256": "4e9cff0e289512a7cc95f6657dbd7acf562d8b1be7a505897c86f56bb66f2f68",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 120,
+          "path": "images/DSC_1186.JPG",
+          "sha256": "74b28d371bd02ad89e21e2f25d50ccea8ccdcf225cc024d4af4418babdebd1ac",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 121,
+          "path": "images/DSC_1187.JPG",
+          "sha256": "ac1d080c0df0f94d8cf4ea799b0a65c699e6113926fd06144ee2b3b0d2499f5c",
+          "size": [
+            4928,
+            3264
+          ]
+        }
+      ],
+      "source": "https://github.com/BritishMuseumDH/claudiaOlympias/tree/f1bc7ea9b90c089d3eedbbd724bb450642f3338d"
+    },
+    "cuneiformK4330": {
+      "license": "CC-BY-NC-SA-4.0",
+      "license_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6",
+      "n": 146,
+      "photos": [
+        {
+          "index": 18,
+          "path": "images/DSC_0742.JPG",
+          "sha256": "dd513efc56f0158257fedb0dd854d9cff8a3283ccd11e7224291568e5b0360e4",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 19,
+          "path": "images/DSC_0743.JPG",
+          "sha256": "adf38754b34f8e06db209cdca463592dbdfd650aa99d9e61e6c66339bb43d7fb",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 54,
+          "path": "images/DSC_0778.JPG",
+          "sha256": "c28f8515c6f6bb103c7855eddfe0eea21e692438156bc152ebd4acdbf1b880e8",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 55,
+          "path": "images/DSC_0779.JPG",
+          "sha256": "6f5167e79bf0bd8c9237944b6f966e295283ce9ef9680b1a569bf0bc7156ead9",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 90,
+          "path": "images/DSC_0814.JPG",
+          "sha256": "fb437181e2170e2e7b79ffd3ff4be0c3904a799597b25a03eefb0966aebae516",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 91,
+          "path": "images/DSC_0815.JPG",
+          "sha256": "7051454ebb47ef64293dba697dd6bafff64f2cdd5686ac355b481dcbe25c3219",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 126,
+          "path": "images/DSC_0850.JPG",
+          "sha256": "0e34b3f9c9ef9810e12d6c451dd6df44379bc1f4596ca05a02b2f38c034c722d",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 127,
+          "path": "images/DSC_0851.JPG",
+          "sha256": "f76c6d8a86b87fe60e5c8b84cdcb2982737ad2b918d1b2f2445828ee5e402ac5",
+          "size": [
+            4928,
+            3264
+          ]
+        }
+      ],
+      "source": "https://github.com/BritishMuseumDH/cuneiformK4330/tree/0925e702669c8110abce8f58521c96f0d73a823e"
+    },
+    "rosettaStone": {
+      "license": "CC-BY-NC-SA-4.0",
+      "license_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6",
+      "n": 292,
+      "photos": [
+        {
+          "index": 36,
+          "path": "images/DSC02111.JPG",
+          "sha256": "ae4ce6d935e5901d9ff98662910ecf06fcee8e2bffa845cb2d0fd7c5ef559555",
+          "size": [
+            6000,
+            3376
+          ]
+        },
+        {
+          "index": 37,
+          "path": "images/DSC02112.JPG",
+          "sha256": "ad4ee25159a4fc771eeb0027acf2c466bb24b336ab64a29e5d1f6dec7cec7c37",
+          "size": [
+            6000,
+            3376
+          ]
+        },
+        {
+          "index": 108,
+          "path": "images/DSC02183.JPG",
+          "sha256": "602b7a9e8749030e03c11f763e4b17f0f9fb0e64f0101d1a9ae09d9929a4c7d5",
+          "size": [
+            6000,
+            3376
+          ]
+        },
+        {
+          "index": 109,
+          "path": "images/DSC02184.JPG",
+          "sha256": "d814a2451db6eafd37adb08e96c5993869e757e3e0679b3ddc6816e1e9124db9",
+          "size": [
+            6000,
+            3376
+          ]
+        },
+        {
+          "index": 182,
+          "path": "images/DSC02257.JPG",
+          "sha256": "51edd14facba3ed6a42984dc6fe83eb0ea09a477b7405d0e15cf1cba18c53bd5",
+          "size": [
+            6000,
+            3376
+          ]
+        },
+        {
+          "index": 183,
+          "path": "images/DSC02258.JPG",
+          "sha256": "4ea8a3c3923ee6ba52a49e52a19027d1b4226854f4adda323f7ad1c3518a1127",
+          "size": [
+            6000,
+            3376
+          ]
+        },
+        {
+          "index": 254,
+          "path": "images/DSC02347.JPG",
+          "sha256": "a9262cb48bcf51642296adbed0f014d3649638e67b1f85a0f07ce0bf2703bf6d",
+          "size": [
+            6000,
+            3376
+          ]
+        },
+        {
+          "index": 255,
+          "path": "images/DSC02348.JPG",
+          "sha256": "80357a39d8fd4e3b771a36fbc7ee8b900b511756cec42dc6c63a02eeab813b6f",
+          "size": [
+            6000,
+            3376
+          ]
+        }
+      ],
+      "source": "https://github.com/BritishMuseumDH/rosettaStone/tree/96af4648a721fa4aa4fd9098301b7ca706900c23"
+    },
+    "stelaDeniuenkhonsu": {
+      "license": "CC-BY-NC-SA-4.0",
+      "license_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6",
+      "n": 111,
+      "photos": [
+        {
+          "index": 12,
+          "path": "images/DSC_0448.JPG",
+          "sha256": "15402c8f99ab5addd1e30ef27ac500daf15ae9381ca57f597c531541ae8ec0ec",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 13,
+          "path": "images/DSC_0449.JPG",
+          "sha256": "7c466a0c05d7e2914792ebf21f600f7686dd2b1ca597c9d7988b47c3b6ad503e",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 40,
+          "path": "images/DSC_0476.JPG",
+          "sha256": "ba37fe819b7054b0e94d56008c83d9fb29f27baf83677d60146d570271a3c1dc",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 41,
+          "path": "images/DSC_0477.JPG",
+          "sha256": "6163126ee3a71ce2afe5310f95659210fdba1607fdc5ba43d7591c43829218b2",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 68,
+          "path": "images/DSC_0504.JPG",
+          "sha256": "a913dbdad832889fe230f921ea89cede4d886de66a2a320faabd6f84a40a589e",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 69,
+          "path": "images/DSC_0505.JPG",
+          "sha256": "f9dcdb2e5fdc2674a09ace005a5435e8df7a0a69c6d9fce50e5c0ce796b3d0cc",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 96,
+          "path": "images/DSC_0532.JPG",
+          "sha256": "f7f18d3a8d67ea960233184b9df6120fb526c144069476fa767fcf581f7bbced",
+          "size": [
+            4928,
+            3264
+          ]
+        },
+        {
+          "index": 97,
+          "path": "images/DSC_0533.JPG",
+          "sha256": "19936ed7772472620d2956be855fa48a34bb005a2e7c67026fcc9f4ca3c8c560",
+          "size": [
+            4928,
+            3264
+          ]
+        }
+      ],
+      "source": "https://github.com/BritishMuseumDH/stelaDeniuenkhonsu/tree/e1ff09db964e1eba6e9df12d2cc3f2ce5e3df435"
+    },
+    "vespasian": {
+      "license": "CC-BY-NC-SA-4.0",
+      "license_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6",
+      "n": 74,
+      "photos": [
+        {
+          "index": 8,
+          "path": "images/IMG_1865.JPG",
+          "sha256": "f65b6f77f8fa49eeba16f5b87d99a45c1d7f6705d5d4f474e3095b8c703946bf",
+          "size": [
+            5184,
+            3456
+          ]
+        },
+        {
+          "index": 9,
+          "path": "images/IMG_1866.JPG",
+          "sha256": "0ff2052d4815384b1034c115f6fcf55c366a4e5b9675512b67dfc60908e4be83",
+          "size": [
+            5184,
+            3456
+          ]
+        },
+        {
+          "index": 26,
+          "path": "images/IMG_1883.JPG",
+          "sha256": "af9c7963fc51e8df8d784739cf9d76cc60c290c5877634587e493f438ddaf4be",
+          "size": [
+            5184,
+            3456
+          ]
+        },
+        {
+          "index": 27,
+          "path": "images/IMG_1884.JPG",
+          "sha256": "1d21cb30c0f3ee942da1fa162bbc42c6acd3a9c519285a0bdc9b61e7e6074479",
+          "size": [
+            5184,
+            3456
+          ]
+        },
+        {
+          "index": 46,
+          "path": "images/IMG_1903.JPG",
+          "sha256": "9bbb5edbd37f24f4d09d6b2038cb95cd88ed1ea0fcfc2594c1d420418d3180e2",
+          "size": [
+            5184,
+            3456
+          ]
+        },
+        {
+          "index": 47,
+          "path": "images/IMG_1904.JPG",
+          "sha256": "e1e19046d0c175d54e7bf1ce344a624b7c781db81baab59f840880d6f1a91e29",
+          "size": [
+            5184,
+            3456
+          ]
+        },
+        {
+          "index": 64,
+          "path": "images/IMG_1921.JPG",
+          "sha256": "9208973e54a0d6e37b7e759392c7650f74ef134802b76b75fb7c131e8df4ae92",
+          "size": [
+            5184,
+            3456
+          ]
+        },
+        {
+          "index": 65,
+          "path": "images/IMG_1922.JPG",
+          "sha256": "defb706a4f3cbb18b1fb966a177fa3de06fd8621f056dc11feece80f8460a5d0",
+          "size": [
+            5184,
+            3456
+          ]
+        }
+      ],
+      "source": "https://github.com/BritishMuseumDH/vespasian/tree/57e81509a39f4470c949de44220fef1398012c4e"
+    }
+  },
+  "review": "pending",
+  "signs": {
+    "license": "CC-BY-SA-4.0",
+    "sha256": "6ce21dfa053e4b23021ed6ac0d65d7975728a7c3a6e860fb1eb4974e28e8067c",
+    "source": "https://github.com/rois-codh/kmnist/blob/eb78dc13345cb00a9ced461e9be277f845534dff/images/kkanji_examples.png"
+  },
+  "training": false
+}

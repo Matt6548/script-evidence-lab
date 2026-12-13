@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "dedication": 95,
+    "funerary": 100
+  },
+  "eligible": 3040,
+  "malformed": [
+    {
+      "path": "inscriptions/8/2/HD071378.xml",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "inscriptions/8/3/HD072745.xml",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "inscriptions/8/1/HD070403.xml",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "inscriptions/8/3/HD072755.xml",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "inscriptions/8/2/HD071377.xml",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    }
+  ],
+  "place": 1808,
+  "pool": 39504,
+  "quota": 1037,
+  "reviewed": 39504,
+  "revision": "45f166654ab4551a1954617a0df8e56fa7724ccb"
+}
