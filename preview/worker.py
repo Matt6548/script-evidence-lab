@@ -20,6 +20,13 @@ from .protocol import (
     verified,
 )
 
+# Only the JSONL parser differs. Keep the scientific code and both reference
+# indexes anchored to the V1 source, and distinguish live runs from exhibits.
+WORKER_PIN = "1bedd40a03863bf04b0f3658cf42dcc81da1f355"
+RUNTIME_FILES = {
+    **FILES,
+    "core.py": "79621622a2fe0eac7ea7fae413f40ca653ea41632f2b35b84fcda1671757d1f6",
+}
 SLOTS = BoundedSemaphore(2)
 RUNTIME = ROOT / ".veritas"
 
@@ -30,9 +37,10 @@ class Unavailable(Exception):
 
 def stage():
     """Extract by object id, never execute branch tips or install from the network."""
-    for name, expected in FILES.items():
+    for name, expected in RUNTIME_FILES.items():
+        revision = WORKER_PIN if name == "core.py" else PIN
         data = subprocess.check_output(
-            ["git", "show", f"{PIN}:research/veritas/{name}"], cwd=ROOT
+            ["git", "show", f"{revision}:research/veritas/{name}"], cwd=ROOT
         )
         if digest(data) != expected:
             raise ValueError("unexpected source")
@@ -52,7 +60,11 @@ def accept(key, ticket, request_bytes, reply):
         or value["digest"] != digest(request_bytes)
     ):
         raise ValueError("wrong binding")
-    return evidence(key, value["result"])
+    report = evidence(key, value["result"])
+    report["version"] = WORKER_PIN
+    report["parameters"]["core_sha256"] = RUNTIME_FILES["core.py"]
+    report["parameters"]["index_revision"] = PIN
+    return report
 
 
 def execute(key):
@@ -63,7 +75,7 @@ def execute(key):
         ticket = secrets.token_hex(32)
         data = canonical(query)
         with tempfile.TemporaryDirectory() as folder, tempfile.TemporaryFile() as out:
-            for name, expected in FILES.items():
+            for name, expected in RUNTIME_FILES.items():
                 dest = Path(folder) / name
                 dest.parent.mkdir(exist_ok=True, parents=True)
                 dest.write_bytes(verified(RUNTIME / name, expected))

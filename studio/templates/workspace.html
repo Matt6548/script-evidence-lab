@@ -9,6 +9,6 @@
 <button data-loading="{{ t.wait }}">{{ t.reproduce }}</button>
 </form></details>{% endif %}
 <div class="grid">{% for r in records %}<a href="/record/{{ r.id }}/" class="card">
-{% if r.preview %}<div class="thumb"><img src="/record/{{ r.id }}/image/" alt=""></div>{% endif %}
+{% if r.preview_available %}<div class="thumb"><img src="/record/{{ r.id }}/image/" alt=""></div>{% endif %}
 <div class="summary"><div class="tag">{% if user == r.owner %}{{ t.private }}{% else %}{{ t.shared }}{% endif %} · {{ r.extension }}</div><h3>{{ r.title }}</h3>@{{ r.owner.username }}</div></a>{% empty %}<p>{{ t.empty }}</p>{% endfor %}</div></section>
 {% endblock %}

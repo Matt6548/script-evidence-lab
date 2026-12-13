@@ -6,12 +6,16 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DEBUG = False
-PREVIEW = os.getenv("LAB_MODE", "local") == "preview"
+MODE = os.getenv("LAB_MODE", "local")
+PREVIEW = MODE == "preview"
 if PREVIEW:
     SECRET_KEY = os.environ["LAB_SECRET"]
     ALLOWED_HOSTS = [os.environ["LAB_HOST"]]
     if len(SECRET_KEY) < 50 or "*" in ALLOWED_HOSTS[0]:
         raise RuntimeError("Use a random secret and a specific preview host")
+elif MODE == "visitor":
+    SECRET_KEY = secrets.token_urlsafe(64)
+    ALLOWED_HOSTS = ["localhost", "127.0.0.1", "[::1]"]
 else:
     key = BASE_DIR / ".local-key"
     if not key.exists():
@@ -107,7 +111,6 @@ LOGGING = {
     },
 }
 
-MODE = os.getenv("LAB_MODE", "local")
 if MODE not in ("local", "visitor", "preview"):
     raise RuntimeError("Unknown LAB_MODE")
 GUEST_MIDDLEWARE = [

@@ -179,7 +179,16 @@ class LiveWorker(TestCase):
         for key in CASES:
             original, run = worker.execute(key)
             self.assertEqual(run["input_sha256"], digest(original))
-            self.assertEqual(run, evidence(key, CASES[key]["result"]))
+            self.assertEqual(run["version"], worker.WORKER_PIN)
+            self.assertEqual(run["parameters"]["index_revision"], worker.PIN)
+            self.assertEqual(
+                run["parameters"]["core_sha256"], worker.RUNTIME_FILES["core.py"]
+            )
+            self.assertEqual(
+                run["parameters"]["response_sha256"],
+                digest(canonical(CASES[key]["result"])),
+            )
+            self.assertTrue(Run({"payload": canonical(run).decode()}).is_valid())
 
     def test_timeout(self):
         with (
