@@ -114,3 +114,18 @@ if (one(".readings")) {
   }
   readings.forEach((input) => (input.oninput = compareLines));
 }
+if (one("#run-local")) {
+  const form = one("#run-local");
+  const submit = form.querySelector("button");
+  const initial = submit.textContent;
+  form.action = "/reproduce/" + one("#preset").value + "/";
+  form.onsubmit = () => {
+    form.action = "/reproduce/" + one("#preset").value + "/";
+    submit.disabled = true;
+    submit.textContent = submit.dataset.loading;
+  };
+  addEventListener("pageshow", () => {
+    submit.disabled = false;
+    submit.textContent = initial;
+  });
+}

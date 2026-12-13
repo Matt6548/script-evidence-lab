@@ -1,0 +1,62 @@
+home|Overview|Обзор|Umumiy
+lab|Evidence viewer|Анализ|Tahlil
+academy|Academy|Академия|Akademiya
+sources|Sources|Источники|Manbalar
+nav|Navigation|Навигация|Menyu
+preview|Research preview|Исследовательская версия|Tadqiqot namoyishi
+title|When signs|Если знаки|Belgilar
+accent|look alike|похожи|o‘xshash bo‘lsa
+intro|Compare handwritten Japanese characters and examine gaps in Latin inscriptions. See where the evidence supports a reading and where it runs out.|Сравните японские рукописные знаки и изучите утраты в латинских надписях. Узнайте, где заканчиваются свидетельства и начинаются догадки.|Yapon qo‘lyozma belgilarini solishtiring va lotin bitiklaridagi yo‘qolgan harflarni o‘rganing. Dalil qayerda tugab, taxmin qayerda boshlanishini ko‘ring.
+start|Examine a sign|Изучить знак|Belgini o‘rganish
+studies|Guided studies|Примеры исследований|Tadqiqot namunalari
+plate|Kuzushiji characters|Знаки кузусидзи|Kuzusiji belgilari
+platecaption|Example plate · detail|Фрагмент таблицы|Jadvaldan parcha
+shape|Visual comparison|Сравнение форм|Shakllarni solishtirish
+text|Text restoration|Восстановление текста|Matnni tiklash
+latin|A gap in a Latin dedication|Утрата в латинском посвящении|Lotincha bag‘ishlovdagi bo‘shliq
+stop|When to withhold a reading|Когда стоит воздержаться|Qachon xulosa qilmaslik kerak
+study1|Compare a selected crop with 190 reference shapes from the same plate.|Сопоставьте фрагмент со 190 образцами той же таблицы.|Parchani shu jadvaldagi 190 ta namuna bilan solishtiring.
+study2|Compare a pair of missing letters with an editor’s proposed reading.|Сравните варианты двух утраченных букв с редакторским чтением.|Yo‘qolgan ikki harf variantlarini muharrir talqini bilan solishtiring.
+study3|Inspect a real case where the model returns no candidates.|Изучите случай, когда алгоритм не предложил ни одного варианта.|Algoritm hech qanday variant bermagan holatni ko‘ring.
+original|Source crop|Фрагмент источника|Asl parcha
+processed|Binary mask|Бинарная маска|Ikkilik niqob
+zoom|Zoom|Масштаб|Masshtab
+crop|Select a crop|Выберите фрагмент|Parchani tanlang
+pixels|28 × 28 pixels · white pixels represent ink|28 × 28 пикселей · белый цвет обозначает штрихи|28 × 28 piksel · oq rang chiziqlarni bildiradi
+compare|Show research result|Показать результат|Natijani ko‘rish
+ranking|Ranked candidates|Ранжированные варианты|Saralangan variantlar
+method|Method|Метод|Usul
+notprob|Scores order these candidates only. They are not probabilities.|Баллы задают порядок вариантов в этом запросе. Это не вероятности.|Ballar faqat shu so‘rovdagi tartibni bildiradi. Ular ehtimollik emas.
+saved|Recorded offline result · review required|Результат локального запуска · нужна проверка|Mahalliy natija · tekshiruv zarur
+row|Row|Строка|Qator
+reading|Reading|Чтение|O‘qilish
+candidate|Selected candidate|Выбранный вариант|Tanlangan variant
+argument|Evidence and alternatives|Доводы и альтернативы|Dalillar va muqobil talqinlar
+different|The closest shape is from another row. The runner-up is from the query row. A small score difference changes which comparison comes first.|Первый образец из другой строки, второй — из исходной. Их баллы близки, и небольшое изменение может поменять порядок.|Eng yaqin shakl boshqa qatordan, ikkinchisi esa asl qatordan. Ozgina farq natijalar tartibini o‘zgartirishi mumkin.
+same|The closest sample shares the query row. This supports visual resemblance within this plate. The row is only a proxy for character class.|Первый образец из той же строки. Это согласуется со сходством на данной таблице. Строка служит лишь приближённой меткой класса.|Birinchi namuna shu qatordan. Bu jadval ichidagi o‘xshashlikni ko‘rsatadi. Qator belgi turining taxminiy ko‘rsatkichidir.
+warning|A shared stroke or clipped edge can affect rank. The result cannot identify a writer or establish meaning.|Общий штрих или обрезанный край могут изменить порядок. Авторство и значение знака установить нельзя.|Umumiy chiziq yoki kesilgan chet tartibga ta’sir qiladi. Muallif va ma’noni aniqlab bo‘lmaydi.
+maskmethod|Grayscale threshold 128. Gradient similarity contributes 90% of the score and connected shapes and holes 10%.|Порог яркости 128. Сходство градиентов даёт 90% балла, связных областей и отверстий — 10%.|Yorqinlik chegarasi 128. Gradient o‘xshashligi ballning 90 foizini, bog‘langan qismlar va teshiklar 10 foizini beradi.
+textmethod|An order-three character model scores letters in both directions, assuming a known gap width. Higher log scores rank first.|Символьная модель третьего порядка оценивает буквы в обоих направлениях при заданной длине утраты. Выше ставится больший логарифмический балл.|Uchinchi tartibli model harflarni ikki yo‘nalishda baholaydi. Bo‘shliq uzunligi berilgan. Kattaroq logarifmik ball avval keladi.
+edition|Normalized edition|Нормализованный текст|Me’yorlashtirilgan matn
+editor|Editorial proposal|Вариант редактора|Muharrir taklifi
+conflict|The model puts IO first. The editor’s II is absent from all five suggestions. The edition is a competing reading, not a measurement of the lost surface.|Модель ставит IO первым. Вариант редактора II не попал в пятёрку. Редакторское чтение нельзя приравнивать к наблюдению утраченной поверхности.|Model IO ni birinchi qo‘ydi. Muharrir taklif qilgan II beshlikka kirmadi. Muharrir talqini yo‘qolgan sirtni bevosita kuzatish o‘rnini bosa olmaydi.
+abstain|Insufficient evidence|Недостаточно данных|Dalil yetarli emas
+reason|The top two scores differ by less than the preset 0.25 log-score margin. No candidate is returned. A is the editor’s proposal only.|Разница двух лучших оценок меньше заданного порога 0,25. Алгоритм воздержался. Буква A предложена только редактором.|Eng yuqori ikki ball farqi 0,25 chegarasidan kichik. Algoritm javob bermadi. A faqat muharrir taklifidir.
+change|Line breaks, punctuation and expansions were removed. Question marks hide supplied letters. No photograph or translation is inferred.|Переносы, пунктуация и раскрытия сокращений удалены. Вопросительные знаки скрывают добавления редактора. Это не снимок и не перевод.|Satrlar, tinish belgilari va qisqartma izohlari olib tashlangan. So‘roqlar muharrir to‘ldirgan harflarni yashiradi. Bu surat yoki tarjima emas.
+sourcehead|Trace the evidence|Проверка источников|Dalilni tekshirish
+open|Open source record|Открыть оригинал|Manbani ochish
+limits|Where simpler methods won|Где простые методы победили|Sodda usul ustun kelgan holatlar
+tests|Exploratory results before abstention. Gradient alone matched the plate row in 72/100 cases versus 71/100 combined. The visual filter also admitted 9/9 artificial rings.|До отказов в ответе градиенты отдельно дали верную строку в 72/100 случаев, сочетание методов — в 71/100. Фильтр пропустил все 9 искусственных колец.|Javobdan tiyilishdan oldin gradientning o‘zi 72/100, birlashgan usul 71/100 holatda qatorni topdi. Filtr 9 ta sun’iy halqaning barchasini ham qabul qildi.
+scores|For one masked letter, the forward model ranked the reference first in 19/38 cases versus 16/38 in both directions. These tests do not establish historical accuracy.|Для одной скрытой буквы прямой метод дал верный первый вариант в 19/38 случаев, двунаправленный — в 16/38. Историческая точность не доказана.|Bitta yashirilgan harf uchun bir yo‘nalishli model 19/38, ikki yo‘nalishli model 16/38 holatda asl harfni birinchi qo‘ydi. Tarixiy aniqlik isbotlanmagan.
+report|Pilot report|Отчёт об эксперименте|Tajriba hisoboti
+guide|How to read a ranking|Как читать результаты|Natijalarni qanday o‘qish kerak
+quiz|If two signs are visually close, what can we conclude?|Если два знака похожи, какой вывод допустим?|Ikki belgi o‘xshash bo‘lsa, qanday xulosa qilish mumkin?
+answer1|They have the same meaning.|У них одно значение.|Ularning ma’nosi bir xil.
+answer2|The method found a visual parallel worth checking.|Метод нашёл сходство, которое стоит проверить.|Usul tekshirishga arziydigan o‘xshashlik topdi.
+yes|Correct. Compare the source, context and alternatives before drawing a conclusion.|Верно. Сверьте источник, контекст и альтернативы до вывода.|To‘g‘ri. Xulosa qilishdan oldin manba, kontekst va muqobil talqinlarni tekshiring.
+no|Try again. Similar outlines can occur in unrelated writing.|Попробуйте снова. Схожие контуры встречаются в несвязанных письменностях.|Qayta urinib ko‘ring. Aloqasiz yozuvlarda ham shakllar o‘xshash bo‘lishi mumkin.
+error|The image could not be verified or loaded. Reload this page.|Изображение не удалось проверить или загрузить. Обновите страницу.|Tasvir tekshirilmadi yoki yuklanmadi. Sahifani yangilang.
+loading|Loading specimen…|Загрузка материала…|Namuna yuklanmoqda…
+read|Read-only · public sources|Только просмотр · открытые источники|Faqat ko‘rish · ochiq manbalar
+back|Back to study|К примеру|Tadqiqotga qaytish
+next|Next study|Следующий пример|Keyingi namuna

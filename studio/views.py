@@ -17,6 +17,8 @@ from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.http import require_http_methods, require_POST
 
+from preview.protocol import CASES
+
 from . import forms
 from .language import words
 from .models import Entry, Record
@@ -180,7 +182,11 @@ def signout(request):
 
 @login_required
 def workspace(request):
-    return render(request, "workspace.html", {"records": objects_for(request.user)})
+    return render(
+        request,
+        "workspace.html",
+        {"records": objects_for(request.user), "presets": list(CASES)},
+    )
 
 
 @login_required

@@ -1,0 +1,46 @@
+{% extends "exhibit/base.html" %}
+{% block main %}
+<div class="casebar"><a class="sup" href="{{ base }}">← {{ x.home }}</a><span>{{ x.saved }}</span></div>
+<div class="heading"><h1>{% if shape %}{{ x.shape }}{% else %}{{ x.text }}{% endif %}</h1><a href="{{ base }}{{ slug }}/sources/">{{ x.sources }} →</a></div>
+<div class="grid">
+<section class="inspect">
+{% if shape %}
+<div class="between"><b>{{ x.crop }}</b><div class="picks">{% for crop in crops %}<a href="{{ base }}{{ crop }}/" aria-label="{{ x.crop }} {{ crop }}"><canvas data-glyph="{{ crop }}" width="28" height="28"></canvas>{% cycle 'A' 'B' 'C' %}</a>{% endfor %}</div></div>
+<div class="duo">
+<figure><figcaption>{{ x.original }}</figcaption><div><canvas width="28" height="28" data-glyph="{{ slug }}" aria-label="{{ x.original }} {{ slug }}"></canvas></div></figure>
+<figure><figcaption>{{ x.processed }}</figcaption><div><canvas data-binary width="28" height="28" data-glyph="{{ slug }}" aria-label="{{ x.processed }} {{ slug }}" aria-label="{{ x.original }} {{ slug }}"></canvas></div></figure></div>
+<div class="between"><code>{{ slug }} · x{{ row.xy.0 }} y{{ row.xy.1 }}</code>
+<label>{{ x.zoom }} <input type="range" min="1" max="2.5" step=".1" value="1" id="zoom"></label></div>
+<p>{{ x.pixels }}</p>
+{% else %}
+<div class="between"><b>{{ x.edition }}</b><code>{{ slug }}</code></div>
+<div class="latin" lang="la">{{ left }}<mark>{{ gap }}</mark>{{ right }}</div>
+<p>{{ x.change }}</p>
+{% endif %}
+<div class="method"><div class="sup">{{ x.method }} · veritas.v1</div><p>{% if shape %}{{ x.maskmethod }}{% else %}{{ x.textmethod }}{% endif %}</p></div>
+</section>
+<section class="panel">
+<div class="sup">{% if shape %}KMNIST{% else %}I.Sicily{% endif %} &nbsp; / &nbsp; {{ slug }}</div>
+<h2>{{ x.ranking }}</h2>
+<p id="status" data-error="{{ x.error }}" role="status">{% if shape %}{{ x.loading }}{% elif ranks %}{{ x.study2 }}{% else %}{{ x.study3 }}{% endif %}</p>
+<button class="btn" id="show" aria-expanded="false" aria-controls="list" {% if shape %}disabled{% endif %}>{{ x.compare }} <span>↓</span></button>
+<div id="list" hidden>
+{% if ranks %}
+<div class="ranks">{% for item in ranks %}
+<button class="rank" aria-pressed="false" data-label="{{ item.label }}">
+<span>0{{ forloop.counter }}</span>{% if shape %}<canvas width="28" height="28" data-glyph="{{ item.label }}" data-binary></canvas>{% endif %}
+<strong>{{ item.label }}</strong><code>{{ item.score }}</code></button>{% endfor %}</div>
+<p class="small">{{ x.notprob }}</p>
+<div class="selection" aria-live="polite"><div>{{ x.candidate }} · <strong id="candidate"></strong></div>
+{% if shape %}<div class="match"><canvas data-glyph="{{ slug }}" width="28" height="28" data-binary></canvas><span> / </span><canvas id="target" width="28" height="28"></canvas></div>
+{% else %}<div class="proposed" lang="la">{{ left }}<mark id="insert"></mark>{{ right }}</div>{% endif %}</div>
+{% else %}<h3>{{ x.abstain }}</h3><p>{{ x.reason }}</p>{% endif %}
+</div>
+</section></div>
+<div class="interpret" hidden><div><div class="kicker">{{ x.argument }}</div>
+{% if shape %}<h2>{{ x.row }} 0 &nbsp; / &nbsp; {{ x.row }} {{ ranks.0.row }}</h2>
+<p>{% if ranks.0.row == "0" %}{{ x.same }}{% else %}{{ x.different }}{% endif %} {{ x.warning }}</p>
+{% else %}<h2>{{ x.editor }} · {{ row.editorial_proposal }}</h2><p>{% if ranks %}{{ x.conflict }}{% else %}{{ x.reason }}{% endif %}</p>{% endif %}
+</div><a class="btn" href="{{ base }}{{ slug }}/sources/">{{ x.sourcehead }} →</a></div>
+<div class="bottom"><a href="{{ base }}{% if shape %}ISic000503{% elif ranks %}ISic000545{% else %}km-r0-c11{% endif %}/">{{ x.next }} →</a></div>
+{% endblock %}

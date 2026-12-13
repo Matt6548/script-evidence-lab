@@ -6,6 +6,8 @@ from django import forms
 from django.conf import settings
 from PIL import Image, ImageOps
 
+from preview.protocol import unique
+
 from .models import Record
 
 
@@ -102,7 +104,7 @@ class Run(forms.Form):
     def clean_payload(self):
         raw = self.cleaned_data["payload"]
         try:
-            d = json.loads(raw)
+            d = json.loads(raw, object_pairs_hook=unique)
             required = {
                 "schema",
                 "input_sha256",

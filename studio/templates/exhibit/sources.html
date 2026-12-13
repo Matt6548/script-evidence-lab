@@ -1,0 +1,19 @@
+{% extends "exhibit/base.html" %}
+{% block main %}
+<div class="casebar"><a href="{{ base }}{{ slug }}/">← {{ x.back }}</a><span>{{ x.saved }}</span></div>
+<div class="heading"><h1>{{ x.sourcehead }}</h1><a href="{{ base }}academy/">{{ x.academy }} →</a></div>
+<div class="grid">
+<section class="source panel"><div class="sup">{{ slug }} · {{ row.license }}</div>
+{% if shape %}<h2>KMNIST</h2><p>KMNIST Dataset (CODH), adapted from Kuzushiji Dataset (NIJL and others). <a href="https://doi.org/10.20676/00000341">doi:10.20676/00000341</a></p>
+<img src="/static/evidence/plate.png" alt="{{ x.plate }}"><p>{{ x.pixels }} · xywh={{ row.xy.0 }},{{ row.xy.1 }},28,28</p><p>{{ x.maskmethod }}</p>
+<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+{% else %}<h2>I.Sicily</h2><p>Jonathan Prag et al. · University of Oxford · <a href="https://doi.org/10.5281/zenodo.2556743">I.Sicily</a> · {{ row.edition_resp }}</p><p>{{ x.change }}</p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{% endif %}
+<p><a class="link" href="{{ row.source }}">{{ x.open }} →</a></p>
+<details><summary>SHA-256 · {{ x.method }}</summary>
+{% for k,v in run.parameters.items %}<div><b>{{ k }}</b> <code>{{ v }}</code></div>{% endfor %}</details>
+</section>
+<section class="panel"><div class="sup">VERITAS · {{ pin|slice:":8" }}</div>
+<h2>{{ x.limits }}</h2><p>{{ x.tests }}</p><p>{{ x.scores }}</p>
+<p><a href="https://github.com/Matt6548/script-evidence-lab/blob/{{ pin }}/research/veritas/README.md">{{ x.report }} →</a> &nbsp; <a href="https://github.com/Matt6548/script-evidence-lab/blob/{{ pin }}/research/veritas/SOURCES.md">{{ x.sources }} →</a></p>
+<a class="btn" href="{{ base }}academy/">{{ x.academy }} →</a></section></div>
+{% endblock %}
