@@ -8,7 +8,7 @@
 <div class="between"><b>{{ x.crop }}</b><div class="picks">{% for crop in crops %}<a href="{{ base }}{{ crop }}/" aria-label="{{ x.crop }} {{ crop }}"><canvas data-glyph="{{ crop }}" width="28" height="28"></canvas>{% cycle 'A' 'B' 'C' %}</a>{% endfor %}</div></div>
 <div class="duo">
 <figure><figcaption>{{ x.original }}</figcaption><div><canvas width="28" height="28" data-glyph="{{ slug }}" aria-label="{{ x.original }} {{ slug }}"></canvas></div></figure>
-<figure><figcaption>{{ x.processed }}</figcaption><div><canvas data-binary width="28" height="28" data-glyph="{{ slug }}" aria-label="{{ x.processed }} {{ slug }}" aria-label="{{ x.original }} {{ slug }}"></canvas></div></figure></div>
+<figure><figcaption>{{ x.processed }}</figcaption><div><canvas data-binary width="28" height="28" data-glyph="{{ slug }}" aria-label="{{ x.processed }} {{ slug }}"></canvas></div></figure></div>
 <div class="between"><code>{{ slug }} · x{{ row.xy.0 }} y{{ row.xy.1 }}</code>
 <label>{{ x.zoom }} <input type="range" min="1" max="2.5" step=".1" value="1" id="zoom"></label></div>
 <p>{{ x.pixels }}</p>

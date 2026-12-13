@@ -1,0 +1,63 @@
+{% extends "exhibit/base.html" %}
+{% block main %}
+<div class="casebar"><a class="sup" href="{{ base }}">← {{ x.home }}</a><span>{{ x.saved }}</span></div>
+<div class="heading"><h1>{{ x.evaluation }}</h1><a href="#rights">{{ x.rights }} ↓</a></div>
+<p class="preamble">{{ x.introEval }}</p>
+<div class="filters">
+  <div class="sup">{{ x.selectGroup }}</div>
+  <div class="segments" role="group" aria-label="{{ x.selectGroup }}">{% for group in groups %}<button data-group="{{ group.key }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ group.name }}</button>{% endfor %}</div>
+</div>
+<p class="small">{{ x.groups }}</p>
+{% with t=record.text.all g=record.geometry %}
+<section class="test">
+<div>
+  <div class="kicker">01 &nbsp; / &nbsp; EDH × I.Sicily</div>
+  <h2>{{ x.function }}</h2><p>{{ x.fnDesc }}</p>
+  <div aria-live="polite">{% for group in groups %}
+  <div data-subset="{{ group.key }}" {% if not forloop.first %}hidden{% endif %}>
+    {% include "exhibit/counts.html" with rows=group.function %}
+    <p class="small">TF-IDF · {{ x.answers }} {{ group.tfidf.answered }}/{{ group.tfidf.n }} · {{ x.wrong }} {{ group.tfidf.wrong }}/{{ group.tfidf.answered }}</p>
+  </div>{% endfor %}</div>
+</div>
+<aside class="inspect"><div class="between"><div class="sup">{{ x.control }}</div><b>HOLD</b></div>
+  <div class="count">{{ t.shuffle }}/120 <small>{{ x.allowed }} ≤ 10%</small></div>
+  <strong>{{ x.shuffled }}</strong><p>{{ x.fnFail }}</p>
+  <p class="small">{{ x.paired }} · TF-IDF {{ t.tfidf.only }} / {{ x.unigram }} {{ t.unigram.only }}</p>
+</aside>
+</section>
+<section class="test">
+<div>
+  <div class="kicker">02 &nbsp; / &nbsp; EDH</div><h2>{{ x.restore }}</h2><p>{{ x.restoreDesc }}</p>
+  <div aria-live="polite">{% for group in groups %}
+  <div data-subset="{{ group.key }}" {% if not forloop.first %}hidden{% endif %}>
+    {% include "exhibit/counts.html" with rows=group.restore %}
+    <p class="small">{{ x.combined }} · {{ x.answers }} {{ group.combined.answered }}/{{ group.combined.n }} · {{ x.wrong }} {{ group.combined.wrong }}/{{ group.combined.answered }}</p>
+  </div>{% endfor %}</div>
+</div>
+<aside class="inspect"><div class="between"><div class="sup">{{ x.combined }}</div><b>HOLD</b></div>
+  <div class="count">{{ t.combined.wrong }}/{{ t.combined.answered }} <small>{{ x.allowed }} ≤ 25%</small></div>
+  <strong>{{ x.conditional }}</strong><p>{{ x.restoreFail }}</p>
+  <p class="small">{{ x.paired }} · {{ x.combined }} {{ t.combined.only }} / {{ x.forward }} {{ t.forward.only }}</p>
+</aside>
+</section>
+<section class="test">
+<div>
+  <div class="kicker">03 &nbsp; / &nbsp; The Met</div><h2>{{ x.geo }}</h2><p>{{ x.geoDesc }}</p>
+  {% include "exhibit/counts.html" with rows=alignment %}
+  <p class="small">{{ x.gradient }} · {{ x.answers }} {{ g.gradient.answered }}/{{ g.gradient.n }} · {{ x.wrong }} {{ g.gradient.wrong }}/{{ g.gradient.answered }}</p>
+</div>
+<aside class="inspect"><div class="between"><div class="sup">{{ x.control }}</div><b>HOLD</b></div>
+  <div class="count">{{ g.negative }}/64 <small>{{ x.allowed }} ≤ 5%</small></div>
+  <strong>{{ x.tiles }}</strong><p>{{ x.geoFail }}</p>
+  <details class="full"><summary>{{ x.posthoc }}</summary><p>{{ x.diagnostic }}</p>
+  <p>{{ x.positives }} · {{ g.posthoc.paired }}/64<br>{{ x.tiles }} · {{ g.posthoc.permuted }}/64</p></details>
+</aside>
+</section>
+{% endwith %}
+<section id="rights" class="rights"><h2>{{ x.rights }}</h2><p>{{ x.rightsCopy }}</p>
+<p><a href="https://github.com/epigraphic-database-heidelberg/data/tree/45f166654ab4551a1954617a0df8e56fa7724ccb">Epigraphische Datenbank Heidelberg</a> · Heidelberg Academy of Sciences and Humanities · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+<p>The Metropolitan Museum of Art · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> ·
+<a href="https://www.metmuseum.org/art/collection/search/322006">322006</a> · <a href="https://www.metmuseum.org/art/collection/search/322595">322595</a> · <a href="https://www.metmuseum.org/art/collection/search/324407">324407</a> · <a href="https://www.metmuseum.org/art/collection/search/327384">327384</a></p>
+<div class="actions"><a href="{{ report_url }}PLAN.md">{{ x.plan }} →</a><a href="{{ report_url }}README.md">VERITAS · {{ record.pin|slice:":8" }} →</a><a href="{{ report_url }}SOURCES.md">{{ x.sources }} →</a><a href="{{ project }}/issues/14">{{ x.audit }} →</a></div>
+</section>
+{% endblock %}

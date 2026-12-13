@@ -48,7 +48,7 @@ def record(folder):
 
         t.goto("http://127.0.0.1:8896/visit/en/")
         pause(3.5)
-        press(".lead .btn")
+        press(".trio a")
         pause(3)
         t.locator("#zoom").focus()
         for direction in ["Right", "Left"]:

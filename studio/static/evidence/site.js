@@ -35,31 +35,39 @@ function draw(canvas, id, binary) {
     ctx.putImageData(pixels, 0, 0);
   }
 }
+const assetBase = new URL(".", document.currentScript.src);
+// In a portable export the public image is bundled once as a local data URL.
+async function verifiedBitmap(path, expected, mime) {
+  let data;
+  if (typeof bundledPhoto === "string") {
+    data = Uint8Array.from(atob(bundledPhoto.split(",")[1]), (c) =>
+      c.charCodeAt(0),
+    );
+  } else {
+    const response = await fetch(new URL(path, assetBase));
+    if (!response.ok) throw Error();
+    data = await response.arrayBuffer();
+  }
+  const hash = Array.from(
+    new Uint8Array(await crypto.subtle.digest("SHA-256", data)),
+    (n) => n.toString(16).padStart(2, "0"),
+  ).join("");
+  if (hash !== expected) throw Error("Image integrity");
+  return createImageBitmap(new Blob([data], { type: mime }));
+}
 async function load() {
   try {
-    const response = await fetch("/static/evidence/plate.png");
-    if (!response.ok) throw Error();
-    const data = await response.arrayBuffer();
-    const hash = Array.from(
-      new Uint8Array(await crypto.subtle.digest("SHA-256", data)),
-      (n) => n.toString(16).padStart(2, "0"),
-    ).join("");
-    if (
-      hash !==
-      "6b5bee58fa1272f2647f4b24534eae993d38fef531deb3fa5203cafceb139f1e"
-    )
-      throw Error();
-    const bitmap = await createImageBitmap(
-      new Blob([data], { type: "image/png" }),
+    plateImage = await verifiedBitmap(
+      "plate.png",
+      "6b5bee58fa1272f2647f4b24534eae993d38fef531deb3fa5203cafceb139f1e",
+      "image/png",
     );
-    plateImage = bitmap;
     for (const c of all("[data-glyph]"))
       draw(c, c.dataset.glyph, c.hasAttribute("data-binary"));
     if (statusText) statusText.hidden = true;
     if (show) show.disabled = false;
   } catch {
     if (statusText) statusText.textContent = statusText.dataset.error;
-    if (find(".glass")) find(".glass").hidden = true;
   }
 }
 if (find("[data-glyph]")) load();
@@ -85,4 +93,11 @@ if (show)
     const first = find(".rank");
     first?.click();
     if (first) first.focus({ preventScroll: true });
+  };
+for (const option of all("[data-group]"))
+  option.onclick = () => {
+    for (const other of all("[data-group]"))
+      other.setAttribute("aria-pressed", String(other === option));
+    for (const pane of all("[data-subset]"))
+      pane.hidden = pane.dataset.subset !== option.dataset.group;
   };
