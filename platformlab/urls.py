@@ -8,6 +8,7 @@ urlpatterns = (
     [
         path("", v.home, name="home"),
         path("language/", set_language),
+        path("library/<int:pk>/study/", v.study, name="study"),
         path("library/", v.library, name="library"),
         path("library/<int:pk>/", v.specimen, name="specimen"),
         path("studio/", v.compare, name="studio"),

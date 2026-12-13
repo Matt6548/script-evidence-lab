@@ -86,6 +86,40 @@ def specimen(request, pk):
     raise Http404
 
 
+@login_required
+@require_POST
+@transaction.atomic
+def study(request, pk):
+    """Bind the private record to a specific version of the local museum image."""
+    item = next((a for a in collection(request) if a["objectID"] == pk), None)
+    if not item:
+        raise Http404
+    existing = request.user.records.filter(
+        source=item["objectURL"], digest=item["sha256"], extension="webp"
+    ).first()
+    if existing:
+        return redirect("record", pk=existing.pk)
+    if request.user.records.count() >= 25:
+        return HttpResponse(words(request)["quota"], status=413)
+    data = (Path(__file__).parent / "static" / "collection" / f"{pk}.webp").read_bytes()
+    if hashlib.sha256(data).hexdigest() != item["sha256"]:
+        return HttpResponse(status=503)
+    r = request.user.records.create(
+        title=item["name"],
+        original=data,
+        preview=data,
+        extension="webp",
+        digest=item["sha256"],
+        source=item["objectURL"],
+        rights=item["rights"]
+        + " · "
+        + item["accessionNumber"]
+        + " · "
+        + item["retrieved"],
+    )
+    return redirect("record", pk=r.pk)
+
+
 def atlas(request):
     items = sorted(collection(request), key=lambda x: x["objectBeginDate"])
     return render(request, "atlas.html", {"items": items})
@@ -164,7 +198,7 @@ def upload(request):
         obj.digest = hashlib.sha256(obj.original).hexdigest()
         with transaction.atomic():
             if request.user.records.count() >= 25:
-                return HttpResponse("25", status=413)
+                return HttpResponse(words(request)["quota"], status=413)
             obj.save()
         return redirect("record", pk=obj.pk)
     return render(request, "upload.html", {"form": form})
@@ -176,7 +210,10 @@ def asset(request, pk, mode):
     if mode == "image":
         if not r.preview:
             raise Http404
-        return HttpResponse(r.preview, content_type="image/jpeg")
+        return HttpResponse(
+            r.preview,
+            content_type="image/webp" if r.extension == "webp" else "image/jpeg",
+        )
     if r.owner_id != request.user.id:
         raise Http404
     return HttpResponse(

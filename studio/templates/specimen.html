@@ -13,5 +13,6 @@
 <dt>SHA-256 · WebP</dt><dd><code>{{ a.sha256 }}</code></dd>
 </dl>
 <div class="row"><a class="btn" href="/studio/?a={{ a.id }}&amp;b={% if a.id == '327385' %}327384{% else %}327385{% endif %}">{{ t.compare }}</a>
-<a class="more" href="{{ a.objectURL }}" target="_blank" rel="noopener noreferrer">{{ t.visit }} ↗</a></div>
+<a class="more" href="{{ a.objectURL }}" target="_blank" rel="noopener noreferrer">{{ t.visit }} <img class="icon" src="/static/icons/arrow-up-right.svg" alt=""></a></div>
+{% if user.is_authenticated %}<form action="study/" method="post">{% csrf_token %}<button class="light">+ {{ t.study }}</button></form>{% endif %}
 </article></div></section>{% endblock %}

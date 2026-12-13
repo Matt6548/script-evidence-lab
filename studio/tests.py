@@ -263,3 +263,48 @@ class Research(TestCase):
         self.assertTrue(Record.objects.exists())
         self.client.post(self.url, {"action": "delete", "password": PASSWORD})
         self.assertFalse(Record.objects.exists() or Entry.objects.exists())
+
+    def test_study_public_object_privately(self):
+        route = "/library/454661/study/"
+        self.assertEqual(Client().post(route).status_code, 302)
+        self.assertEqual(self.client.get(route).status_code, 405)
+        for _ in range(2):
+            self.assertEqual(self.client.post(route).status_code, 302)
+        obj = Record.objects.get(extension="webp")
+        self.assertIn("2004.87", obj.rights)
+        url = f"/record/{obj.pk}/image/"
+        self.assertEqual(self.client.get(url)["Content-Type"], "image/webp")
+        self.assertEqual(self.other_client.get(url).status_code, 404)
+        self.assertEqual(self.client.post("/library/99999/study/").status_code, 404)
+
+    def test_pdf_download_only(self):
+        data = b"%PDF-1.4\n% synthetic envelope\n%%EOF"
+        self.client.post(
+            "/upload/",
+            {"title": "Paper", "asset": SimpleUploadedFile("example.pdf", data)},
+        )
+        obj = Record.objects.get(extension="pdf")
+        url = f"/record/{obj.pk}/"
+        self.assertEqual(self.client.get(url + "image/").status_code, 404)
+        self.assertEqual(
+            self.client.get(url + "original/")["Content-Type"],
+            "application/octet-stream",
+        )
+        self.assertEqual(self.other_client.get(url + "original/").status_code, 404)
+
+    def test_quota_applies_to_both_import_paths(self):
+        for i in range(24):
+            Record.objects.create(
+                owner=self.owner,
+                title=str(i),
+                original=b"example",
+                extension="txt",
+                digest=hashlib.sha256(b"example").hexdigest(),
+            )
+        self.assertEqual(self.client.post("/library/327384/study/").status_code, 413)
+        self.assertEqual(
+            self.client.post(
+                "/upload/", {"title": "Limit", "asset": sample()}
+            ).status_code,
+            413,
+        )
