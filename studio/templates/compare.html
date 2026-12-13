@@ -14,4 +14,6 @@
 <label>{{ t.zoom }} <input type="range" min="1" max="6" value="1" step=".1" id="zoom"></label>
 <button id="reset" class="light">{{ t.reset }}</button>
 </div>
-<p class="muted">{{ t.hint }}</p></section>{% endblock %}
+<p class="muted">{{ t.hint }}</p>
+<details><summary>{{ t.transcripts }}</summary><p>{{ t.diff }}</p>
+<div class="two readings"><label>A<textarea dir="auto" spellcheck="false" id="first" maxlength="5000"></textarea><output for="first"></output></label><label>B<textarea dir="auto" spellcheck="false" id="second" maxlength="5000"></textarea><output for="second"></output></label></div></details></section>{% endblock %}

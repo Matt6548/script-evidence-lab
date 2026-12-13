@@ -1,9 +1,11 @@
-from io import BytesIO
 import json
+from io import BytesIO
 from urllib.parse import urlsplit
+
 from django import forms
 from django.conf import settings
 from PIL import Image, ImageOps
+
 from .models import Record
 
 

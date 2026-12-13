@@ -1,6 +1,7 @@
 from django.urls import path
-from django.views.i18n import set_language
 from django.views.generic import TemplateView
+from django.views.i18n import set_language
+
 from studio import views as v
 
 urlpatterns = (

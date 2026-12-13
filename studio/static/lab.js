@@ -91,3 +91,26 @@ if (one("#compare")) {
   };
   load();
 }
+if (one(".readings")) {
+  const readings = [one("#first"), one("#second")];
+  function compareLines() {
+    const lines = readings.map((input) => input.value.split("\n"));
+    readings.forEach((input, col) => {
+      const output = input.nextElementSibling;
+      output.replaceChildren();
+      for (
+        let i = 0;
+        i < Math.max(...lines.map((group) => group.length));
+        i++
+      ) {
+        const line = document.createElement("div");
+        line.classList.toggle("different", lines[0][i] !== lines[1][i]);
+        const text = document.createElement("bdi");
+        text.textContent = lines[col][i] ?? "—";
+        line.append(i + 1 + "  ", text);
+        output.append(line);
+      }
+    });
+  }
+  readings.forEach((input) => (input.oninput = compareLines));
+}

@@ -98,3 +98,5 @@ danger|Enter your password to permanently delete this file and its log.|Введ
 password|Password|Пароль|Parol
 passhint|Choose a unique password of at least 12 characters. Email recovery is unavailable in this preview.|Используйте уникальный пароль от 12 символов. Восстановление по почте пока недоступно.|Kamida 12 belgili noyob parol tanlang. Pochta orqali tiklash hozircha mavjud emas.
 mission|Independent, non-commercial research|Независимый некоммерческий проект|Mustaqil notijorat tadqiqot
+transcripts|Compare transcriptions|Сравнить транскрипции|Transkripsiyalarni solishtirish
+diff|Paste two readings. Highlighted lines differ at the same line number. Text stays in this tab.|Вставьте два прочтения. Выделены различающиеся строки с одинаковым номером. Текст остаётся в этой вкладке.|Ikki o‘qilishni kiriting. Bir xil raqamli farqli satrlar ajratiladi. Matn shu oynada qoladi.

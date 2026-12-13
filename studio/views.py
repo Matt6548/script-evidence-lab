@@ -1,6 +1,7 @@
 import hashlib
 import json
 from pathlib import Path
+
 from django.contrib import messages
 from django.contrib.auth import login, logout, update_session_auth_hash
 from django.contrib.auth.decorators import login_required
@@ -10,14 +11,15 @@ from django.contrib.auth.forms import (
     UserCreationForm,
 )
 from django.contrib.auth.models import User
-from django.db import transaction, IntegrityError
+from django.db import IntegrityError, transaction
 from django.db.models import Q
-from django.http import HttpResponse, Http404, JsonResponse
-from django.shortcuts import render, redirect, get_object_or_404
-from django.views.decorators.http import require_POST, require_http_methods
+from django.http import Http404, HttpResponse, JsonResponse
+from django.shortcuts import get_object_or_404, redirect, render
+from django.views.decorators.http import require_http_methods, require_POST
+
 from . import forms
-from .models import Record, Entry
 from .language import words
+from .models import Entry, Record
 
 CATALOG = json.loads(
     Path(__file__).with_name("catalog.json").read_text(encoding="utf8")
@@ -74,7 +76,7 @@ def library(request):
             ]
         ).casefold()
     ]
-    return render(request, "library.html", dict(items=items, q=q, group=group))
+    return render(request, "library.html", {"items": items, "q": q, "group": group})
 
 
 def specimen(request, pk):
@@ -94,19 +96,19 @@ def compare(request):
     if request.user.is_authenticated:
         for r in objects_for(request.user).filter(preview__isnull=False):
             items.append(
-                dict(
-                    id=str(r.id),
-                    name=r.title,
-                    image=f"/record/{r.id}/image/",
-                    category=words(request)["private"],
-                )
+                {
+                    "id": str(r.id),
+                    "name": r.title,
+                    "image": f"/record/{r.id}/image/",
+                    "category": words(request)["private"],
+                }
             )
     ids = {x["id"] for x in items}
     a = request.GET.get("a", "327384")
     b = request.GET.get("b", "327385")
     if a not in ids or b not in ids:
         raise Http404
-    return render(request, "compare.html", dict(items=items, a=a, b=b))
+    return render(request, "compare.html", {"items": items, "a": a, "b": b})
 
 
 @require_http_methods(["POST", "GET"])
@@ -133,7 +135,7 @@ def auth(request, mode):
             return HttpResponse(status=409)
         login(request, user)
         return redirect("workspace")
-    return render(request, "auth.html", dict(form=form, mode=mode))
+    return render(request, "auth.html", {"form": form, "mode": mode})
 
 
 @require_POST
@@ -194,20 +196,20 @@ def export(request, pk):
         r.entries.values("id", "kind", "data", "created", "author__username")
     )
     return JsonResponse(
-        dict(
-            schema="sel.record.v1",
-            id=pk,
-            created=r.created,
-            title=r.title,
-            sha256=r.digest,
-            extension=r.extension,
-            source=r.source,
-            rights=r.rights,
-            synthetic=r.synthetic,
-            public_consent=r.public_consent,
-            training_consent=r.training_consent,
-            entries=entries,
-        ),
+        {
+            "schema": "sel.record.v1",
+            "id": pk,
+            "created": r.created,
+            "title": r.title,
+            "sha256": r.digest,
+            "extension": r.extension,
+            "source": r.source,
+            "rights": r.rights,
+            "synthetic": r.synthetic,
+            "public_consent": r.public_consent,
+            "training_consent": r.training_consent,
+            "entries": entries,
+        },
         headers={"Content-Disposition": f'attachment; filename="{pk}.json"'},
     )
 
@@ -299,5 +301,5 @@ def record(request, pk):
     return render(
         request,
         "record.html",
-        dict(r=r, owner=owner, entries=entries, panels=panels, error=error),
+        {"r": r, "owner": owner, "entries": entries, "panels": panels, "error": error},
     )
