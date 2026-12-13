@@ -1,0 +1,106 @@
+{
+  "cross_photo_modes": {
+    "clean": {
+      "both": 9,
+      "gradient_only": 10,
+      "neither": 8,
+      "pixel_only": 1
+    },
+    "degraded": {
+      "both": 7,
+      "gradient_only": 11,
+      "neither": 9,
+      "pixel_only": 1
+    }
+  },
+  "dedication": {
+    "correct_neighbors_out_of_five": {
+      "0": 8,
+      "1": 29,
+      "2": 43,
+      "3": 14,
+      "4": 1
+    },
+    "fused_first": 36,
+    "fused_vote": 15,
+    "gained": 5,
+    "lost": 26,
+    "n": 95
+  },
+  "false_admissions": [
+    {
+      "fold": 0,
+      "kind": "tiles_degraded",
+      "match": "vespasian",
+      "method": "gradient",
+      "source": "rosettaStone"
+    },
+    {
+      "fold": 0,
+      "kind": "tiles_clean",
+      "match": "rosettaStone",
+      "method": "gradient",
+      "source": "vespasian"
+    },
+    {
+      "fold": 1,
+      "kind": "sign",
+      "match": "vespasian",
+      "method": "gradient",
+      "source": 65
+    },
+    {
+      "fold": 2,
+      "kind": "tiles_clean",
+      "match": "cippus",
+      "method": "gradient",
+      "source": "cippus"
+    },
+    {
+      "fold": 2,
+      "kind": "sign",
+      "match": "brickstamp",
+      "method": "gradient",
+      "source": 122
+    },
+    {
+      "fold": 3,
+      "kind": "tiles_clean",
+      "match": "claudiaOlympias",
+      "method": "gradient",
+      "source": "claudiaOlympias"
+    },
+    {
+      "fold": 3,
+      "kind": "tiles_clean",
+      "match": "brickstamp",
+      "method": "gradient",
+      "source": "cuneiformK4330"
+    },
+    {
+      "fold": 3,
+      "kind": "sign",
+      "match": "claudiaOlympias",
+      "method": "gradient",
+      "source": 47
+    }
+  ],
+  "funerary": {
+    "correct_neighbors_out_of_five": {
+      "1": 1,
+      "3": 13,
+      "4": 40,
+      "5": 46
+    },
+    "fused_first": 91,
+    "fused_vote": 99,
+    "gained": 8,
+    "lost": 0,
+    "n": 100
+  },
+  "reference": {
+    "dedication": 10,
+    "funerary": 24
+  },
+  "scope": "exploratory only"
+}

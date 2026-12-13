@@ -1,0 +1,338 @@
+{
+  "release": "HOLD",
+  "schema": "veritas.v4.aggregate.1",
+  "scope": "internal review only",
+  "screens": [
+    "HOLD",
+    "HOLD",
+    "HOLD"
+  ],
+  "summary_sha256": "77fb1353aa18879412132b611e4ab3f6546dba410b57e9c4e7b6595bc1ea2f31",
+  "text": {
+    "all": {
+      "agreement": {
+        "answered": 102,
+        "correct": 42,
+        "n": 195,
+        "wrong": 60
+      },
+      "combined": {
+        "answered": 195,
+        "correct": 64,
+        "n": 195,
+        "wrong": 131
+      },
+      "forward": {
+        "answered": 195,
+        "correct": 59,
+        "n": 195,
+        "wrong": 136
+      },
+      "frequency": {
+        "answered": 195,
+        "correct": 29,
+        "n": 195,
+        "wrong": 166
+      },
+      "fusion": {
+        "answered": 195,
+        "correct": 114,
+        "n": 195,
+        "wrong": 81
+      },
+      "majority": {
+        "answered": 195,
+        "correct": 100,
+        "n": 195,
+        "wrong": 95
+      },
+      "selective": {
+        "answered": 118,
+        "correct": 84,
+        "n": 195,
+        "wrong": 34
+      },
+      "shuffled": {
+        "answered": 37,
+        "correct": 0,
+        "n": 195,
+        "wrong": 37
+      },
+      "tfidf": {
+        "answered": 195,
+        "correct": 116,
+        "n": 195,
+        "wrong": 79
+      },
+      "unigram": {
+        "answered": 195,
+        "correct": 125,
+        "n": 195,
+        "wrong": 70
+      }
+    },
+    "dedication": {
+      "agreement": {
+        "answered": 50,
+        "correct": 14,
+        "n": 95,
+        "wrong": 36
+      },
+      "combined": {
+        "answered": 95,
+        "correct": 20,
+        "n": 95,
+        "wrong": 75
+      },
+      "forward": {
+        "answered": 95,
+        "correct": 23,
+        "n": 95,
+        "wrong": 72
+      },
+      "frequency": {
+        "answered": 95,
+        "correct": 15,
+        "n": 95,
+        "wrong": 80
+      },
+      "fusion": {
+        "answered": 95,
+        "correct": 15,
+        "n": 95,
+        "wrong": 80
+      },
+      "majority": {
+        "answered": 95,
+        "correct": 0,
+        "n": 95,
+        "wrong": 95
+      },
+      "selective": {
+        "answered": 34,
+        "correct": 1,
+        "n": 95,
+        "wrong": 33
+      },
+      "shuffled": {
+        "answered": 15,
+        "correct": 0,
+        "n": 95,
+        "wrong": 15
+      },
+      "tfidf": {
+        "answered": 95,
+        "correct": 29,
+        "n": 95,
+        "wrong": 66
+      },
+      "unigram": {
+        "answered": 95,
+        "correct": 38,
+        "n": 95,
+        "wrong": 57
+      }
+    },
+    "funerary": {
+      "agreement": {
+        "answered": 52,
+        "correct": 28,
+        "n": 100,
+        "wrong": 24
+      },
+      "combined": {
+        "answered": 100,
+        "correct": 44,
+        "n": 100,
+        "wrong": 56
+      },
+      "forward": {
+        "answered": 100,
+        "correct": 36,
+        "n": 100,
+        "wrong": 64
+      },
+      "frequency": {
+        "answered": 100,
+        "correct": 14,
+        "n": 100,
+        "wrong": 86
+      },
+      "fusion": {
+        "answered": 100,
+        "correct": 99,
+        "n": 100,
+        "wrong": 1
+      },
+      "majority": {
+        "answered": 100,
+        "correct": 100,
+        "n": 100,
+        "wrong": 0
+      },
+      "selective": {
+        "answered": 84,
+        "correct": 83,
+        "n": 100,
+        "wrong": 1
+      },
+      "shuffled": {
+        "answered": 22,
+        "correct": 0,
+        "n": 100,
+        "wrong": 22
+      },
+      "tfidf": {
+        "answered": 100,
+        "correct": 87,
+        "n": 100,
+        "wrong": 13
+      },
+      "unigram": {
+        "answered": 100,
+        "correct": 87,
+        "n": 100,
+        "wrong": 13
+      }
+    }
+  },
+  "training": false,
+  "visual": {
+    "absent_clean": {
+      "dual": {
+        "false": 0,
+        "n": 28
+      },
+      "gradient": {
+        "false": 0,
+        "n": 28
+      },
+      "pixel": {
+        "false": 0,
+        "n": 28
+      }
+    },
+    "absent_degraded": {
+      "dual": {
+        "false": 0,
+        "n": 28
+      },
+      "gradient": {
+        "false": 0,
+        "n": 28
+      },
+      "pixel": {
+        "false": 0,
+        "n": 28
+      }
+    },
+    "clean": {
+      "dual": {
+        "answered": 9,
+        "correct": 9,
+        "n": 28,
+        "wrong": 0
+      },
+      "gradient": {
+        "answered": 19,
+        "correct": 19,
+        "n": 28,
+        "raw_hits": 23,
+        "wrong": 0
+      },
+      "pixel": {
+        "answered": 10,
+        "correct": 10,
+        "n": 28,
+        "raw_hits": 24,
+        "wrong": 0
+      }
+    },
+    "degraded": {
+      "dual": {
+        "answered": 7,
+        "correct": 7,
+        "n": 28,
+        "wrong": 0
+      },
+      "gradient": {
+        "answered": 18,
+        "correct": 18,
+        "n": 28,
+        "raw_hits": 21,
+        "wrong": 0
+      },
+      "pixel": {
+        "answered": 8,
+        "correct": 8,
+        "n": 28,
+        "raw_hits": 24,
+        "wrong": 0
+      }
+    },
+    "same": {
+      "dual": {
+        "answered": 27,
+        "correct": 27,
+        "n": 28,
+        "wrong": 0
+      },
+      "gradient": {
+        "answered": 28,
+        "correct": 28,
+        "n": 28,
+        "raw_hits": 28,
+        "wrong": 0
+      },
+      "pixel": {
+        "answered": 27,
+        "correct": 27,
+        "n": 28,
+        "raw_hits": 28,
+        "wrong": 0
+      }
+    },
+    "sign": {
+      "dual": {
+        "false": 0,
+        "n": 145
+      },
+      "gradient": {
+        "false": 3,
+        "n": 145
+      },
+      "pixel": {
+        "false": 0,
+        "n": 145
+      }
+    },
+    "tiles_clean": {
+      "dual": {
+        "false": 0,
+        "n": 28
+      },
+      "gradient": {
+        "false": 4,
+        "n": 28
+      },
+      "pixel": {
+        "false": 0,
+        "n": 28
+      }
+    },
+    "tiles_degraded": {
+      "dual": {
+        "false": 0,
+        "n": 28
+      },
+      "gradient": {
+        "false": 1,
+        "n": 28
+      },
+      "pixel": {
+        "false": 0,
+        "n": 28
+      }
+    }
+  }
+}

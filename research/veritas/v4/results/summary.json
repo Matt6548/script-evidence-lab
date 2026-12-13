@@ -1,0 +1,2000 @@
+{
+  "release": "HOLD",
+  "text": {
+    "all": {
+      "agreement": {
+        "answered": 102,
+        "correct": 42,
+        "coverage": 0.52308,
+        "coverage95": [
+          0.45321,
+          0.59206
+        ],
+        "error": 0.58824,
+        "error95": [
+          0.49122,
+          0.67885
+        ],
+        "n": 195,
+        "wrong": 60
+      },
+      "combined": {
+        "answered": 195,
+        "correct": 64,
+        "coverage": 1.0,
+        "coverage95": [
+          0.98068,
+          1.0
+        ],
+        "error": 0.67179,
+        "error95": [
+          0.60313,
+          0.73383
+        ],
+        "n": 195,
+        "wrong": 131
+      },
+      "combined_vs_forward": {
+        "both": 56,
+        "first_only": 8,
+        "neither": 128,
+        "second_only": 3
+      },
+      "forward": {
+        "answered": 195,
+        "correct": 59,
+        "coverage": 1.0,
+        "coverage95": [
+          0.98068,
+          1.0
+        ],
+        "error": 0.69744,
+        "error95": [
+          0.62966,
+          0.75758
+        ],
+        "n": 195,
+        "wrong": 136
+      },
+      "frequency": {
+        "answered": 195,
+        "correct": 29,
+        "coverage": 1.0,
+        "coverage95": [
+          0.98068,
+          1.0
+        ],
+        "error": 0.85128,
+        "error95": [
+          0.79458,
+          0.89441
+        ],
+        "n": 195,
+        "wrong": 166
+      },
+      "fusion": {
+        "answered": 195,
+        "correct": 114,
+        "coverage": 1.0,
+        "coverage95": [
+          0.98068,
+          1.0
+        ],
+        "error": 0.41538,
+        "error95": [
+          0.34851,
+          0.48553
+        ],
+        "n": 195,
+        "wrong": 81
+      },
+      "fusion_vs_tfidf": {
+        "both": 94,
+        "first_only": 20,
+        "neither": 59,
+        "second_only": 22
+      },
+      "fusion_vs_unigram": {
+        "both": 95,
+        "first_only": 19,
+        "neither": 51,
+        "second_only": 30
+      },
+      "majority": {
+        "answered": 195,
+        "correct": 100,
+        "coverage": 1.0,
+        "coverage95": [
+          0.98068,
+          1.0
+        ],
+        "error": 0.48718,
+        "error95": [
+          0.41795,
+          0.5569
+        ],
+        "n": 195,
+        "wrong": 95
+      },
+      "selective": {
+        "answered": 118,
+        "correct": 84,
+        "coverage": 0.60513,
+        "coverage95": [
+          0.53512,
+          0.67107
+        ],
+        "error": 0.28814,
+        "error95": [
+          0.21412,
+          0.37551
+        ],
+        "n": 195,
+        "wrong": 34
+      },
+      "shuffled": {
+        "answered": 37,
+        "correct": 0,
+        "coverage": 0.18974,
+        "coverage95": [
+          0.14091,
+          0.25057
+        ],
+        "error": 1.0,
+        "error95": [
+          0.90594,
+          1.0
+        ],
+        "n": 195,
+        "wrong": 37
+      },
+      "tfidf": {
+        "answered": 195,
+        "correct": 116,
+        "coverage": 1.0,
+        "coverage95": [
+          0.98068,
+          1.0
+        ],
+        "error": 0.40513,
+        "error95": [
+          0.3387,
+          0.47522
+        ],
+        "n": 195,
+        "wrong": 79
+      },
+      "tfidf_vs_unigram": {
+        "both": 90,
+        "first_only": 26,
+        "neither": 44,
+        "second_only": 35
+      },
+      "unigram": {
+        "answered": 195,
+        "correct": 125,
+        "coverage": 1.0,
+        "coverage95": [
+          0.98068,
+          1.0
+        ],
+        "error": 0.35897,
+        "error95": [
+          0.29497,
+          0.42843
+        ],
+        "n": 195,
+        "wrong": 70
+      }
+    },
+    "dedication": {
+      "agreement": {
+        "answered": 50,
+        "correct": 14,
+        "coverage": 0.52632,
+        "coverage95": [
+          0.42685,
+          0.62373
+        ],
+        "error": 0.72,
+        "error95": [
+          0.58335,
+          0.82526
+        ],
+        "n": 95,
+        "wrong": 36
+      },
+      "combined": {
+        "answered": 95,
+        "correct": 20,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96114,
+          1.0
+        ],
+        "error": 0.78947,
+        "error95": [
+          0.69707,
+          0.85938
+        ],
+        "n": 95,
+        "wrong": 75
+      },
+      "combined_vs_forward": {
+        "both": 20,
+        "first_only": 0,
+        "neither": 72,
+        "second_only": 3
+      },
+      "forward": {
+        "answered": 95,
+        "correct": 23,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96114,
+          1.0
+        ],
+        "error": 0.75789,
+        "error95": [
+          0.66283,
+          0.83291
+        ],
+        "n": 95,
+        "wrong": 72
+      },
+      "frequency": {
+        "answered": 95,
+        "correct": 15,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96114,
+          1.0
+        ],
+        "error": 0.84211,
+        "error95": [
+          0.7557,
+          0.90191
+        ],
+        "n": 95,
+        "wrong": 80
+      },
+      "fusion": {
+        "answered": 95,
+        "correct": 15,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96114,
+          1.0
+        ],
+        "error": 0.84211,
+        "error95": [
+          0.7557,
+          0.90191
+        ],
+        "n": 95,
+        "wrong": 80
+      },
+      "fusion_vs_tfidf": {
+        "both": 7,
+        "first_only": 8,
+        "neither": 58,
+        "second_only": 22
+      },
+      "fusion_vs_unigram": {
+        "both": 8,
+        "first_only": 7,
+        "neither": 50,
+        "second_only": 30
+      },
+      "majority": {
+        "answered": 95,
+        "correct": 0,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96114,
+          1.0
+        ],
+        "error": 1.0,
+        "error95": [
+          0.96114,
+          1.0
+        ],
+        "n": 95,
+        "wrong": 95
+      },
+      "selective": {
+        "answered": 34,
+        "correct": 1,
+        "coverage": 0.35789,
+        "coverage95": [
+          0.26875,
+          0.45808
+        ],
+        "error": 0.97059,
+        "error95": [
+          0.85084,
+          0.99479
+        ],
+        "n": 95,
+        "wrong": 33
+      },
+      "shuffled": {
+        "answered": 15,
+        "correct": 0,
+        "coverage": 0.15789,
+        "coverage95": [
+          0.09809,
+          0.2443
+        ],
+        "error": 1.0,
+        "error95": [
+          0.79612,
+          1.0
+        ],
+        "n": 95,
+        "wrong": 15
+      },
+      "tfidf": {
+        "answered": 95,
+        "correct": 29,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96114,
+          1.0
+        ],
+        "error": 0.69474,
+        "error95": [
+          0.59607,
+          0.77827
+        ],
+        "n": 95,
+        "wrong": 66
+      },
+      "tfidf_vs_unigram": {
+        "both": 13,
+        "first_only": 16,
+        "neither": 41,
+        "second_only": 25
+      },
+      "unigram": {
+        "answered": 95,
+        "correct": 38,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96114,
+          1.0
+        ],
+        "error": 0.6,
+        "error95": [
+          0.49946,
+          0.69277
+        ],
+        "n": 95,
+        "wrong": 57
+      }
+    },
+    "function": "HOLD",
+    "funerary": {
+      "agreement": {
+        "answered": 52,
+        "correct": 28,
+        "coverage": 0.52,
+        "coverage95": [
+          0.42317,
+          0.61535
+        ],
+        "error": 0.46154,
+        "error95": [
+          0.3334,
+          0.59496
+        ],
+        "n": 100,
+        "wrong": 24
+      },
+      "combined": {
+        "answered": 100,
+        "correct": 44,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96301,
+          1.0
+        ],
+        "error": 0.56,
+        "error95": [
+          0.46228,
+          0.65328
+        ],
+        "n": 100,
+        "wrong": 56
+      },
+      "combined_vs_forward": {
+        "both": 36,
+        "first_only": 8,
+        "neither": 56,
+        "second_only": 0
+      },
+      "forward": {
+        "answered": 100,
+        "correct": 36,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96301,
+          1.0
+        ],
+        "error": 0.64,
+        "error95": [
+          0.54235,
+          0.72729
+        ],
+        "n": 100,
+        "wrong": 64
+      },
+      "frequency": {
+        "answered": 100,
+        "correct": 14,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96301,
+          1.0
+        ],
+        "error": 0.86,
+        "error95": [
+          0.77863,
+          0.91474
+        ],
+        "n": 100,
+        "wrong": 86
+      },
+      "fusion": {
+        "answered": 100,
+        "correct": 99,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96301,
+          1.0
+        ],
+        "error": 0.01,
+        "error95": [
+          0.00177,
+          0.05449
+        ],
+        "n": 100,
+        "wrong": 1
+      },
+      "fusion_vs_tfidf": {
+        "both": 87,
+        "first_only": 12,
+        "neither": 1,
+        "second_only": 0
+      },
+      "fusion_vs_unigram": {
+        "both": 87,
+        "first_only": 12,
+        "neither": 1,
+        "second_only": 0
+      },
+      "majority": {
+        "answered": 100,
+        "correct": 100,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96301,
+          1.0
+        ],
+        "error": 0.0,
+        "error95": [
+          0.0,
+          0.03699
+        ],
+        "n": 100,
+        "wrong": 0
+      },
+      "selective": {
+        "answered": 84,
+        "correct": 83,
+        "coverage": 0.84,
+        "coverage95": [
+          0.7558,
+          0.89905
+        ],
+        "error": 0.0119,
+        "error95": [
+          0.0021,
+          0.0644
+        ],
+        "n": 100,
+        "wrong": 1
+      },
+      "shuffled": {
+        "answered": 22,
+        "correct": 0,
+        "coverage": 0.22,
+        "coverage95": [
+          0.15001,
+          0.3107
+        ],
+        "error": 1.0,
+        "error95": [
+          0.85135,
+          1.0
+        ],
+        "n": 100,
+        "wrong": 22
+      },
+      "tfidf": {
+        "answered": 100,
+        "correct": 87,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96301,
+          1.0
+        ],
+        "error": 0.13,
+        "error95": [
+          0.07757,
+          0.2098
+        ],
+        "n": 100,
+        "wrong": 13
+      },
+      "tfidf_vs_unigram": {
+        "both": 77,
+        "first_only": 10,
+        "neither": 3,
+        "second_only": 10
+      },
+      "unigram": {
+        "answered": 100,
+        "correct": 87,
+        "coverage": 1.0,
+        "coverage95": [
+          0.96301,
+          1.0
+        ],
+        "error": 0.13,
+        "error95": [
+          0.07757,
+          0.2098
+        ],
+        "n": 100,
+        "wrong": 13
+      }
+    },
+    "restoration": "HOLD"
+  },
+  "training": false,
+  "visual": {
+    "absent_clean": {
+      "dual": {
+        "false": 0,
+        "n": 28,
+        "rate": 0.0
+      },
+      "gradient": {
+        "false": 0,
+        "n": 28,
+        "rate": 0.0
+      },
+      "objects": {
+        "brickstamp": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "cippus": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "claudiaOlympias": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "cuneiformK4330": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "rosettaStone": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "stelaDeniuenkhonsu": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "vespasian": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        }
+      },
+      "pixel": {
+        "false": 0,
+        "n": 28,
+        "rate": 0.0
+      }
+    },
+    "absent_degraded": {
+      "dual": {
+        "false": 0,
+        "n": 28,
+        "rate": 0.0
+      },
+      "gradient": {
+        "false": 0,
+        "n": 28,
+        "rate": 0.0
+      },
+      "objects": {
+        "brickstamp": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "cippus": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "claudiaOlympias": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "cuneiformK4330": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "rosettaStone": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "stelaDeniuenkhonsu": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "vespasian": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        }
+      },
+      "pixel": {
+        "false": 0,
+        "n": 28,
+        "rate": 0.0
+      }
+    },
+    "clean": {
+      "dual": {
+        "answered": 9,
+        "correct": 9,
+        "coverage": 0.32143,
+        "error": 0.0,
+        "n": 28,
+        "wrong": 0
+      },
+      "gradient": {
+        "answered": 19,
+        "correct": 19,
+        "coverage": 0.67857,
+        "error": 0.0,
+        "n": 28,
+        "raw_hits": 23,
+        "raw_top1_cluster95": [
+          0.60714,
+          0.96429
+        ],
+        "wrong": 0
+      },
+      "objects": {
+        "brickstamp": {
+          "dual": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "raw_hits": 1,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "raw_hits": 3,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 0,
+            "first_only": 3,
+            "neither": 0,
+            "second_only": 1
+          }
+        },
+        "cippus": {
+          "dual": {
+            "answered": 2,
+            "correct": 2,
+            "coverage": 0.5,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 2,
+            "correct": 2,
+            "coverage": 0.5,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "claudiaOlympias": {
+          "dual": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 3,
+            "correct": 3,
+            "coverage": 0.75,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "cuneiformK4330": {
+          "dual": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "rosettaStone": {
+          "dual": {
+            "answered": 2,
+            "correct": 2,
+            "coverage": 0.5,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 2,
+            "correct": 2,
+            "coverage": 0.5,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 3,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 3,
+            "correct": 3,
+            "coverage": 0.75,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 3,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 3,
+            "first_only": 0,
+            "neither": 1,
+            "second_only": 0
+          }
+        },
+        "stelaDeniuenkhonsu": {
+          "dual": {
+            "answered": 1,
+            "correct": 1,
+            "coverage": 0.25,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 1,
+            "correct": 1,
+            "coverage": 0.25,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 3,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 3,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 1
+          }
+        },
+        "vespasian": {
+          "dual": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 2,
+            "correct": 2,
+            "coverage": 0.5,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 3,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "raw_hits": 3,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 3,
+            "first_only": 0,
+            "neither": 1,
+            "second_only": 0
+          }
+        }
+      },
+      "pixel": {
+        "answered": 10,
+        "correct": 10,
+        "coverage": 0.35714,
+        "error": 0.0,
+        "n": 28,
+        "raw_hits": 24,
+        "raw_top1_cluster95": [
+          0.78571,
+          0.92857
+        ],
+        "wrong": 0
+      },
+      "pixel_vs_gradient": {
+        "both": 21,
+        "first_only": 3,
+        "neither": 2,
+        "second_only": 2
+      }
+    },
+    "degraded": {
+      "dual": {
+        "answered": 7,
+        "correct": 7,
+        "coverage": 0.25,
+        "error": 0.0,
+        "n": 28,
+        "wrong": 0
+      },
+      "gradient": {
+        "answered": 18,
+        "correct": 18,
+        "coverage": 0.64286,
+        "error": 0.0,
+        "n": 28,
+        "raw_hits": 21,
+        "raw_top1_cluster95": [
+          0.5,
+          0.92857
+        ],
+        "wrong": 0
+      },
+      "objects": {
+        "brickstamp": {
+          "dual": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "raw_hits": 0,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "raw_hits": 3,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 0,
+            "first_only": 3,
+            "neither": 1,
+            "second_only": 0
+          }
+        },
+        "cippus": {
+          "dual": {
+            "answered": 2,
+            "correct": 2,
+            "coverage": 0.5,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 2,
+            "correct": 2,
+            "coverage": 0.5,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "claudiaOlympias": {
+          "dual": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 3,
+            "correct": 3,
+            "coverage": 0.75,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 3,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 3,
+            "first_only": 1,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "cuneiformK4330": {
+          "dual": {
+            "answered": 3,
+            "correct": 3,
+            "coverage": 0.75,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 3,
+            "correct": 3,
+            "coverage": 0.75,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "rosettaStone": {
+          "dual": {
+            "answered": 2,
+            "correct": 2,
+            "coverage": 0.5,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 2,
+            "correct": 2,
+            "coverage": 0.5,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 3,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 3,
+            "correct": 3,
+            "coverage": 0.75,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 3,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 3,
+            "first_only": 0,
+            "neither": 1,
+            "second_only": 0
+          }
+        },
+        "stelaDeniuenkhonsu": {
+          "dual": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "raw_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "vespasian": {
+          "dual": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 1,
+            "correct": 1,
+            "coverage": 0.25,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 3,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "error": null,
+            "n": 4,
+            "raw_hits": 2,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 2,
+            "first_only": 0,
+            "neither": 1,
+            "second_only": 1
+          }
+        }
+      },
+      "pixel": {
+        "answered": 8,
+        "correct": 8,
+        "coverage": 0.28571,
+        "error": 0.0,
+        "n": 28,
+        "raw_hits": 24,
+        "raw_top1_cluster95": [
+          0.71429,
+          0.96429
+        ],
+        "wrong": 0
+      },
+      "pixel_vs_gradient": {
+        "both": 20,
+        "first_only": 4,
+        "neither": 3,
+        "second_only": 1
+      }
+    },
+    "same": {
+      "dual": {
+        "answered": 27,
+        "correct": 27,
+        "coverage": 0.96429,
+        "error": 0.0,
+        "n": 28,
+        "wrong": 0
+      },
+      "gradient": {
+        "answered": 28,
+        "correct": 28,
+        "coverage": 1.0,
+        "error": 0.0,
+        "n": 28,
+        "raw_hits": 28,
+        "raw_joint_hits": 28,
+        "raw_top1_cluster95": [
+          1.0,
+          1.0
+        ],
+        "wrong": 0
+      },
+      "objects": {
+        "brickstamp": {
+          "dual": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "cippus": {
+          "dual": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "claudiaOlympias": {
+          "dual": {
+            "answered": 3,
+            "correct": 3,
+            "coverage": 0.75,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 3,
+            "correct": 3,
+            "coverage": 0.75,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "cuneiformK4330": {
+          "dual": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "rosettaStone": {
+          "dual": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "stelaDeniuenkhonsu": {
+          "dual": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        },
+        "vespasian": {
+          "dual": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "wrong": 0
+          },
+          "gradient": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "correct": 4,
+            "coverage": 1.0,
+            "error": 0.0,
+            "n": 4,
+            "raw_hits": 4,
+            "raw_joint_hits": 4,
+            "wrong": 0
+          },
+          "pixel_vs_gradient": {
+            "both": 4,
+            "first_only": 0,
+            "neither": 0,
+            "second_only": 0
+          }
+        }
+      },
+      "pixel": {
+        "answered": 27,
+        "correct": 27,
+        "coverage": 0.96429,
+        "error": 0.0,
+        "n": 28,
+        "raw_hits": 28,
+        "raw_joint_hits": 28,
+        "raw_top1_cluster95": [
+          1.0,
+          1.0
+        ],
+        "wrong": 0
+      },
+      "pixel_vs_gradient": {
+        "both": 28,
+        "first_only": 0,
+        "neither": 0,
+        "second_only": 0
+      }
+    },
+    "screen": "HOLD",
+    "sign": {
+      "dual": {
+        "false": 0,
+        "n": 145,
+        "rate": 0.0
+      },
+      "gradient": {
+        "false": 3,
+        "n": 145,
+        "rate": 0.02069
+      },
+      "pixel": {
+        "false": 0,
+        "n": 145,
+        "rate": 0.0
+      }
+    },
+    "tiles_clean": {
+      "dual": {
+        "false": 0,
+        "n": 28,
+        "rate": 0.0
+      },
+      "gradient": {
+        "false": 4,
+        "n": 28,
+        "rate": 0.14286
+      },
+      "objects": {
+        "brickstamp": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "cippus": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "claudiaOlympias": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "cuneiformK4330": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "rosettaStone": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "stelaDeniuenkhonsu": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "vespasian": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        }
+      },
+      "pixel": {
+        "false": 0,
+        "n": 28,
+        "rate": 0.0
+      }
+    },
+    "tiles_degraded": {
+      "dual": {
+        "false": 0,
+        "n": 28,
+        "rate": 0.0
+      },
+      "gradient": {
+        "false": 1,
+        "n": 28,
+        "rate": 0.03571
+      },
+      "objects": {
+        "brickstamp": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "cippus": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "claudiaOlympias": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "cuneiformK4330": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "rosettaStone": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "stelaDeniuenkhonsu": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        },
+        "vespasian": {
+          "dual": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "gradient": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          },
+          "pixel": {
+            "false": 0,
+            "n": 4,
+            "rate": 0.0
+          }
+        }
+      },
+      "pixel": {
+        "false": 0,
+        "n": 28,
+        "rate": 0.0
+      }
+    }
+  }
+}
