@@ -110,13 +110,14 @@ LOGGING = {
 MODE = os.getenv("LAB_MODE", "local")
 if MODE not in ("local", "visitor", "preview"):
     raise RuntimeError("Unknown LAB_MODE")
+GUEST_MIDDLEWARE = [
+    "django.middleware.security.SecurityMiddleware",
+    "whitenoise.middleware.WhiteNoiseMiddleware",
+    "django.middleware.common.CommonMiddleware",
+    "django.middleware.clickjacking.XFrameOptionsMiddleware",
+]
 if MODE == "visitor":
     ROOT_URLCONF = "preview.guest"
     DATABASES = {"default": {"ENGINE": "django.db.backends.dummy"}}
-    MIDDLEWARE = [
-        "django.middleware.security.SecurityMiddleware",
-        "whitenoise.middleware.WhiteNoiseMiddleware",
-        "django.middleware.common.CommonMiddleware",
-        "django.middleware.clickjacking.XFrameOptionsMiddleware",
-    ]
+    MIDDLEWARE = GUEST_MIDDLEWARE
     TEMPLATES[0]["OPTIONS"]["context_processors"] = []

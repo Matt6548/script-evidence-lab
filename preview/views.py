@@ -30,7 +30,7 @@ def page(request, lang, key="", sources=False):
         "languages": LANGS,
         "pin": PIN,
         "plate": PLATE,
-        "crops":[k for k in CASES if k.startswith("km-")],
+        "crops": sorted(k for k in CASES if k.startswith("km-")),
     }
     template = "academy" if key == "academy" else "landing"
     if key in CASES:

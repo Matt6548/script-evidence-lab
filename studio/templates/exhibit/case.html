@@ -40,7 +40,7 @@
 <div class="interpret" hidden><div><div class="kicker">{{ x.argument }}</div>
 {% if shape %}<h2>{{ x.row }} 0 &nbsp; / &nbsp; {{ x.row }} {{ ranks.0.row }}</h2>
 <p>{% if ranks.0.row == "0" %}{{ x.same }}{% else %}{{ x.different }}{% endif %} {{ x.warning }}</p>
-{% else %}<h2>{{ x.editor }} · {{ row.editorial_proposal }}</h2><p>{% if ranks %}{{ x.conflict }}{% else %}{{ x.reason }}{% endif %}</p>{% endif %}
+{% else %}<h2>{{ x.editor }} · {{ row.editorial_proposal }}</h2><p>{% if ranks %}{{ x.conflict }}{% else %}{{ x.change }}{% endif %}</p>{% endif %}
 </div><a class="btn" href="{{ base }}{{ slug }}/sources/">{{ x.sourcehead }} →</a></div>
 <div class="bottom"><a href="{{ base }}{% if shape %}ISic000503{% elif ranks %}ISic000545{% else %}km-r0-c11{% endif %}/">{{ x.next }} →</a></div>
 {% endblock %}
