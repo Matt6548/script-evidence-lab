@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="{{ language }}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ x.preview }} · Script Evidence Lab</title>
+<link rel="icon" href="/static/evidence/mark.svg"><link rel="stylesheet" href="/static/evidence/site.css"><script src="/static/evidence/site.js" defer></script>
+</head><body>
+<header><div class="wrap bar">
+<a href="{{ base }}" class="brand"><img src="/static/evidence/mark.svg" alt="">Script Evidence Lab</a>
+<nav aria-label="{{ x.nav }}"><a href="{{ base }}">{{ x.home }}</a><a href="{{ base }}km-r0-c11/">{{ x.lab }}</a><a href="{{ base }}academy/">{{ x.academy }}</a></nav>
+<div class="languages">{% for l in languages %}<a lang="{{ l }}" href="/visit/{{ l }}/{{ suffix }}" {% if l == language %}aria-current="true"{% endif %}>{{ l|upper }}</a>{% endfor %}</div>
+</div></header>
+<main class="wrap">{% block main %}{% endblock %}</main>
+<div class="wrap credits"><a href="{{ base }}km-r0-c11/sources/">KMNIST · CODH / NIJL · CC BY-SA 4.0</a><a href="{{ base }}ISic000503/sources/">I.Sicily · Prag et al. · CC BY 4.0</a></div>
+<footer class="wrap"><span>Script Evidence Lab · Azamat Ablizov</span><span>{{ x.read }}</span></footer></body></html>

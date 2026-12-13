@@ -102,3 +102,9 @@ transcripts|Compare transcriptions|Сравнить транскрипции|Tra
 diff|Paste two readings. Highlighted lines differ at the same line number. Text stays in this tab.|Вставьте два прочтения. Выделены различающиеся строки с одинаковым номером. Текст остаётся в этой вкладке.|Ikki o‘qilishni kiriting. Bir xil raqamli farqli satrlar ajratiladi. Matn shu oynada qoladi.
 study|Save to workspace|Сохранить в мои исследования|Ish maydoniga saqlash
 quota|Your workspace holds up to 25 records.|В ваших исследованиях может быть до 25 записей.|Ish maydonida 25 tagacha qayd bo‘lishi mumkin.
+guided|Guided study|Пример анализа|Tadqiqot namunasi
+reproduce|Reproduce locally|Повторить локально|Mahalliy takrorlash
+example|Public example|Открытый пример|Ochiq namuna
+wait|Running…|Вычисление…|Hisoblanmoqda…
+bound|Only these fixed public samples can be processed. A private copy and unverified log will be saved.|Обрабатываются только эти открытые примеры. Копия и непроверенный результат сохранятся в вашем кабинете.|Faqat ushbu ochiq namunalar ishlanadi. Nusxa va tekshirilmagan natija shaxsiy maydonda saqlanadi.
+offline|Worker unavailable or result failed verification. Nothing saved. See the local setup guide.|Процесс недоступен или результат не прошёл проверку. Запись не создана. См. инструкцию запуска.|Hisoblash mavjud emas yoki natija tekshiruvdan o‘tmadi. Hech narsa saqlanmadi. Ishga tushirish qo‘llanmasiga qarang.

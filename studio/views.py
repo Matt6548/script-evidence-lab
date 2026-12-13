@@ -12,10 +12,12 @@ from django.contrib.auth.forms import (
 )
 from django.contrib.auth.models import User
 from django.db import IntegrityError, transaction
-from django.db.models import Q
+from django.db.models import Case, Q, Value, When
 from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.http import require_http_methods, require_POST
+
+from preview.protocol import CASES
 
 from . import forms
 from .language import words
@@ -46,6 +48,11 @@ def objects_for(user):
         Record.objects.filter(Q(owner=user) | Q(reviewers=user))
         .distinct()
         .defer("original", "preview")
+        .annotate(
+            preview_available=Case(
+                When(preview__isnull=True, then=Value(False)), default=Value(True)
+            )
+        )
         .select_related("owner")
         .order_by("-created")
     )
@@ -180,7 +187,11 @@ def signout(request):
 
 @login_required
 def workspace(request):
-    return render(request, "workspace.html", {"records": objects_for(request.user)})
+    return render(
+        request,
+        "workspace.html",
+        {"records": objects_for(request.user), "presets": list(CASES)},
+    )
 
 
 @login_required

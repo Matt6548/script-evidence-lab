@@ -3,7 +3,12 @@
 <div class="between"><strong>@{{ user.username }}</strong><div class="row"><a href="/account/">{{ t.account }}</a><form method="post" action="/logout/">{% csrf_token %}<button class="light">{{ t.logout }}</button></form></div></div>
 <h1>{{ t.workspace }}</h1><p>{{ t.privacy }}</p>
 <a class="btn" href="/upload/">+ {{ t.upload }}</a>
+{% if local %}<details><summary>{{ t.reproduce }}</summary><p>{{ t.bound }}</p>
+<form method="post" action="/reproduce/km-r0-c11/" id="run-local">{% csrf_token %}
+<label>{{ t.example }} <select id="preset">{% for id in presets %}<option value="{{ id }}">{{ id }}</option>{% endfor %}</select></label>
+<button data-loading="{{ t.wait }}">{{ t.reproduce }}</button>
+</form></details>{% endif %}
 <div class="grid">{% for r in records %}<a href="/record/{{ r.id }}/" class="card">
-{% if r.extension != 'pdf' and r.extension != 'txt' %}<div class="thumb"><img src="/record/{{ r.id }}/image/" alt=""></div>{% endif %}
+{% if r.preview_available %}<div class="thumb"><img src="/record/{{ r.id }}/image/" alt=""></div>{% endif %}
 <div class="summary"><div class="tag">{% if user == r.owner %}{{ t.private }}{% else %}{{ t.shared }}{% endif %} · {{ r.extension }}</div><h3>{{ r.title }}</h3>@{{ r.owner.username }}</div></a>{% empty %}<p>{{ t.empty }}</p>{% endfor %}</div></section>
 {% endblock %}

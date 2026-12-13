@@ -158,3 +158,18 @@ class Browser(StaticLiveServerTestCase):
         owner.click('[value="revoke"]')
         self.assertEqual(other.request.get(url + "image/").status, 404)
         self.assertFalse(self.errors, self.errors[:2])
+
+    def test_local_reproduction(self):
+        page = self.page
+        self.register(page, "reproduction_fixture")
+        page.locator("main details summary").click()
+        page.select_option("#preset", "ISic000545")
+        page.click("#run-local button")
+        page.wait_for_url("**/record/*/")
+        self.assertIn("insufficient_evidence", page.inner_text("main"))
+        exported = page.request.get(page.url + "export/").json()
+        self.assertEqual(
+            exported["entries"][0]["data"]["parameters"]["case"], "ISic000545"
+        )
+        self.assertEqual(exported["entries"][0]["data"]["hypotheses"], [])
+        self.assertFalse(self.errors, self.errors[:2])

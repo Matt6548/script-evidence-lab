@@ -4,12 +4,12 @@
 <h1>{{ r.title }}</h1>
 {% if error %}<p role="alert" class="errorlist">{{ t|label:error }}</p>{% endif %}
 <div class="two"><article>
-{% if r.extension != 'pdf' and r.extension != 'txt' %}<a class="viewer" href="/studio/?a={{ r.id }}"><img src="/record/{{ r.id }}/image/" alt="{{ r.title }}"></a>{% endif %}
+{% if r.preview_available %}<a class="viewer" href="/studio/?a={{ r.id }}"><img src="/record/{{ r.id }}/image/" alt="{{ r.title }}"></a>{% endif %}
 <dl><dt>{{ t.private }} · {{ r.extension }}</dt><dd>@{{ r.owner.username }} {% if r.synthetic %}· {{ t.synthetic }}{% endif %}</dd>
 <dt>{{ t.source }}</dt><dd>{{ r.source|default:"—" }}</dd>
 <dt>{{ t.rights }}</dt><dd>{{ r.rights|default:"—" }}</dd>
 <dt>SHA-256</dt><dd><code>{{ r.digest }}</code></dd></dl>
-<div class="row">{% if r.extension != 'pdf' and r.extension != 'txt' %}<a class="btn" href="/studio/?a={{ r.id }}">{{ t.compare }}</a>{% endif %}
+<div class="row">{% if r.preview_available %}<a class="btn" href="/studio/?a={{ r.id }}">{{ t.compare }}</a>{% endif %}
 {% if owner %}<a class="more" href="original/">{{ t.download }} ↓</a><a class="more" href="export/">JSON ↓</a>{% endif %}</div>
 </article><article class="panel">
 {% for key,form in panels.items %}

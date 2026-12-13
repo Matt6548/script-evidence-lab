@@ -1,0 +1,14 @@
+{% extends "exhibit/base.html" %}
+{% block main %}
+<section class="hero">
+<div class="lead"><div class="kicker">{{ x.preview }}</div><h1>{{ x.title }}<br><em>{{ x.accent }}</em></h1>
+<p>{{ x.intro }}</p><a class="btn" href="{{ base }}km-r0-c11/">{{ x.start }} <span>→</span></a></div>
+<a class="print" href="{{ base }}km-r0-c11/" aria-label="{{ x.start }}">
+<div class="art"><img src="/static/evidence/plate.png" alt="{{ x.plate }}"><div class="cut"></div><div class="glass"><canvas data-glyph="km-r0-c11" width="28" height="28"></canvas></div></div>
+<div class="platefoot"><span>KMNIST &nbsp; / &nbsp; CODH</span><span>{{ x.platecaption }}</span></div></a></section>
+<section class="studies"><h2>{{ x.studies }}</h2><div class="trio">
+<a href="{{ base }}km-r0-c11/"><div class="sup">01 &nbsp; / &nbsp; KMNIST</div><h3>{{ x.plate }} <span>→</span></h3><p>{{ x.study1 }}</p></a>
+<a href="{{ base }}ISic000503/"><div class="sup">02 &nbsp; / &nbsp; I.Sicily</div><h3>{{ x.latin }} <span>→</span></h3><p>{{ x.study2 }}</p></a>
+<a href="{{ base }}ISic000545/"><div class="sup">03 &nbsp; / &nbsp; I.Sicily</div><h3>{{ x.stop }} <span>→</span></h3><p>{{ x.study3 }}</p></a>
+</div></section>
+{% endblock %}

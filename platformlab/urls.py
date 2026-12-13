@@ -1,7 +1,9 @@
+from django.conf import settings
 from django.urls import path
 from django.views.generic import TemplateView
 from django.views.i18n import set_language
 
+from preview.urls import urlpatterns as exhibit
 from studio import views as v
 
 urlpatterns = (
@@ -33,3 +35,10 @@ urlpatterns = (
         for mode in ["image", "original"]
     ]
 )
+
+
+urlpatterns += exhibit
+if settings.MODE == "local":
+    from preview.local import reproduce
+
+    urlpatterns.append(path("reproduce/<slug:key>/", reproduce, name="reproduce"))

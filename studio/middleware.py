@@ -13,7 +13,7 @@ def throttled(request):
     ip = request.META.get("REMOTE_ADDR", "unknown")
     if request.path in ("/login/", "/register/", "/account/"):
         group, limit = "auth", 12
-    elif request.path == "/upload/":
+    elif request.path == "/upload/" or request.path.startswith("/reproduce/"):
         group, limit = "upload", 15
     else:
         group, limit = "write", 90
@@ -43,6 +43,7 @@ def audit(request, response):
         "logout",
         "study",
         "upload",
+        "reproduce",
         "record",
         "image",
         "original",

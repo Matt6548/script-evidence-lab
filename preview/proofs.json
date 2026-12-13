@@ -1,0 +1,261 @@
+{
+  "km-r0-c29": {
+    "source": "https://github.com/rois-codh/kmnist/blob/eb78dc13345cb00a9ced461e9be277f845534dff/images/kmnist_examples.png",
+    "license": "CC-BY-SA-4.0",
+    "request": {
+      "version": "veritas.v1",
+      "task": "shape"
+    },
+    "result": {
+      "version": "veritas.v1",
+      "task": "shape",
+      "status": "candidates",
+      "hypotheses": [
+        {
+          "reference_id": "km-r0-c07",
+          "score": 0.87681056
+        },
+        {
+          "reference_id": "km-r0-c06",
+          "score": 0.86113736
+        },
+        {
+          "reference_id": "km-r0-c25",
+          "score": 0.80901609
+        },
+        {
+          "reference_id": "km-r0-c20",
+          "score": 0.80577956
+        },
+        {
+          "reference_id": "km-r0-c03",
+          "score": 0.79283867
+        }
+      ],
+      "review": "required",
+      "training": false,
+      "publish": false,
+      "scope": "private",
+      "interpretation": "comparison_only_no_identity_translation_or_dating",
+      "observed": {
+        "ink": 154,
+        "components_holes": [
+          2,
+          0
+        ]
+      },
+      "index_sha256": "646cd3eb2c3a259e302a2353356ba38f3325b9d204f50c231abeae8dd5a24b2a",
+      "method": "gradient_topology",
+      "limitation": "closed_gallery_similarity_only",
+      "score_is_probability": false
+    },
+    "xy": [
+      846,
+      4
+    ],
+    "mask_sha256": "e333547e71fc0c65274bee24b1c966c5889b55a6b2a762dc76dc0533ec9ebc84"
+  },
+  "km-r0-c11": {
+    "source": "https://github.com/rois-codh/kmnist/blob/eb78dc13345cb00a9ced461e9be277f845534dff/images/kmnist_examples.png",
+    "license": "CC-BY-SA-4.0",
+    "request": {
+      "version": "veritas.v1",
+      "task": "shape"
+    },
+    "result": {
+      "version": "veritas.v1",
+      "task": "shape",
+      "status": "candidates",
+      "hypotheses": [
+        {
+          "reference_id": "km-r3-c01",
+          "score": 0.84019407
+        },
+        {
+          "reference_id": "km-r0-c05",
+          "score": 0.83931671
+        },
+        {
+          "reference_id": "km-r0-c07",
+          "score": 0.83839526
+        },
+        {
+          "reference_id": "km-r3-c15",
+          "score": 0.83705736
+        },
+        {
+          "reference_id": "km-r3-c07",
+          "score": 0.82731081
+        }
+      ],
+      "review": "required",
+      "training": false,
+      "publish": false,
+      "scope": "private",
+      "interpretation": "comparison_only_no_identity_translation_or_dating",
+      "observed": {
+        "ink": 158,
+        "components_holes": [
+          2,
+          0
+        ]
+      },
+      "index_sha256": "646cd3eb2c3a259e302a2353356ba38f3325b9d204f50c231abeae8dd5a24b2a",
+      "method": "gradient_topology",
+      "limitation": "closed_gallery_similarity_only",
+      "score_is_probability": false
+    },
+    "xy": [
+      342,
+      4
+    ],
+    "mask_sha256": "e84100907d62be6283a1a10cbf6b8048224a901d1e08c52658eb80282c7d9eb2"
+  },
+  "km-r0-c22": {
+    "source": "https://github.com/rois-codh/kmnist/blob/eb78dc13345cb00a9ced461e9be277f845534dff/images/kmnist_examples.png",
+    "license": "CC-BY-SA-4.0",
+    "request": {
+      "version": "veritas.v1",
+      "task": "shape"
+    },
+    "result": {
+      "version": "veritas.v1",
+      "task": "shape",
+      "status": "candidates",
+      "hypotheses": [
+        {
+          "reference_id": "km-r0-c25",
+          "score": 0.82834713
+        },
+        {
+          "reference_id": "km-r0-c10",
+          "score": 0.81651262
+        },
+        {
+          "reference_id": "km-r4-c19",
+          "score": 0.79365743
+        },
+        {
+          "reference_id": "km-r4-c00",
+          "score": 0.78833832
+        },
+        {
+          "reference_id": "km-r0-c03",
+          "score": 0.78775207
+        }
+      ],
+      "review": "required",
+      "training": false,
+      "publish": false,
+      "scope": "private",
+      "interpretation": "comparison_only_no_identity_translation_or_dating",
+      "observed": {
+        "ink": 92,
+        "components_holes": [
+          5,
+          0
+        ]
+      },
+      "index_sha256": "646cd3eb2c3a259e302a2353356ba38f3325b9d204f50c231abeae8dd5a24b2a",
+      "method": "gradient_topology",
+      "limitation": "closed_gallery_similarity_only",
+      "score_is_probability": false
+    },
+    "xy": [
+      650,
+      4
+    ],
+    "mask_sha256": "8312e2ff8095de6cff9a2a0b162ebf6eb00a68a2792cb1d936ac7bb183df7421"
+  },
+  "ISic000503": {
+    "source": "https://github.com/ISicily/ISicily/blob/5eb03dc9f7e712853b8539ad0f0b37c4fd37f788/inscriptions/ISic000503.xml",
+    "license": "CC-BY-4.0",
+    "request": {
+      "version": "veritas.v1",
+      "task": "restore",
+      "lang": "la",
+      "text": "LPINARIUSRUFUSOBHONOREMAEDILITATISIMAGINEMGEN??MUNICIPILILYBITANOREXARGPVPSP"
+    },
+    "result": {
+      "version": "veritas.v1",
+      "task": "restore",
+      "status": "candidates",
+      "hypotheses": [
+        {
+          "proposed_span": "IO",
+          "score": -11.55193273
+        },
+        {
+          "proposed_span": "TU",
+          "score": -11.85097715
+        },
+        {
+          "proposed_span": "IA",
+          "score": -12.03075564
+        },
+        {
+          "proposed_span": "IF",
+          "score": -12.11038081
+        },
+        {
+          "proposed_span": "SI",
+          "score": -12.46932
+        }
+      ],
+      "review": "required",
+      "training": false,
+      "publish": false,
+      "scope": "private",
+      "interpretation": "comparison_only_no_identity_translation_or_dating",
+      "index_sha256": "048e374127de9512e1e51ccb614a50e657933e5a467c94de28a5546969c15381",
+      "observed": {
+        "normalized": "LPINARIUSRUFUSOBHONOREMAEDILITATISIMAGINEMGEN??MUNICIPILILYBITANOREXARGPVPSP",
+        "lang": "la"
+      },
+      "method": "bidirectional_order3",
+      "limitation": "known_width_assumed_editor_review_required",
+      "score_is_probability": false
+    },
+    "edition_resp": "#JH",
+    "editor": [
+      "Jonathan Prag"
+    ],
+    "editorial_proposal": "II",
+    "xml_sha256": "d6667edca676a9d0329d7404d400872cc3ac672474719848afb8e2352bba234b"
+  },
+  "ISic000545": {
+    "source": "https://github.com/ISicily/ISicily/blob/5eb03dc9f7e712853b8539ad0f0b37c4fd37f788/inscriptions/ISic000545.xml",
+    "license": "CC-BY-4.0",
+    "request": {
+      "version": "veritas.v1",
+      "task": "restore",
+      "lang": "la",
+      "text": "ARAMVICTORIAESEXPOMPEIUSMERCATORVIRAUGPRAETERSUMM?MPROHONOREDDPSP"
+    },
+    "result": {
+      "version": "veritas.v1",
+      "task": "restore",
+      "status": "insufficient_evidence",
+      "hypotheses": [],
+      "review": "required",
+      "training": false,
+      "publish": false,
+      "scope": "private",
+      "interpretation": "comparison_only_no_identity_translation_or_dating",
+      "index_sha256": "048e374127de9512e1e51ccb614a50e657933e5a467c94de28a5546969c15381",
+      "observed": {
+        "normalized": "ARAMVICTORIAESEXPOMPEIUSMERCATORVIRAUGPRAETERSUMM?MPROHONOREDDPSP",
+        "lang": "la"
+      },
+      "method": "bidirectional_order3",
+      "limitation": "known_width_assumed_editor_review_required",
+      "reason": "small_log_score_margin"
+    },
+    "edition_resp": "#JP",
+    "editor": [
+      "Jonathan Prag"
+    ],
+    "editorial_proposal": "A",
+    "xml_sha256": "890635765b3074adfe83da0daec7e2d887e90dbfc79c84fda89b0ffba9eb00d1"
+  }
+}

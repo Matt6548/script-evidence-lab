@@ -1,0 +1,9 @@
+{% extends "exhibit/base.html" %}
+{% block main %}
+<section class="lesson"><div class="kicker">{{ x.academy }}</div><h1>{{ x.guide }}</h1>
+<p>{{ x.quiz }}</p>
+<button data-response="{{ x.no }}">A &nbsp; {{ x.answer1 }}</button>
+<button data-response="{{ x.yes }}">B &nbsp; {{ x.answer2 }}</button>
+<p id="feedback" role="status"></p>
+<a class="btn" href="{{ base }}ISic000503/">{{ x.text }} →</a></section>
+{% endblock %}
