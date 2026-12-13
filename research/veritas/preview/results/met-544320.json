@@ -1,0 +1,222 @@
+{
+  "evidence": [
+    "https://www.metmuseum.org/art/collection/search/544320",
+    "https://www.metmuseum.org/art/collection/search/548476",
+    "urn:sha256:577837f7cc1fabca01be8860e3f30cc8ac10e61e895e441351a8da6b74c5f05a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "hypotheses": [
+    "The loop and crossbar resemble an ankh. The Met documents the association with life independently.",
+    "A rotated bird-like outline also scores near the second candidate. Similar edges can explain a false match."
+  ],
+  "input_sha256": "577837f7cc1fabca01be8860e3f30cc8ac10e61e895e441351a8da6b74c5f05a",
+  "limitations": "Single-object comparison. Scores are uncalibrated. No translation or automatic identification. Local review only.",
+  "method": "veritas.stela.context",
+  "observations": [
+    "An upper loop, horizontal bar and long stroke are visible.",
+    "The museum describes a commemorative stela. Crop labels await specialist review."
+  ],
+  "parameters": {
+    "algorithm_sha256": "3e8192da67c8c60aae6c7666238a82e8d309ffef54070cd1de41f0be0b0bb466",
+    "assets_sha256": "799236ab69cc516bb52f41ed4fb545c12e6ca78ea582c7f304a01520cf2860c0",
+    "candidates": [
+      {
+        "ccw": 0,
+        "context": 0.86412816,
+        "gradient": 0.86024321,
+        "gray_sha256": "98ef4cbb157f31e6729e6b951fe2511d908436906e0e21832b635912f579c9b4",
+        "id": "a3",
+        "pixel": 0.25100226,
+        "surround": 0.87966798,
+        "xywh": [
+          901,
+          255,
+          31,
+          55
+        ]
+      },
+      {
+        "ccw": 0,
+        "context": 0.77706766,
+        "gradient": 0.76192324,
+        "gray_sha256": "d6c553f486aafea6837c38696d6a699fb90676f42383eb1c62b54a0cfdd2b824",
+        "id": "a2",
+        "pixel": 0.22270755,
+        "surround": 0.83764532,
+        "xywh": [
+          699,
+          133,
+          29,
+          43
+        ]
+      },
+      {
+        "ccw": 90,
+        "context": 0.77247855,
+        "gradient": 0.78225095,
+        "gray_sha256": "e61485b43226f01367b661c45e2a3297e62eed3317fb554717c3d3ab5d36f851",
+        "id": "b1",
+        "pixel": 0.02175952,
+        "surround": 0.73338893,
+        "xywh": [
+          635,
+          134,
+          45,
+          53
+        ]
+      },
+      {
+        "ccw": 90,
+        "context": 0.74378627,
+        "gradient": 0.76117425,
+        "gray_sha256": "19bd930b34b86e8b856b66c584c0d647018c812c511196bbc48e9179fbbf036a",
+        "id": "d1",
+        "pixel": 0.11356418,
+        "surround": 0.67423432,
+        "xywh": [
+          745,
+          201,
+          68,
+          29
+        ]
+      },
+      {
+        "ccw": 270,
+        "context": 0.73747589,
+        "gradient": 0.74671956,
+        "gray_sha256": "97adfcc1333a45d8da14afaad8e431067fff516b6309d8c2dc3c76376d766f15",
+        "id": "d2",
+        "pixel": 0.04378733,
+        "surround": 0.70050119,
+        "xywh": [
+          526,
+          254,
+          62,
+          23
+        ]
+      },
+      {
+        "ccw": 270,
+        "context": 0.73432683,
+        "gradient": 0.73348291,
+        "gray_sha256": "ced773eb07388ca1e91d96a1e500e5eefb87ed2a451b36fcae584c1a5d939b28",
+        "id": "d3",
+        "pixel": 0.0175144,
+        "surround": 0.73770249,
+        "xywh": [
+          335,
+          254,
+          49,
+          15
+        ]
+      },
+      {
+        "ccw": 0,
+        "context": 0.73228388,
+        "gradient": 0.70286671,
+        "gray_sha256": "33d80b0cee73ba5cdcca9d3f3667b9abc9130a19ba880a52b17513dfbf7c9b75",
+        "id": "b2",
+        "pixel": -0.04515471,
+        "surround": 0.84995255,
+        "xywh": [
+          421,
+          253,
+          47,
+          55
+        ]
+      },
+      {
+        "ccw": 90,
+        "context": 0.72113844,
+        "gradient": 0.72454099,
+        "gray_sha256": "291be80fa4388e73f21f15d9f4160c1b2f1817297a35f5c615c5120f2b68f6ba",
+        "id": "c2",
+        "pixel": 0.06705689,
+        "surround": 0.70752826,
+        "xywh": [
+          170,
+          162,
+          48,
+          18
+        ]
+      },
+      {
+        "ccw": 270,
+        "context": 0.71075089,
+        "gradient": 0.73700298,
+        "gray_sha256": "f95b778da5684c9a343f020fa2267febb964828c5a92a324d75bc047d4360613",
+        "id": "c1",
+        "pixel": -0.0311445,
+        "surround": 0.60574251,
+        "xywh": [
+          313,
+          133,
+          43,
+          18
+        ]
+      },
+      {
+        "ccw": 90,
+        "context": 0.7068125,
+        "gradient": 0.68474566,
+        "gray_sha256": "022f0b46cfc026376e2f3bec8277b6fc0ab7e3a7ae7723af1a6e8dbe89ac20f5",
+        "id": "b3",
+        "pixel": 0.02072053,
+        "surround": 0.79507984,
+        "xywh": [
+          586,
+          253,
+          52,
+          58
+        ]
+      },
+      {
+        "ccw": 90,
+        "context": 0.70452692,
+        "gradient": 0.71574715,
+        "gray_sha256": "88c339d526b19408e8a9b17da78062c08fd0c2fe20080610b20d2b53a94c3a3b",
+        "id": "c3",
+        "pixel": -0.0146154,
+        "surround": 0.65964602,
+        "xywh": [
+          361,
+          165,
+          43,
+          17
+        ]
+      }
+    ],
+    "case": "met-544320-a1",
+    "center_weight": 0.8,
+    "context_weight": 0.2,
+    "publish": false,
+    "query": "a1",
+    "query_gray_sha256": "77f97900e51510dbed40c2900783a92a32524052d26288e48f5c4062c65c331c",
+    "regions_sha256": "f3c1d55c203d9da76ba54d075040ddb856e900b11e7950c06be1f54783d11a45",
+    "review": "pending",
+    "rotations_ccw": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "score_is_probability": false,
+    "source_revision": "48b07dabc3784753f317d85aa958953be3beff4d",
+    "training": false,
+    "worker_revision": "1bedd40a03863bf04b0f3658cf42dcc81da1f355",
+    "xywh": [
+      442,
+      133,
+      31,
+      52
+    ]
+  },
+  "preprocessing": [
+    "Native unrotated image, xywh in pixels",
+    "Pillow L luminance, 28 square, aspect preserved, mean border",
+    "Unsigned gradients, 4 x 4 cells, eight orientations"
+  ],
+  "schema": "sel.run.v1",
+  "seed": 0,
+  "version": "3.0"
+}

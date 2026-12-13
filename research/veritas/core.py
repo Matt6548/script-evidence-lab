@@ -264,15 +264,58 @@ def analyze(request, *, initial_gate=False):
                 hypotheses=[{field: i, 'score': round(v, 8)} for v, i in ranking[:5]])
 
 
+MAX_LINE = 16384
+
+
+def _unique(pairs):
+    fields = dict(pairs)
+    if len(fields) != len(pairs):
+        raise ValueError('duplicate')
+    return fields
+
+
+def _reject_number(_):
+    # No v1 field accepts floating-point values or non-finite literals.
+    raise ValueError('number')
+
+
+def parse_request(line):
+    if type(line) not in (bytes, str) or len(line) > MAX_LINE:
+        raise ValueError('input')
+    raw = line.encode('utf-8') if type(line) is str else line
+    if len(raw) > MAX_LINE:
+        raise ValueError('size')
+    try:
+        data = json.loads(raw.decode('utf-8'), object_pairs_hook=_unique,
+                          parse_constant=_reject_number, parse_float=_reject_number)
+        if isinstance(data, dict) and data.get('task') in ('parallel', 'restore'):
+            for field in ('lang', 'text'):
+                if type(data.get(field)) is not str:
+                    raise ValueError('text_fields')
+                data[field].encode('utf-8')
+        return data
+    except RecursionError:
+        raise ValueError('depth') from None
+
+
 def handle(line):
     try:
-        if len(line) > 16384:
-            raise ValueError('size')
-        return analyze(json.loads(line))
+        return analyze(parse_request(line))
     except (ValueError, TypeError, RecursionError):
         return dict(version=API, status='invalid_request', hypotheses=[])
 
 
+def serve(stream, output):
+    # Bound allocation even when a caller omits LF. Drain oversized records
+    # in chunks so the tail cannot be interpreted as a second request.
+    while line := stream.readline(MAX_LINE + 1):
+        if len(line) > MAX_LINE:
+            while line and not line.endswith(b'\n'):
+                line = stream.readline(MAX_LINE + 1)
+            line = b''
+        print(json.dumps(handle(line), ensure_ascii=True, allow_nan=False),
+              file=output, flush=True)
+
+
 if __name__ == '__main__':
-    for line in sys.stdin.buffer:
-        print(json.dumps(handle(line), ensure_ascii=True, allow_nan=False), flush=True)
+    serve(sys.stdin.buffer, sys.stdout)
