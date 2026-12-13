@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ a.name }} · Script Evidence Lab{% endblock %}
+{% block main %}<section class="wrap section"><a href="/library/" class="more">← {{ t.library }}</a>
+<div class="two">
+<a href="{{ a.image }}" class="viewer"><img src="{{ a.image }}" alt="{{ a.title }}"></a>
+<article>
+<div class="eyebrow">{{ a.category }} · {{ a.accessionNumber }}</div><h1>{{ a.name }}</h1>
+<dl>
+<dt>{{ t.originaltitle }}</dt><dd>{{ a.title }}</dd>
+<dt>{{ t.date }}</dt><dd>{{ a.objectDate }}</dd><dt>{{ t.medium }}</dt><dd>{{ a.medium }}</dd>
+<dt>{{ t.rights }}</dt><dd>{{ a.rights }}<br>{{ a.creditLine }}</dd>
+<dt>{{ t.retrieved }}</dt><dd>{{ a.retrieved }}</dd>
+<dt>SHA-256 · WebP</dt><dd><code>{{ a.sha256 }}</code></dd>
+</dl>
+<div class="row"><a class="btn" href="/studio/?a={{ a.id }}&amp;b={% if a.id == '327385' %}327384{% else %}327385{% endif %}">{{ t.compare }}</a>
+<a class="more" href="{{ a.objectURL }}" target="_blank" rel="noopener noreferrer">{{ t.visit }} ↗</a></div>
+</article></div></section>{% endblock %}

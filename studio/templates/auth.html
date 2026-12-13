@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% load lab %}
+{% block main %}<section class="wrap section narrow"><div class="panel">
+<div class="eyebrow">{{ t.workspace }}</div><h1>{{ t|label:mode }}</h1>
+{% if mode != "login" %}<p>{{ t.passhint }}</p>{% endif %}
+<form method="post">{% csrf_token %}{% include "fields.html" %}<button>{{ t|label:mode }}</button></form>
+{% if mode == "login" %}<a class="more" href="/register/">{{ t.register }} →</a>{% elif mode == "register" %}<a class="more" href="/login/">{{ t.login }} →</a>{% else %}<a class="more" href="/workspace/">{{ t.workspace }} →</a>{% endif %}
+</div></section>{% endblock %}

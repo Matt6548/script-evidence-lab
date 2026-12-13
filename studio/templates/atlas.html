@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="wrap section"><h1>{{ t.atlas }}</h1>
+<div class="two atlas">
+<div><h2>{{ t.timeline }}</h2>
+{% for a in items %}<a class="event" href="/library/{{ a.id }}/"><span>{{ a.objectDate }}</span>{{ a.name }}</a>{% endfor %}</div>
+<div><h2>{{ t.graph }}</h2><p>{{ t.connection }}</p>
+<div class="graph">
+{% regroup items|dictsort:"group" by group as groups %}
+{% for g in groups %}<div class="cluster"><a href="/library/?group={{ g.grouper }}">{{ g.list.0.category }}</a>
+<div>{% for a in g.list %}<a href="/library/{{ a.id }}/"><img src="{{ a.image }}" alt="">{{ a.name }}</a>{% endfor %}</div></div>{% endfor %}
+</div></div></div></section>
+{% endblock %}

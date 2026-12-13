@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block main %}<section class="wrap section">
+<div class="eyebrow">{{ t.academy }}</div><h1>{{ t.learn }}</h1>
+<div class="lessons">
+<article class="panel"><div class="tag">01</div><h2>{{ t.lesson1 }}</h2><p>{{ t.body1 }}</p><a class="more" href="/library/454661/">{{ t.visit }} →</a><details><summary>{{ t.answer }}</summary>{{ t.answer1 }}</details></article>
+<article class="panel"><div class="tag">02</div><h2>{{ t.lesson2 }}</h2><p>{{ t.body2 }}</p><a class="more" href="/studio/">{{ t.studio }} →</a><details><summary>{{ t.answer }}</summary>{{ t.answer2 }}</details></article>
+<article class="panel"><div class="tag">03</div><h2>{{ t.lesson3 }}</h2><p>{{ t.body3 }}</p><a class="more" href="/atlas/">{{ t.atlas }} →</a><details><summary>{{ t.answer }}</summary>{{ t.answer3 }}</details></article>
+</div></section>{% endblock %}

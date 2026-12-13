@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block main %}<section class="wrap section">
+<div class="between"><strong>@{{ user.username }}</strong><div class="row"><a href="/account/">{{ t.account }}</a><form method="post" action="/logout/">{% csrf_token %}<button class="light">{{ t.logout }}</button></form></div></div>
+<h1>{{ t.workspace }}</h1><p>{{ t.privacy }}</p>
+<a class="btn" href="/upload/">+ {{ t.upload }}</a>
+<div class="grid">{% for r in records %}<a href="/record/{{ r.id }}/" class="card">
+{% if r.extension != 'pdf' and r.extension != 'txt' %}<div class="thumb"><img src="/record/{{ r.id }}/image/" alt=""></div>{% endif %}
+<div class="summary"><div class="tag">{% if user == r.owner %}{{ t.private }}{% else %}{{ t.shared }}{% endif %} · {{ r.extension }}</div><h3>{{ r.title }}</h3>@{{ r.owner.username }}</div></a>{% empty %}<p>{{ t.empty }}</p>{% endfor %}</div></section>
+{% endblock %}

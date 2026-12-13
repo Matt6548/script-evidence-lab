@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block main %}<section class="wrap section narrow"><div class="panel"><h1>{{ t.upload }}</h1><p>{{ t.privacy }}</p>
+<p>JPEG / PNG ≤ 12 MP · PDF · UTF-8 TXT · ≤ 5 MiB</p>
+<form method="post" enctype="multipart/form-data">{% csrf_token %}{% include "fields.html" %}<button>{{ t.save }}</button></form></div></section>{% endblock %}

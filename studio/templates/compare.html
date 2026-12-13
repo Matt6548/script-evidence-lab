@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ t.studio }} · Script Evidence Lab{% endblock %}
+{% block main %}<section class="wrap section" id="compare">
+<div class="between"><h1>{{ t.studio }}</h1><a class="more" href="{% if user.is_authenticated %}/upload/{% else %}/login/{% endif %}">+ {{ t.upload }}</a></div>
+<div class="pickers">
+<select id="a" aria-label="A">{% for i in items %}<option value="{{ i.id }}" data-src="{{ i.image }}" {% if i.id == a %}selected{% endif %}>A · {{ i.name }}</option>{% endfor %}</select>
+<button class="plain" id="swap" aria-label="{{ t.swap }}"><img src="/static/icons/arrow-left-right.svg" alt=""></button>
+<select id="b" aria-label="B">{% for i in items %}<option value="{{ i.id }}" data-src="{{ i.image }}" {% if i.id == b %}selected{% endif %}>B · {{ i.name }}</option>{% endfor %}</select>
+</div>
+<div class="stage" tabindex="0" aria-label="{{ t.compare }}"><div><img alt="A" draggable="false"></div><div><img alt="B" draggable="false"></div></div>
+<div class="between controls">
+<select aria-label="{{ t.compare }}" id="mode"><option value="side">{{ t.side }}</option><option value="wipe">{{ t.wipe }}</option><option value="opacity">{{ t.opacity }}</option></select>
+<label hidden id="slider">{{ t.balance }} <input id="mix" type="range" value="50" min="0" max="100"></label>
+<label>{{ t.zoom }} <input type="range" min="1" max="6" value="1" step=".1" id="zoom"></label>
+<button id="reset" class="light">{{ t.reset }}</button>
+</div>
+<p class="muted">{{ t.hint }}</p></section>{% endblock %}

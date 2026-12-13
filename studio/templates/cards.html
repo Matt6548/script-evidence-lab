@@ -1,0 +1,5 @@
+<div class="grid">{% for a in items %}
+<a class="card" href="/library/{{ a.id }}/">
+<div class="thumb id{{ a.id }}"><img src="{{ a.image }}" alt="" loading="lazy"></div>
+<div class="summary"><div class="tag">{{ a.category }}</div><h3>{{ a.name }}</h3><div class="muted">{{ a.objectDate }}</div></div>
+</a>{% empty %}<p>{{ t.empty }}</p>{% endfor %}</div>
