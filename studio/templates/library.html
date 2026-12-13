@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{{ t.library }} · Script Evidence Lab{% endblock %}
+{% block main %}<section class="wrap section">
+<div class="eyebrow">{{ t.collection }}</div><h1>{{ t.artifacts }}</h1>
+<form class="row filters"><input type="search" name="q" placeholder="{{ t.search }}" aria-label="{{ t.search }}" value="{{ q }}">
+<select name="group" aria-label="{{ t.medium }}"><option value="">{{ t.any }}</option>
+<option value="clay" {% if group == "clay" %}selected{% endif %}>{{ t.clay }}</option>
+<option value="stone" {% if group == "stone" %}selected{% endif %}>{{ t.stone }}</option>
+<option value="folio" {% if group == "folio" %}selected{% endif %}>{{ t.folio }}</option></select>
+<button><img class="icon" src="/static/icons/search.svg" alt="">{{ t.find }}</button></form>
+{% include "cards.html" %}</section>{% endblock %}

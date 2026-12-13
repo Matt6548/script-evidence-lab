@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="hero"><div class="wrap front">
+<section>
+<div class="eyebrow">{{ t.kicker }}</div>
+<h1>{{ t.headline }}<br><em>{{ t.headline2 }}</em></h1>
+<p>{{ t.intro }}</p>
+<div class="row">
+<a class="btn gold" href="/library/">{{ t.browse }}<img class="icon" src="/static/icons/arrow-right.svg" alt=""></a>
+<a class="btn outline" href="/studio/"><img class="icon" src="/static/icons/scan-line.svg" alt="">{{ t.open }}</a>
+</div></section>
+<a class="plate" href="/library/{{ hero.id }}/">
+<div class="rings"></div>
+<div class="artifact"><img src="{{ hero.image }}" alt="{{ hero.name }}"></div>
+<span class="plate-index">01 / 08</span><span class="caption">{{ hero.name }} <b>·</b> {{ hero.objectDate }} <img class="icon" alt="" src="/static/icons/arrow-up-right.svg"></span>
+</a></div></div>
+<section class="wrap section"><div class="between"><h2>{{ t.featured }}</h2>
+<a class="more" href="/library/">{{ t.all }} <img class="icon" src="/static/icons/arrow-right.svg" alt=""></a></div>
+{% include "cards.html" %}</section>
+{% endblock %}

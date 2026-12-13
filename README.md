@@ -29,7 +29,41 @@ Help researchers, educators, students, and interested members of the public expl
 
 ## Status
 
-Foundation stage. No production deployment, functioning account system, validated decipherment model, or published benchmark is claimed yet.
+ASTRA v1 is a local, reviewable Django preview. English, Russian and Uzbek interfaces share eight public museum objects. Researchers can register, save a museum record or upload a file, compare images and transcriptions, record evidence and invite a registered reviewer. A chronological atlas, material graph and three guided exercises are open to guests.
+
+[Desktop](docs/screens/en1440home.jpg) · [Russian mobile](docs/screens/ru390home.jpg) · [Uzbek mobile](docs/screens/uz390library.jpg) · [Studio](docs/screens/studio.jpg) · [Atlas](docs/screens/en1440atlas.jpg)
+
+## Run locally
+
+Use Python 3.12. In Windows PowerShell, from the repository root, run
+
+```powershell
+py -3.12 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe manage.py migrate
+.venv\Scripts\python.exe manage.py runserver 127.0.0.1:8000
+```
+
+On Linux or macOS, run
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver 127.0.0.1:8000
+```
+
+Visit [the local lab](http://127.0.0.1:8000/). Use loopback only. No account, external service, hosted database or API key is needed to explore the catalog. Registration creates a local username and password. Keep the database and local signing key private. The preview has no email recovery.
+
+## Review
+
+1. Open the studio and compare the two tablets. Swap images, zoom, pan and try the reveal and overlay modes. Compare two transcriptions locally beneath the viewer.
+2. Create a test account. Open a museum record, save it to your workspace and add an observation with a citation. Alternatively upload a synthetic image, UTF-8 text or PDF.
+3. In a separate browser profile, register another username. Invite it from the first record, review it, then revoke access and reload the second session. Only the owner can export JSON or download the original.
+4. Read the [engineering notes](docs/ENGINEERING.md) for the import contract, controlled preview, limits and testing. [Asset provenance and licenses](docs/SOURCES.md) cover the public examples.
+
+No public release, automated publication, model training, historical validation or independent acceptance has taken place.
 
 ## Development
 
