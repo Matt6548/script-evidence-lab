@@ -54,7 +54,7 @@ python manage.py test checks.browser
 
 If a separate Chromium executable is available, skip the browser download and set `CHROMIUM` to its absolute path. Set `SHOTS` to an existing directory for optional JPEG capture. The browser suite uses a disposable database. The layout check covers 7 public routes × 5 widths (360, 390, 768, 1090, 1440) × 3 locales. It checks horizontal overflow and browser errors. It is not a full accessibility audit or real-device certification.
 
-The development run on 2026-12-13 used Chromium 158.0.8127.0 through Playwright, 18 Django tests and three browser scenarios. A separate HTTPS loopback smoke test used Gunicorn with a temporary self-signed certificate, disposable DB and browser test context. It exercised registration, HSTS and Secure/HttpOnly session and CSRF cookies. No internet-facing site was created.
+The development run on 2026-12-13 used Chromium 158.0.8127.0 through Playwright, 21 Django tests and three browser scenarios. A separate HTTPS loopback smoke test used Gunicorn with a temporary self-signed certificate, disposable DB and browser test context. It exercised registration, HSTS and Secure/HttpOnly session and CSRF cookies. No internet-facing site was created.
 
 ## Controlled HTTPS preview
 
@@ -79,3 +79,17 @@ Deployment checks report **security.W005** and **security.W021**. HSTS lasts one
 - [Vercel Functions](https://vercel.com/docs/functions/limitations) would need a persistent external database and an upload path matched to runtime limits. A single private Python host is simpler for this pilot.
 - [Mirador](https://projectmirador.org/) is a candidate for future IIIF manifests. Current inputs are small local images. The linked viewer avoids a separate image server. [OpenCV](https://opencv.org/license/) can be evaluated offline for registration when VERITAS defines a protocol.
 - [TrOCR small handwritten](https://huggingface.co/microsoft/trocr-small-handwritten) was identified as a candidate for scoped evaluation only. No suitability for ancient scripts is assumed. Check model, code and corpus licenses before downloading or using weights. Prefer a separate CPU worker with bounded jobs and versioned results. No model was downloaded or evaluated.
+
+## Integration and acceptance status
+
+[BOSH #5](https://github.com/Matt6548/script-evidence-lab/issues/5) · [QALQON #2](https://github.com/Matt6548/script-evidence-lab/issues/2) · [Gate proposal #4](https://github.com/Matt6548/script-evidence-lab/pull/4)
+
+**PASS locally** for the tested engineering scenarios. **HOLD** for public account access, operational import, shared indexing, training, benchmarking and scientific release. **NOT TESTED** for full independent acceptance, external hosting, recovery drills, load, a comprehensive dependency audit, formal accessibility and real mobile devices.
+
+Reviewed the proposed BOSH metadata contract at d77a0ca362b7b98e131f9071595bfeffea7e311d. It is not installed as an authorization service. Private uploads and copies have nonpublic lineage in the application regardless of the public origin of a specimen. A local sel.run.v1 entry is an unverified private attachment. No worker, gate or public corpus consumes it. Neither permission flag maps to an approved purpose. All four future uses (public display, shared index, model training, historical benchmark) remain disabled for workspace data. The eight fixed museum examples are preview fixtures, independent of that workflow.
+
+Future integration must generate versioned references from trusted server records, resolve the source, verify bytes, transitive lineage, rights, reference and review status, and check current purpose-specific permissions inside a transaction. Even eligibility would still require independent authorization. There is no endpoint for browser-supplied approvals. No VERITAS worker, model or research branch was merged.
+
+The application audit stream emits timestamp, route name, server-defined action, HTTP status and keyed pseudonyms for available actor and record identifiers to stderr. It excludes inputs and raw identifiers. It does not cover early middleware rejections or provide tamper-proof retention. Restrict host logs, redact access URLs and rotate pseudonym keys with deployment secrets. Database administrators retain physical access. Application superusers have no special research privileges.
+
+For this disposable preview, retain no research backups and destroy test storage when the review ends. For rollback stop the process and restore the previous build with its matching disposable database. Before retaining user material, define encrypted backups, deletion propagation, restoration tests, retention periods and key custody with BOSH and QALQON.

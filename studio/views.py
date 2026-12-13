@@ -284,9 +284,11 @@ def record(request, pk):
                 and action == "delete"
                 and request.user.check_password(request.POST.get("password", ""))
             ):
+                request.evidence_event = "delete"
                 r.delete()
                 return redirect("workspace")
             if owner and action == "revoke":
+                request.evidence_event = "revoke"
                 r.reviewers.remove(
                     *r.reviewers.filter(username=request.POST.get("username"))
                 )
@@ -325,6 +327,7 @@ def record(request, pk):
                     if d["input_sha256"] != r.digest:
                         error = "wrong_hash"
                 if not error:
+                    request.evidence_event = action
                     if action != "invite":
                         Entry.objects.create(
                             record=r, kind=action, author=request.user, data=d

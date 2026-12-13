@@ -98,3 +98,11 @@ CSRF_COOKIE_HTTPONLY = True
 DATA_UPLOAD_MAX_NUMBER_FILES = 1
 DATA_UPLOAD_MAX_MEMORY_SIZE = 256 * 1024
 MAX_ASSET = 5 * 1024 * 1024
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "handlers": {"audit": {"class": "logging.StreamHandler"}},
+    "loggers": {
+        "studio.audit": {"handlers": ["audit"], "level": "INFO", "propagate": False}
+    },
+}

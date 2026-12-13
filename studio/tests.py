@@ -308,3 +308,59 @@ class Research(TestCase):
             ).status_code,
             413,
         )
+
+    def test_superuser_has_no_implicit_research_authority(self):
+        admin = User.objects.create(
+            username="root_fixture", is_superuser=True, is_staff=True
+        )
+        c = Client()
+        c.force_login(admin)
+        for suffix in ("", "image/", "original/", "export/"):
+            self.assertEqual(c.get(self.url + suffix).status_code, 404)
+        for action in ("delete", "invite", "permissions"):
+            self.assertEqual(c.post(self.url, {"action": action}).status_code, 404)
+        self.assertNotContains(c.get("/workspace/"), self.r.title)
+        self.assertEqual(c.get("/admin/").status_code, 404)
+
+    def test_audit_minimization(self):
+        with self.assertLogs("studio.audit", level="INFO") as log:
+            self.client.post(
+                self.url,
+                {
+                    "action": "note",
+                    "observation": "TenantCanary",
+                    "citation": "NeverLog",
+                },
+            )
+            self.other_client.get(self.url + "original/?secret=NeverLog")
+        text = " ".join(log.output)
+        self.assertIn("event=note", text)
+        self.assertIn("status=404", text)
+        for secret in (
+            "TenantCanary",
+            "NeverLog",
+            self.r.title,
+            str(self.r.pk),
+            self.r.digest,
+        ):
+            self.assertNotIn(secret, text)
+
+    def test_private_inputs_cannot_approve_public_use(self):
+        self.client.post(
+            self.url,
+            {
+                "action": "permissions",
+                "scope": "public",
+                "training_authorization": "true",
+                "review_status": "accepted",
+                "shared_index": "true",
+                "historical_benchmark": "true",
+            },
+        )
+        self.r.refresh_from_db()
+        self.assertFalse(self.r.training_consent or self.r.public_consent)
+        self.assertNotContains(self.other_client.get("/library/"), self.r.title)
+        self.assertEqual(
+            self.client.get(self.url + "original/")["Content-Security-Policy"],
+            "sandbox; default-src 'none'",
+        )
