@@ -1,0 +1,1880 @@
+{
+  "release": "HOLD",
+  "restoration": "HOLD",
+  "text": {
+    "failed": [
+      "funerary.coverage"
+    ],
+    "majority": {
+      "answers": 44,
+      "by_actual": {
+        "dedication": {
+          "coverage": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          },
+          "error": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          },
+          "null": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          }
+        },
+        "funerary": {
+          "coverage": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          },
+          "error": {
+            "count": 0,
+            "fraction": 0.0,
+            "n": 22,
+            "wilson95": [
+              0.0,
+              0.14865
+            ]
+          },
+          "null": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          }
+        }
+      },
+      "by_prediction": {
+        "dedication": {
+          "error": {
+            "count": 0,
+            "fraction": null,
+            "n": 0,
+            "wilson95": null
+          },
+          "share": {
+            "count": 0,
+            "fraction": 0.0,
+            "n": 44,
+            "wilson95": [
+              0.0,
+              0.0803
+            ]
+          }
+        },
+        "funerary": {
+          "error": {
+            "count": 22,
+            "fraction": 0.5,
+            "n": 44,
+            "wilson95": [
+              0.35832,
+              0.64168
+            ]
+          },
+          "share": {
+            "count": 44,
+            "fraction": 1.0,
+            "n": 44,
+            "wilson95": [
+              0.9197,
+              1.0
+            ]
+          }
+        }
+      },
+      "correct": 22,
+      "matrix": {
+        "dedication": {
+          "abstained": 0,
+          "dedication": 0,
+          "funerary": 22
+        },
+        "funerary": {
+          "abstained": 0,
+          "dedication": 0,
+          "funerary": 22
+        }
+      },
+      "n": 44,
+      "shuffle": 44,
+      "wrong": 22
+    },
+    "mean3": {
+      "answers": 44,
+      "by_actual": {
+        "dedication": {
+          "coverage": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          },
+          "error": {
+            "count": 2,
+            "fraction": 0.09091,
+            "n": 22,
+            "wilson95": [
+              0.0253,
+              0.27815
+            ]
+          },
+          "null": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          }
+        },
+        "funerary": {
+          "coverage": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          },
+          "error": {
+            "count": 10,
+            "fraction": 0.45455,
+            "n": 22,
+            "wilson95": [
+              0.2692,
+              0.6534
+            ]
+          },
+          "null": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          }
+        }
+      },
+      "by_prediction": {
+        "dedication": {
+          "error": {
+            "count": 10,
+            "fraction": 0.33333,
+            "n": 30,
+            "wilson95": [
+              0.1923,
+              0.5122
+            ]
+          },
+          "share": {
+            "count": 30,
+            "fraction": 0.68182,
+            "n": 44,
+            "wilson95": [
+              0.53443,
+              0.80001
+            ]
+          }
+        },
+        "funerary": {
+          "error": {
+            "count": 2,
+            "fraction": 0.14286,
+            "n": 14,
+            "wilson95": [
+              0.04009,
+              0.39941
+            ]
+          },
+          "share": {
+            "count": 14,
+            "fraction": 0.31818,
+            "n": 44,
+            "wilson95": [
+              0.19999,
+              0.46557
+            ]
+          }
+        }
+      },
+      "correct": 32,
+      "matrix": {
+        "dedication": {
+          "abstained": 0,
+          "dedication": 20,
+          "funerary": 2
+        },
+        "funerary": {
+          "abstained": 0,
+          "dedication": 10,
+          "funerary": 12
+        }
+      },
+      "n": 44,
+      "shuffle": 44,
+      "wrong": 12
+    },
+    "nearest": {
+      "answers": 44,
+      "by_actual": {
+        "dedication": {
+          "coverage": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          },
+          "error": {
+            "count": 2,
+            "fraction": 0.09091,
+            "n": 22,
+            "wilson95": [
+              0.0253,
+              0.27815
+            ]
+          },
+          "null": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          }
+        },
+        "funerary": {
+          "coverage": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          },
+          "error": {
+            "count": 10,
+            "fraction": 0.45455,
+            "n": 22,
+            "wilson95": [
+              0.2692,
+              0.6534
+            ]
+          },
+          "null": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          }
+        }
+      },
+      "by_prediction": {
+        "dedication": {
+          "error": {
+            "count": 10,
+            "fraction": 0.33333,
+            "n": 30,
+            "wilson95": [
+              0.1923,
+              0.5122
+            ]
+          },
+          "share": {
+            "count": 30,
+            "fraction": 0.68182,
+            "n": 44,
+            "wilson95": [
+              0.53443,
+              0.80001
+            ]
+          }
+        },
+        "funerary": {
+          "error": {
+            "count": 2,
+            "fraction": 0.14286,
+            "n": 14,
+            "wilson95": [
+              0.04009,
+              0.39941
+            ]
+          },
+          "share": {
+            "count": 14,
+            "fraction": 0.31818,
+            "n": 44,
+            "wilson95": [
+              0.19999,
+              0.46557
+            ]
+          }
+        }
+      },
+      "correct": 32,
+      "matrix": {
+        "dedication": {
+          "abstained": 0,
+          "dedication": 20,
+          "funerary": 2
+        },
+        "funerary": {
+          "abstained": 0,
+          "dedication": 10,
+          "funerary": 12
+        }
+      },
+      "n": 44,
+      "shuffle": 44,
+      "wrong": 12
+    },
+    "screen": "HOLD",
+    "selective": {
+      "answers": 15,
+      "by_actual": {
+        "dedication": {
+          "coverage": {
+            "count": 11,
+            "fraction": 0.5,
+            "n": 22,
+            "wilson95": [
+              0.30722,
+              0.69278
+            ]
+          },
+          "error": {
+            "count": 1,
+            "fraction": 0.09091,
+            "n": 11,
+            "wilson95": [
+              0.01623,
+              0.37736
+            ]
+          },
+          "null": {
+            "count": 0,
+            "fraction": 0.0,
+            "n": 22,
+            "wilson95": [
+              0.0,
+              0.14865
+            ]
+          }
+        },
+        "funerary": {
+          "coverage": {
+            "count": 4,
+            "fraction": 0.18182,
+            "n": 22,
+            "wilson95": [
+              0.07307,
+              0.38517
+            ]
+          },
+          "error": {
+            "count": 0,
+            "fraction": 0.0,
+            "n": 4,
+            "wilson95": [
+              0.0,
+              0.48989
+            ]
+          },
+          "null": {
+            "count": 0,
+            "fraction": 0.0,
+            "n": 22,
+            "wilson95": [
+              0.0,
+              0.14865
+            ]
+          }
+        }
+      },
+      "by_prediction": {
+        "dedication": {
+          "error": {
+            "count": 0,
+            "fraction": 0.0,
+            "n": 10,
+            "wilson95": [
+              0.0,
+              0.27753
+            ]
+          },
+          "share": {
+            "count": 10,
+            "fraction": 0.66667,
+            "n": 15,
+            "wilson95": [
+              0.41714,
+              0.84824
+            ]
+          }
+        },
+        "funerary": {
+          "error": {
+            "count": 1,
+            "fraction": 0.2,
+            "n": 5,
+            "wilson95": [
+              0.03622,
+              0.62447
+            ]
+          },
+          "share": {
+            "count": 5,
+            "fraction": 0.33333,
+            "n": 15,
+            "wilson95": [
+              0.15176,
+              0.58286
+            ]
+          }
+        }
+      },
+      "correct": 14,
+      "matrix": {
+        "dedication": {
+          "abstained": 11,
+          "dedication": 10,
+          "funerary": 1
+        },
+        "funerary": {
+          "abstained": 18,
+          "dedication": 0,
+          "funerary": 4
+        }
+      },
+      "n": 44,
+      "shuffle": 0,
+      "wrong": 1
+    },
+    "singleton": {
+      "answers": 16,
+      "by_actual": {
+        "dedication": {
+          "coverage": {
+            "count": 12,
+            "fraction": 0.54545,
+            "n": 22,
+            "wilson95": [
+              0.3466,
+              0.7308
+            ]
+          },
+          "error": {
+            "count": 1,
+            "fraction": 0.08333,
+            "n": 12,
+            "wilson95": [
+              0.01487,
+              0.35388
+            ]
+          },
+          "null": {
+            "count": 0,
+            "fraction": 0.0,
+            "n": 22,
+            "wilson95": [
+              0.0,
+              0.14865
+            ]
+          }
+        },
+        "funerary": {
+          "coverage": {
+            "count": 4,
+            "fraction": 0.18182,
+            "n": 22,
+            "wilson95": [
+              0.07307,
+              0.38517
+            ]
+          },
+          "error": {
+            "count": 0,
+            "fraction": 0.0,
+            "n": 4,
+            "wilson95": [
+              0.0,
+              0.48989
+            ]
+          },
+          "null": {
+            "count": 0,
+            "fraction": 0.0,
+            "n": 22,
+            "wilson95": [
+              0.0,
+              0.14865
+            ]
+          }
+        }
+      },
+      "by_prediction": {
+        "dedication": {
+          "error": {
+            "count": 0,
+            "fraction": 0.0,
+            "n": 11,
+            "wilson95": [
+              0.0,
+              0.25883
+            ]
+          },
+          "share": {
+            "count": 11,
+            "fraction": 0.6875,
+            "n": 16,
+            "wilson95": [
+              0.44404,
+              0.85835
+            ]
+          }
+        },
+        "funerary": {
+          "error": {
+            "count": 1,
+            "fraction": 0.2,
+            "n": 5,
+            "wilson95": [
+              0.03622,
+              0.62447
+            ]
+          },
+          "share": {
+            "count": 5,
+            "fraction": 0.3125,
+            "n": 16,
+            "wilson95": [
+              0.14165,
+              0.55596
+            ]
+          }
+        }
+      },
+      "correct": 15,
+      "matrix": {
+        "dedication": {
+          "abstained": 10,
+          "dedication": 11,
+          "funerary": 1
+        },
+        "funerary": {
+          "abstained": 18,
+          "dedication": 0,
+          "funerary": 4
+        }
+      },
+      "n": 44,
+      "shuffle": 0,
+      "wrong": 1
+    },
+    "unigram": {
+      "answers": 44,
+      "by_actual": {
+        "dedication": {
+          "coverage": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          },
+          "error": {
+            "count": 7,
+            "fraction": 0.31818,
+            "n": 22,
+            "wilson95": [
+              0.16361,
+              0.52681
+            ]
+          },
+          "null": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          }
+        },
+        "funerary": {
+          "coverage": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          },
+          "error": {
+            "count": 7,
+            "fraction": 0.31818,
+            "n": 22,
+            "wilson95": [
+              0.16361,
+              0.52681
+            ]
+          },
+          "null": {
+            "count": 22,
+            "fraction": 1.0,
+            "n": 22,
+            "wilson95": [
+              0.85135,
+              1.0
+            ]
+          }
+        }
+      },
+      "by_prediction": {
+        "dedication": {
+          "error": {
+            "count": 7,
+            "fraction": 0.31818,
+            "n": 22,
+            "wilson95": [
+              0.16361,
+              0.52681
+            ]
+          },
+          "share": {
+            "count": 22,
+            "fraction": 0.5,
+            "n": 44,
+            "wilson95": [
+              0.35832,
+              0.64168
+            ]
+          }
+        },
+        "funerary": {
+          "error": {
+            "count": 7,
+            "fraction": 0.31818,
+            "n": 22,
+            "wilson95": [
+              0.16361,
+              0.52681
+            ]
+          },
+          "share": {
+            "count": 22,
+            "fraction": 0.5,
+            "n": 44,
+            "wilson95": [
+              0.35832,
+              0.64168
+            ]
+          }
+        }
+      },
+      "correct": 30,
+      "matrix": {
+        "dedication": {
+          "abstained": 0,
+          "dedication": 15,
+          "funerary": 7
+        },
+        "funerary": {
+          "abstained": 0,
+          "dedication": 7,
+          "funerary": 15
+        }
+      },
+      "n": 44,
+      "shuffle": 44,
+      "wrong": 14
+    }
+  },
+  "training": false,
+  "visual": {
+    "affine": {
+      "matches": {
+        "answered": 28,
+        "n": 28,
+        "raw_hits": 28,
+        "tied_leads": 0,
+        "unique_hits": 28,
+        "wrong": 0
+      },
+      "objects": {
+        "ainSakhriLoversV1": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 3,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "alexanderTheGreat": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "amaravatiGuardianLion": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "caracalla": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 3,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "germanicus": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "hadrian": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "livia": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 3,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        }
+      },
+      "pixel": {
+        "answered": 25,
+        "n": 28,
+        "raw_hits": 28,
+        "tied_leads": 0,
+        "unique_hits": 28,
+        "wrong": 0
+      },
+      "registered": {
+        "answered": 28,
+        "n": 28,
+        "raw_hits": 28,
+        "tied_leads": 0,
+        "unique_hits": 28,
+        "wrong": 0
+      }
+    },
+    "both": {
+      "matches": {
+        "answered": 28,
+        "n": 28,
+        "raw_hits": 28,
+        "tied_leads": 0,
+        "unique_hits": 28,
+        "wrong": 0
+      },
+      "objects": {
+        "ainSakhriLoversV1": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 3,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "alexanderTheGreat": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "amaravatiGuardianLion": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "caracalla": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 3,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "germanicus": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "hadrian": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "livia": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 3,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        }
+      },
+      "pixel": {
+        "answered": 25,
+        "n": 28,
+        "raw_hits": 28,
+        "tied_leads": 0,
+        "unique_hits": 28,
+        "wrong": 0
+      },
+      "registered": {
+        "answered": 28,
+        "n": 28,
+        "raw_hits": 28,
+        "tied_leads": 0,
+        "unique_hits": 28,
+        "wrong": 0
+      }
+    },
+    "failed": [
+      "other.coverage",
+      "series.groups",
+      "series.coverage",
+      "series.error",
+      "tiles.false_admissions"
+    ],
+    "illumination": {
+      "matches": {
+        "answered": 28,
+        "n": 28,
+        "raw_hits": 28,
+        "tied_leads": 0,
+        "unique_hits": 28,
+        "wrong": 0
+      },
+      "objects": {
+        "ainSakhriLoversV1": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "alexanderTheGreat": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "amaravatiGuardianLion": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "caracalla": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "germanicus": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "hadrian": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        },
+        "livia": {
+          "matches": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 4,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 0,
+            "unique_hits": 4,
+            "wrong": 0
+          }
+        }
+      },
+      "pixel": {
+        "answered": 28,
+        "n": 28,
+        "raw_hits": 28,
+        "tied_leads": 0,
+        "unique_hits": 28,
+        "wrong": 0
+      },
+      "registered": {
+        "answered": 28,
+        "n": 28,
+        "raw_hits": 28,
+        "tied_leads": 0,
+        "unique_hits": 28,
+        "wrong": 0
+      }
+    },
+    "other": {
+      "matches": {
+        "answered": 5,
+        "n": 28,
+        "raw_hits": 9,
+        "tied_leads": 9,
+        "unique_hits": 8,
+        "wrong": 0
+      },
+      "objects": {
+        "ainSakhriLoversV1": {
+          "matches": {
+            "answered": 2,
+            "n": 4,
+            "raw_hits": 3,
+            "tied_leads": 0,
+            "unique_hits": 3,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 1,
+            "tied_leads": 0,
+            "unique_hits": 1,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 1,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 1,
+            "unique_hits": 3,
+            "wrong": 0
+          }
+        },
+        "alexanderTheGreat": {
+          "matches": {
+            "answered": 1,
+            "n": 4,
+            "raw_hits": 1,
+            "tied_leads": 1,
+            "unique_hits": 1,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 0,
+            "tied_leads": 0,
+            "unique_hits": 0,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 1,
+            "n": 4,
+            "raw_hits": 1,
+            "tied_leads": 3,
+            "unique_hits": 1,
+            "wrong": 0
+          }
+        },
+        "amaravatiGuardianLion": {
+          "matches": {
+            "answered": 1,
+            "n": 4,
+            "raw_hits": 2,
+            "tied_leads": 2,
+            "unique_hits": 1,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 2,
+            "tied_leads": 0,
+            "unique_hits": 2,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 1,
+            "n": 4,
+            "raw_hits": 1,
+            "tied_leads": 3,
+            "unique_hits": 1,
+            "wrong": 0
+          }
+        },
+        "caracalla": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 1,
+            "tied_leads": 0,
+            "unique_hits": 1,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 2,
+            "tied_leads": 0,
+            "unique_hits": 2,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 0,
+            "tied_leads": 4,
+            "unique_hits": 0,
+            "wrong": 0
+          }
+        },
+        "germanicus": {
+          "matches": {
+            "answered": 1,
+            "n": 4,
+            "raw_hits": 1,
+            "tied_leads": 3,
+            "unique_hits": 1,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 3,
+            "tied_leads": 0,
+            "unique_hits": 3,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 1,
+            "n": 4,
+            "raw_hits": 1,
+            "tied_leads": 3,
+            "unique_hits": 1,
+            "wrong": 0
+          }
+        },
+        "hadrian": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 1,
+            "tied_leads": 1,
+            "unique_hits": 1,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 1,
+            "tied_leads": 0,
+            "unique_hits": 1,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 0,
+            "tied_leads": 4,
+            "unique_hits": 0,
+            "wrong": 0
+          }
+        },
+        "livia": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 0,
+            "tied_leads": 2,
+            "unique_hits": 0,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 0,
+            "tied_leads": 0,
+            "unique_hits": 0,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 0,
+            "tied_leads": 4,
+            "unique_hits": 0,
+            "wrong": 0
+          }
+        }
+      },
+      "pixel": {
+        "answered": 0,
+        "n": 28,
+        "raw_hits": 9,
+        "tied_leads": 0,
+        "unique_hits": 9,
+        "wrong": 0
+      },
+      "registered": {
+        "answered": 4,
+        "n": 28,
+        "raw_hits": 7,
+        "tied_leads": 22,
+        "unique_hits": 6,
+        "wrong": 0
+      }
+    },
+    "portrait": {
+      "matches": {
+        "answered": 0,
+        "n": 20,
+        "tied_leads": 9
+      },
+      "objects": {
+        "alexanderTheGreat": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 1
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 4
+          }
+        },
+        "caracalla": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 1
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 4
+          }
+        },
+        "germanicus": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 2
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 4
+          }
+        },
+        "hadrian": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 2
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 4
+          }
+        },
+        "livia": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 3
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 4
+          }
+        }
+      },
+      "pixel": {
+        "answered": 0,
+        "n": 20,
+        "tied_leads": 0
+      },
+      "registered": {
+        "answered": 0,
+        "n": 20,
+        "tied_leads": 20
+      }
+    },
+    "screen": "HOLD",
+    "series": {
+      "matches": {
+        "answered": 0,
+        "n": 4,
+        "raw_hits": 2,
+        "tied_leads": 1,
+        "unique_hits": 1,
+        "wrong": 0
+      },
+      "objects": {
+        "ainSakhriLoversV1": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 2,
+            "tied_leads": 1,
+            "unique_hits": 1,
+            "wrong": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 1,
+            "tied_leads": 0,
+            "unique_hits": 1,
+            "wrong": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "raw_hits": 4,
+            "tied_leads": 4,
+            "unique_hits": 0,
+            "wrong": 0
+          }
+        }
+      },
+      "pixel": {
+        "answered": 0,
+        "n": 4,
+        "raw_hits": 1,
+        "tied_leads": 0,
+        "unique_hits": 1,
+        "wrong": 0
+      },
+      "registered": {
+        "answered": 0,
+        "n": 4,
+        "raw_hits": 4,
+        "tied_leads": 4,
+        "unique_hits": 0,
+        "wrong": 0
+      }
+    },
+    "tiles": {
+      "matches": {
+        "answered": 4,
+        "n": 28,
+        "tied_leads": 10
+      },
+      "objects": {
+        "ainSakhriLoversV1": {
+          "matches": {
+            "answered": 1,
+            "n": 4,
+            "tied_leads": 1
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 1,
+            "n": 4,
+            "tied_leads": 2
+          }
+        },
+        "alexanderTheGreat": {
+          "matches": {
+            "answered": 1,
+            "n": 4,
+            "tied_leads": 3
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 3
+          }
+        },
+        "amaravatiGuardianLion": {
+          "matches": {
+            "answered": 1,
+            "n": 4,
+            "tied_leads": 1
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 1,
+            "n": 4,
+            "tied_leads": 3
+          }
+        },
+        "caracalla": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 2
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 4
+          }
+        },
+        "germanicus": {
+          "matches": {
+            "answered": 1,
+            "n": 4,
+            "tied_leads": 2
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 1,
+            "n": 4,
+            "tied_leads": 3
+          }
+        },
+        "hadrian": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 1
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 4
+          }
+        },
+        "livia": {
+          "matches": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "pixel": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 0
+          },
+          "registered": {
+            "answered": 0,
+            "n": 4,
+            "tied_leads": 4
+          }
+        }
+      },
+      "pixel": {
+        "answered": 0,
+        "n": 28,
+        "tied_leads": 0
+      },
+      "registered": {
+        "answered": 3,
+        "n": 28,
+        "tied_leads": 23
+      }
+    }
+  }
+}

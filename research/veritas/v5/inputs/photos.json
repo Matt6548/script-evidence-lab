@@ -1,0 +1,734 @@
+{
+  "ainSakhriLoversV1": {
+    "count": 117,
+    "license": "CC-BY-NC-SA-4.0",
+    "revision": "71408ad46d587ef737f97799590075bde14caff8",
+    "selected": [
+      {
+        "camera": "NIKON D5100",
+        "index": 7,
+        "path": "images/DSC_0164.JPG",
+        "sha256": "4d67e4359b3206aeb49a346fd0f4f2c50cffc43e90869a50594d00923babad48",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 13:11:44"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 11,
+        "path": "images/DSC_0168.JPG",
+        "sha256": "b69ab9348e269aa3f1bbae0c74e0ee4d94f36acd42b7b59e77dad74116224e93",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 13:11:53"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 36,
+        "path": "images/DSC_0193.JPG",
+        "sha256": "31a164d5cff6e117095778142e1b789b44e89c81255c54d962b5930e111dad43",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 13:13:01"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 40,
+        "path": "images/DSC_0197.JPG",
+        "sha256": "d388cc5b1f24e00783810921e7eba52029a98f4b66d96c77123191f2fc8cfd0f",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 13:13:07"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 65,
+        "path": "images/DSC_0222.JPG",
+        "sha256": "eceab45a66640a21b71ea8a059810a1ce3ebab4d810ea5db10f9a4e319b975e4",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 13:14:18"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 69,
+        "path": "images/DSC_0226.JPG",
+        "sha256": "bb5d3dd053a880d775ae1ae8e456460ff9ae0126782896292f25c0e0961243a2",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 13:14:27"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 95,
+        "path": "images/DSC_0252.JPG",
+        "sha256": "3eff8875577b2a8ae25e5cb6fd473ae815f1d7e6578ca55f2352251cef9897c0",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 13:16:03"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 99,
+        "path": "images/DSC_0256.JPG",
+        "sha256": "f97005ad0e5136c758371377d3a0e2812fab652cc1c13a3300bcfde08be69c60",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 13:16:23"
+      }
+    ],
+    "source": "https://github.com/BritishMuseumDH/ainSakhriLoversV1/tree/71408ad46d587ef737f97799590075bde14caff8",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  },
+  "ainSakhriLoversV2": {
+    "count": 131,
+    "license": "CC-BY-NC-SA-4.0",
+    "revision": "6ff9db3b1422f660332aab6a2dc6faaaaabfaf58",
+    "selected": [
+      {
+        "camera": "NIKON D5100",
+        "index": 8,
+        "path": "images/DSC_0125.JPG",
+        "sha256": "eed368732224bdf03c0e91242a9684c916c535bd9cca6151f735d3c8ee8a9d7e",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 13:09:11"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 40,
+        "path": "images/DSC_0157.JPG",
+        "sha256": "c850878462e8aae4dab9f286d2254a67813c82e93eb71c633fb65d94cbfb6651",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 12:58:59"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 73,
+        "path": "images/DSC_0190.JPG",
+        "sha256": "81a18df3e33d7fb01794ff5d85b70ab7dda08c684b4da838b235492071edd60f",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 13:01:56"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 106,
+        "path": "images/DSC_0223.JPG",
+        "sha256": "bbdadce998b1234a61a48d6eed99e51fe4db3ef17b3eeead94180251e7759265",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2017:02:15 13:03:51"
+      }
+    ],
+    "source": "https://github.com/BritishMuseumDH/ainSakhriLoversV2/tree/6ff9db3b1422f660332aab6a2dc6faaaaabfaf58",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  },
+  "alexanderTheGreat": {
+    "count": 57,
+    "license": "CC-BY-NC-SA-4.0",
+    "revision": "76cf74fef0cd62a8e92a34df7926d3faa47d790f",
+    "selected": [
+      {
+        "camera": "ILCE-6000",
+        "index": 3,
+        "path": "images/DSC05086.JPG",
+        "sha256": "ae96ce69d9a9b6cb99077ff4cc50858648284e0c9a5d21a9ea811c0719426852",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:05 16:31:29"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 5,
+        "path": "images/DSC05088.JPG",
+        "sha256": "a0e782572f678d6d1248f793cbbe5b04a7653265a17ac50a7508f48b6d702b54",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:05 16:31:35"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 17,
+        "path": "images/DSC05100.JPG",
+        "sha256": "3918bf646738dd034188148cd316f90f3602733329866bcf83efd58aaa5a4d67",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:05 16:32:12"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 19,
+        "path": "images/DSC05102.JPG",
+        "sha256": "e29f81dde9d503cb9826c943fb8aeb61aaced71003166f477c6b712730633afc",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:05 16:32:17"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 32,
+        "path": "images/DSC05115.JPG",
+        "sha256": "e2098b29ce97efa6424bd4fe97ffba2f19292aec06772b3e99f266e533aedda6",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:05 16:32:46"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 34,
+        "path": "images/DSC05117.JPG",
+        "sha256": "ebe49da3dc9ab2c8471b8011185faacf6fde043a4d7d8efd3953f5acb004d905",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:05 16:32:53"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 46,
+        "path": "images/DSC05129.JPG",
+        "sha256": "7acd0e473ad3cca07dcc07f56857360ab0e015a1c32e089c9b1cd93dc59e323c",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:05 16:33:20"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 48,
+        "path": "images/DSC05131.JPG",
+        "sha256": "ed2cba3182b710376263f5175066761452676039360a4516120f6be747827b00",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:05 16:33:23"
+      }
+    ],
+    "source": "https://github.com/BritishMuseumDH/alexanderTheGreat/tree/76cf74fef0cd62a8e92a34df7926d3faa47d790f",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  },
+  "amaravatiGuardianLion": {
+    "count": 297,
+    "license": "CC-BY-NC-SA-4.0",
+    "revision": "a0b1bd09c5be3c34367d032f4213ad3388ac335d",
+    "selected": [
+      {
+        "camera": "ILCE-6000",
+        "index": 18,
+        "path": "images/DSC08519.JPG",
+        "sha256": "c7f6ef2e5711bfde1efcd341b8a7f6e574e55a99ad7dbbaef61ba28cd6620c8a",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:29 14:52:35"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 29,
+        "path": "images/DSC08530.JPG",
+        "sha256": "e13550438137b715f7e752296035cfe2c454a208ab75de182373710e26202e7f",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:29 14:52:56"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 92,
+        "path": "images/DSC08593.JPG",
+        "sha256": "996a603d42238082e3031cdb0a63f86dab8ae109d3dd54e01096419ba65612b6",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:29 14:54:59"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 103,
+        "path": "images/DSC08604.JPG",
+        "sha256": "5536b16c26b909443bf876db6ff18063f2618d422df8b7abd1f9feb971cae654",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:29 14:55:18"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 167,
+        "path": "images/DSC08668.JPG",
+        "sha256": "03db726e3aa0f87d4953fae4ac5360c918547601b4e6467106d884f70f65c7a1",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:29 14:57:25"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 178,
+        "path": "images/DSC08679.JPG",
+        "sha256": "677bead3b98929da5e6325a114c325ce44401cf374069c2c48522d0f7c50b4d4",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:29 14:57:46"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 241,
+        "path": "images/DSC08742.JPG",
+        "sha256": "f2293a3d066343269c67b7f8e881748230309da621499a88b80ee1b526607eaf",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:29 15:00:09"
+      },
+      {
+        "camera": "ILCE-6000",
+        "index": 252,
+        "path": "images/DSC08753.JPG",
+        "sha256": "b23f680e5bdf9328f2e383dba076f233d47e479dbc8abdd08c340aaf9990cd35",
+        "size": [
+          6000,
+          3376
+        ],
+        "time": "2017:09:29 15:00:44"
+      }
+    ],
+    "source": "https://github.com/BritishMuseumDH/amaravatiGuardianLion/tree/a0b1bd09c5be3c34367d032f4213ad3388ac335d",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  },
+  "caracalla": {
+    "count": 144,
+    "license": "CC-BY-NC-SA-4.0",
+    "revision": "9317f2fd0b5a8b42fb619fa04fb7adb1ef80d0af",
+    "selected": [
+      {
+        "camera": "NIKON D5100",
+        "index": 9,
+        "path": "images/DSC_0360.JPG",
+        "sha256": "47d8e81d110e188f25051f6c5e3db43ca4dad53e87241c41d2388001a09c116a",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:35:48"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 14,
+        "path": "images/DSC_0365.JPG",
+        "sha256": "04b9d208f87e77e40ec999d42c3e7884feccf851ac3361502b6782398d387484",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:35:55"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 45,
+        "path": "images/DSC_0396.JPG",
+        "sha256": "5f9d692a16dccf7bb40c873527a763bdc0e94537becc94f5de43ff9e6f981ece",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:37:16"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 50,
+        "path": "images/DSC_0401.JPG",
+        "sha256": "525d7b094202138f5e7dec3bbc797272b9ff8325aebb057192ccf78315ec8dd9",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:37:27"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 81,
+        "path": "images/DSC_0432.JPG",
+        "sha256": "0e274dab24c21fa66a413c2bff151574accfeaa4d38003413159517793b65f91",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:38:40"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 86,
+        "path": "images/DSC_0437.JPG",
+        "sha256": "0e29cc023ccbc3cbfd446033c610cfa0703308a0dcd1fb35191ee1113cd03bbe",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:38:47"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 117,
+        "path": "images/DSC_0468.JPG",
+        "sha256": "4173c53613a6f6031b93583ca3fed1e6d71fef71557b86e700238201fb95bd49",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:39:53"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 122,
+        "path": "images/DSC_0473.JPG",
+        "sha256": "322d517236bc4e99928ff99c59eb742a2d57e4f2ffa286a0f692610b98002ef2",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:40:01"
+      }
+    ],
+    "source": "https://github.com/BritishMuseumDH/caracalla/tree/9317f2fd0b5a8b42fb619fa04fb7adb1ef80d0af",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  },
+  "germanicus": {
+    "count": 123,
+    "license": "CC-BY-NC-SA-4.0",
+    "revision": "2f1f8730039647ade9ba953fbf7457265da90b4e",
+    "selected": [
+      {
+        "camera": "Canon EOS 700D",
+        "index": 7,
+        "path": "images/IMG_0936.JPG",
+        "sha256": "261ba608e9d5863879b1630e1ca9db3cde0700ee567a9a3f3cda159c4d13025b",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:23 14:23:59"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 11,
+        "path": "images/IMG_0940.JPG",
+        "sha256": "0e3dbacf698b3a67910a711f0f10d170e0d06c0b21c89e541135a72a7d4fd80e",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:23 14:24:17"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 38,
+        "path": "images/IMG_0967.JPG",
+        "sha256": "b28fa868b6bc561f0be7a6754b3070f2a0d9fb2e666884a78ec8d10db209721f",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:23 14:27:13"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 42,
+        "path": "images/IMG_0971.JPG",
+        "sha256": "f7d1f3d41f60d0ddff25b4b9e4c24e7c25a565618548dc95b49acbb4f72ce269",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:26 09:48:54"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 69,
+        "path": "images/IMG_0998.JPG",
+        "sha256": "3baa801a0ef6ae767a146798c2e9428ff251313d5083a0c2e147576cf0c1e930",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:26 09:50:06"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 73,
+        "path": "images/IMG_1002.JPG",
+        "sha256": "76c19ee87ac90a8625a0a368cb1bd3a16b5c7041fbf870e98fa0f4b70a4599e9",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:26 09:50:33"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 99,
+        "path": "images/IMG_1028.JPG",
+        "sha256": "1a36e08f91594c72a2a95218f113f82e6d05780d6bea33784bfda58aa52fd124",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:26 09:52:39"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 103,
+        "path": "images/IMG_1032.JPG",
+        "sha256": "bc2d2822d48fe5875d11332c0e3d89e6eaa66a4af83e3f89917c964ab8e79c47",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:26 09:52:46"
+      }
+    ],
+    "source": "https://github.com/BritishMuseumDH/germanicus/tree/2f1f8730039647ade9ba953fbf7457265da90b4e",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  },
+  "hadrian": {
+    "count": 152,
+    "license": "CC-BY-NC-SA-4.0",
+    "revision": "517380d6419e2267b7f2098418662ee520c8beef",
+    "selected": [
+      {
+        "camera": "NIKON D5100",
+        "index": 9,
+        "path": "images/DSC_0649.JPG",
+        "sha256": "29108283ae12830b4accc055c3ece7987b8532c95996d26e37fccaf0fe1cfcae",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:49:04"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 15,
+        "path": "images/DSC_0655.JPG",
+        "sha256": "198f8aa91c7f58f913ea2c59504de3fcb0b2f44708d55ad9dfc28acdddeb0ff6",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:49:24"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 47,
+        "path": "images/DSC_0687.JPG",
+        "sha256": "65e929ce192c5efd1ef642876121b26008787b3d594c2118623aadb12f137be4",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:50:29"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 53,
+        "path": "images/DSC_0693.JPG",
+        "sha256": "1eb1c3a2423573dcf9fcf22344175bab23e3b4399c68f83f4460a126c3eaefed",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:50:40"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 85,
+        "path": "images/DSC_0725.JPG",
+        "sha256": "540bddcbee5464cabd93076fc9f4021d63369b179a412c67e5960eb98b6eb974",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:51:39"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 91,
+        "path": "images/DSC_0731.JPG",
+        "sha256": "77da4fa8d31fdfd31c0e21c2930ff0aa007fc4e37b59974fcdf12a470d03fb14",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:51:50"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 123,
+        "path": "images/DSC_0763.JPG",
+        "sha256": "6efb07d8d297ff772b2006d5ebe96357c0effd26488204f7955cd56627ea190e",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:53:28"
+      },
+      {
+        "camera": "NIKON D5100",
+        "index": 129,
+        "path": "images/DSC_0769.JPG",
+        "sha256": "687be8d9f82adbf3eb6b62628b29d856149761ba73e9223ea8463cf8d1875818",
+        "size": [
+          4928,
+          3264
+        ],
+        "time": "2016:10:21 09:53:35"
+      }
+    ],
+    "source": "https://github.com/BritishMuseumDH/hadrian/tree/517380d6419e2267b7f2098418662ee520c8beef",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  },
+  "livia": {
+    "count": 187,
+    "license": "CC-BY-NC-SA-4.0",
+    "revision": "c42a9e3938016950d417e2fe588b9eabe505eff6",
+    "selected": [
+      {
+        "camera": "Canon EOS 700D",
+        "index": 11,
+        "path": "images/IMG_1117.JPG",
+        "sha256": "649a4e7d5825e4b92292c26858d6a357b7ebe8c04d852f70c79818f77892cc2b",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:27 09:56:55"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 18,
+        "path": "images/IMG_1124.JPG",
+        "sha256": "a9569d6fe4ca32de4fca98097c18586e58273aafdb999d6aece21806735e1fe0",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:27 09:57:22"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 58,
+        "path": "images/IMG_1164.JPG",
+        "sha256": "83d02bfacf78ee4529e83c97d756f580bdffcb74f1065b5195aa4f908f03d4fc",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:27 10:01:47"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 65,
+        "path": "images/IMG_1171.JPG",
+        "sha256": "227b5415d12549e46c5ae19678f8225375cf0df0e8d1269bc6aa700b969e3c1d",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:27 10:02:07"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 105,
+        "path": "images/IMG_1211.JPG",
+        "sha256": "58144cec4056e77859ff342cdfad65f19671ba53fa376b3084ea5cd26564ac9e",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:29 10:52:55"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 112,
+        "path": "images/IMG_1218.JPG",
+        "sha256": "92defb2ed2097452dd730be663fd1dbcc277bcdc786380e435bdd0e25b64fc71",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:29 10:53:12"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 151,
+        "path": "images/IMG_1257.JPG",
+        "sha256": "542b7a2bb51ff7d2bb078d302925a952685df6898aefd0de2c7adb31812d4975",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:29 10:55:07"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "index": 158,
+        "path": "images/IMG_1264.JPG",
+        "sha256": "46c4eb8d4cdf4abce8316b6b63a7e84cf451e61e2df9a46e4271e49ccfbc37c7",
+        "size": [
+          5184,
+          3456
+        ],
+        "time": "2016:04:29 10:55:24"
+      }
+    ],
+    "source": "https://github.com/BritishMuseumDH/livia/tree/c42a9e3938016950d417e2fe588b9eabe505eff6",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  }
+}
