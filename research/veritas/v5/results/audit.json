@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "bytes": 1678909,
+    "decision": "HOLD",
+    "html": 42,
+    "literal_ids_checked": 299,
+    "payloads": 51,
+    "revision": "93f510cb353f2b9f587fcd5c2fa31d16bbb98e3a",
+    "sha256": "0555e699f9c9a117c51774ec74773de95841bb0b1bc4f40f1c4ebd14fbc0e0bb"
+  },
+  "v4": {
+    "clean": [
+      28,
+      9,
+      0
+    ],
+    "dedication": {
+      "actual": [
+        34,
+        33
+      ],
+      "n": 95,
+      "predicted": [
+        2,
+        1
+      ],
+      "restoration": [
+        50,
+        36
+      ],
+      "shuffles": 15
+    },
+    "degraded": [
+      28,
+      7,
+      0
+    ],
+    "funerary": {
+      "actual": [
+        84,
+        1
+      ],
+      "n": 100,
+      "predicted": [
+        116,
+        33
+      ],
+      "restoration": [
+        52,
+        24
+      ],
+      "shuffles": 22
+    },
+    "hits": [
+      100,
+      125,
+      116,
+      114,
+      29,
+      59,
+      64
+    ],
+    "negative": [
+      257,
+      0,
+      0,
+      8
+    ],
+    "same": [
+      28,
+      27,
+      0
+    ]
+  },
+  "v4_revision": "4d6c5acc0b2eb74957dc32f83139112df241a963"
+}
