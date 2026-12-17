@@ -246,6 +246,25 @@ def browser(files, axe, shots):
                         == lang
                     )
                     assert page.locator(".languages a").count() == 3
+                    # QALQON V6 found that literal .html links missed clean paths.
+                    is_nav = name in {
+                        "index.html",
+                        "uz.html",
+                        "ru.html",
+                    } or name.endswith(
+                        ("-academy.html", "-methods.html", "-museum.html")
+                    )
+                    assert page.locator('nav a[aria-current="page"]').count() == int(
+                        is_nav
+                    ), name
+                    assert page.evaluate("""() => [...document.querySelectorAll('nav a,.picks a')].every(
+                        a => (a.pathname===location.pathname)===(a.getAttribute('aria-current')==='page'))"""), (
+                        name
+                    )
+                    if page.locator(".picks").count():
+                        assert (
+                            page.locator('.picks a[aria-current="page"]').count() == 1
+                        ), name
                 if page.locator("[data-image]").count():
                     page.wait_for_selector("#photo-status", state="hidden")
                 if name.endswith("-museum.html"):
@@ -335,8 +354,11 @@ if __name__ == "__main__":
     p.add_argument("--shots", type=Path)
     args = p.parse_args()
     public = inventory(args.source, args.target)
+    if not args.local and (args.axe or args.shots or args.assets):
+        p.error("Browser options require --local")
     if args.local:
         failures = transport(public, 307 if args.assets else 308)
         browser(public, args.axe, args.shots)
         if failures:
             raise SystemExit(f"HOLD provider-only routes {failures}")
+        print("Both provider-only routes denied with 404 and policy. Release HOLD.")
