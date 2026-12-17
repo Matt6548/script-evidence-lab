@@ -1,0 +1,353 @@
+{
+  "boundary": {
+    "actual": {
+      "dedication": {
+        "answered": 207,
+        "error95": [
+          0.06732,
+          0.15011
+        ],
+        "n": 207,
+        "wrong": 21
+      },
+      "funerary": {
+        "answered": 212,
+        "error95": [
+          0.07339,
+          0.15753
+        ],
+        "n": 212,
+        "wrong": 23
+      }
+    },
+    "matrix": {
+      "dedication": {
+        "abstain": 0,
+        "dedication": 186,
+        "funerary": 21
+      },
+      "funerary": {
+        "abstain": 0,
+        "dedication": 23,
+        "funerary": 189
+      }
+    },
+    "mean_recall": 0.8950300792999726,
+    "null": {
+      "dedication": 207,
+      "funerary": 212
+    },
+    "predicted": {
+      "dedication": {
+        "error95": [
+          0.07446,
+          0.15971
+        ],
+        "n": 209,
+        "wrong": 23
+      },
+      "funerary": {
+        "error95": [
+          0.06634,
+          0.14803
+        ],
+        "n": 210,
+        "wrong": 21
+      }
+    }
+  },
+  "centroid": {
+    "actual": {
+      "dedication": {
+        "answered": 207,
+        "error95": [
+          0.09121,
+          0.18312
+        ],
+        "n": 207,
+        "wrong": 27
+      },
+      "funerary": {
+        "answered": 212,
+        "error95": [
+          0.09696,
+          0.18955
+        ],
+        "n": 212,
+        "wrong": 29
+      }
+    },
+    "matrix": {
+      "dedication": {
+        "abstain": 0,
+        "dedication": 180,
+        "funerary": 27
+      },
+      "funerary": {
+        "abstain": 0,
+        "dedication": 29,
+        "funerary": 183
+      }
+    },
+    "mean_recall": 0.8663863822805578,
+    "null": {
+      "dedication": 207,
+      "funerary": 212
+    },
+    "predicted": {
+      "dedication": {
+        "error95": [
+          0.09838,
+          0.19217
+        ],
+        "n": 209,
+        "wrong": 29
+      },
+      "funerary": {
+        "error95": [
+          0.08989,
+          0.1806
+        ],
+        "n": 210,
+        "wrong": 27
+      }
+    }
+  },
+  "failed": [
+    "funerary.null"
+  ],
+  "majority": {
+    "actual": {
+      "dedication": {
+        "answered": 207,
+        "error95": [
+          0.98178,
+          1.0
+        ],
+        "n": 207,
+        "wrong": 207
+      },
+      "funerary": {
+        "answered": 212,
+        "error95": [
+          0.0,
+          0.0178
+        ],
+        "n": 212,
+        "wrong": 0
+      }
+    },
+    "matrix": {
+      "dedication": {
+        "abstain": 0,
+        "dedication": 0,
+        "funerary": 207
+      },
+      "funerary": {
+        "abstain": 0,
+        "dedication": 0,
+        "funerary": 212
+      }
+    },
+    "mean_recall": 0.5,
+    "null": {
+      "dedication": 207,
+      "funerary": 212
+    },
+    "predicted": {
+      "dedication": {
+        "error95": null,
+        "n": 0,
+        "wrong": 0
+      },
+      "funerary": {
+        "error95": [
+          0.44643,
+          0.54174
+        ],
+        "n": 419,
+        "wrong": 207
+      }
+    }
+  },
+  "nearest": {
+    "actual": {
+      "dedication": {
+        "answered": 207,
+        "error95": [
+          0.12835,
+          0.23136
+        ],
+        "n": 207,
+        "wrong": 36
+      },
+      "funerary": {
+        "answered": 212,
+        "error95": [
+          0.2572,
+          0.38142
+        ],
+        "n": 212,
+        "wrong": 67
+      }
+    },
+    "matrix": {
+      "dedication": {
+        "abstain": 0,
+        "dedication": 171,
+        "funerary": 36
+      },
+      "funerary": {
+        "abstain": 0,
+        "dedication": 67,
+        "funerary": 145
+      }
+    },
+    "mean_recall": 0.7550246103363413,
+    "null": {
+      "dedication": 207,
+      "funerary": 212
+    },
+    "predicted": {
+      "dedication": {
+        "error95": [
+          0.2282,
+          0.34177
+        ],
+        "n": 238,
+        "wrong": 67
+      },
+      "funerary": {
+        "error95": [
+          0.14727,
+          0.26304
+        ],
+        "n": 181,
+        "wrong": 36
+      }
+    }
+  },
+  "paired": {
+    "interval": [
+      0.23885874673266444,
+      0.3070495214244817
+    ],
+    "n": 2000
+  },
+  "release": "HOLD",
+  "screen": "HOLD",
+  "selective": {
+    "actual": {
+      "dedication": {
+        "answered": 121,
+        "error95": [
+          0.0,
+          0.03077
+        ],
+        "n": 207,
+        "wrong": 0
+      },
+      "funerary": {
+        "answered": 117,
+        "error95": [
+          0.0,
+          0.03179
+        ],
+        "n": 212,
+        "wrong": 0
+      }
+    },
+    "matrix": {
+      "dedication": {
+        "abstain": 86,
+        "dedication": 121,
+        "funerary": 0
+      },
+      "funerary": {
+        "abstain": 95,
+        "dedication": 0,
+        "funerary": 117
+      }
+    },
+    "mean_recall": 0.5682139276273813,
+    "null": {
+      "dedication": 15,
+      "funerary": 32
+    },
+    "predicted": {
+      "dedication": {
+        "error95": [
+          0.0,
+          0.03077
+        ],
+        "n": 121,
+        "wrong": 0
+      },
+      "funerary": {
+        "error95": [
+          0.0,
+          0.03179
+        ],
+        "n": 117,
+        "wrong": 0
+      }
+    }
+  },
+  "unigram": {
+    "actual": {
+      "dedication": {
+        "answered": 207,
+        "error95": [
+          0.27719,
+          0.40504
+        ],
+        "n": 207,
+        "wrong": 70
+      },
+      "funerary": {
+        "answered": 212,
+        "error95": [
+          0.35085,
+          0.48236
+        ],
+        "n": 212,
+        "wrong": 88
+      }
+    },
+    "matrix": {
+      "dedication": {
+        "abstain": 0,
+        "dedication": 137,
+        "funerary": 70
+      },
+      "funerary": {
+        "abstain": 0,
+        "dedication": 88,
+        "funerary": 124
+      }
+    },
+    "mean_recall": 0.6233707045848145,
+    "null": {
+      "dedication": 207,
+      "funerary": 212
+    },
+    "predicted": {
+      "dedication": {
+        "error95": [
+          0.32969,
+          0.45619
+        ],
+        "n": 225,
+        "wrong": 88
+      },
+      "funerary": {
+        "error95": [
+          0.29655,
+          0.4305
+        ],
+        "n": 194,
+        "wrong": 70
+      }
+    }
+  }
+}
