@@ -1,0 +1,2296 @@
+{
+  "by_object": {
+    "brickstamp": {
+      "absent": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        }
+      },
+      "hard": {
+        "multi": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "series": {
+        "multi": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 0.0,
+          "hits": 1,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 3,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 0.0,
+          "hits": 1,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 0.0,
+          "hits": 1,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        }
+      },
+      "technical": {
+        "multi": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        }
+      },
+      "tiles": {
+        "multi": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 1.0,
+          "hits": 0,
+          "n": 4,
+          "ties": 1,
+          "unique": 3,
+          "wrong": 1
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 1.0,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 1
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "view": {
+        "multi": {
+          "abstain": 2,
+          "answered": 2,
+          "error": 0.0,
+          "hits": 2,
+          "n": 4,
+          "ties": 1,
+          "unique": 3,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 3,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 2,
+          "answered": 2,
+          "error": 0.0,
+          "hits": 2,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 1,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        }
+      }
+    },
+    "falseDoorOfPtahshepses": {
+      "absent": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        }
+      },
+      "hard": {
+        "multi": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "series": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 2,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "technical": {
+        "multi": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        }
+      },
+      "tiles": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        }
+      },
+      "view": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 1,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        }
+      }
+    },
+    "gudea": {
+      "absent": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 1,
+          "unique": 3,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "hard": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "series": {
+        "multi": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 0.0,
+          "hits": 1,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 2,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 0.0,
+          "hits": 1,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 0.0,
+          "hits": 1,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        }
+      },
+      "technical": {
+        "multi": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        }
+      },
+      "tiles": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "view": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 1,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "jerichoSkull": {
+      "absent": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "hard": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "series": {
+        "multi": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "technical": {
+        "multi": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        }
+      },
+      "tiles": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 1,
+          "unique": 3,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "view": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 2,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "kourosHead": {
+      "absent": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "hard": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "series": {
+        "multi": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "technical": {
+        "multi": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        }
+      },
+      "tiles": {
+        "multi": {
+          "abstain": 2,
+          "answered": 2,
+          "error": 1.0,
+          "hits": 0,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 2
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 1.0,
+          "hits": 0,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 1
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        }
+      },
+      "view": {
+        "multi": {
+          "abstain": 2,
+          "answered": 2,
+          "error": 0.0,
+          "hits": 2,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 2,
+          "answered": 2,
+          "error": 0.0,
+          "hits": 2,
+          "n": 4,
+          "ties": 1,
+          "unique": 3,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 0.0,
+          "hits": 2,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        }
+      }
+    },
+    "mentuemhatStatue": {
+      "absent": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 1,
+          "unique": 3,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "hard": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "series": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        }
+      },
+      "technical": {
+        "multi": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        }
+      },
+      "tiles": {
+        "multi": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 1.0,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 4
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 1.0,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 4
+        },
+        "spatial": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 1.0,
+          "hits": 0,
+          "n": 4,
+          "ties": 1,
+          "unique": 3,
+          "wrong": 1
+        }
+      },
+      "view": {
+        "multi": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 3,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 1,
+          "answered": 3,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        }
+      }
+    },
+    "moldGoldCape": {
+      "absent": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        }
+      },
+      "hard": {
+        "multi": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 0,
+          "ties": 0,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "series": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 1,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 2,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "technical": {
+        "multi": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 1,
+          "answered": 3,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        }
+      },
+      "tiles": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 1,
+          "unique": 3,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        }
+      },
+      "view": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 1,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 2,
+          "n": 4,
+          "ties": 1,
+          "unique": 3,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 1,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        }
+      }
+    },
+    "statueOfRy": {
+      "absent": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "hard": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "series": {
+        "multi": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 4,
+          "unique": 0,
+          "wrong": 0
+        }
+      },
+      "technical": {
+        "multi": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 0,
+          "answered": 4,
+          "error": 0.0,
+          "hits": 4,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        }
+      },
+      "tiles": {
+        "multi": {
+          "abstain": 3,
+          "answered": 1,
+          "error": 1.0,
+          "hits": 0,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 1
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 0,
+          "n": 4,
+          "ties": 3,
+          "unique": 1,
+          "wrong": 0
+        }
+      },
+      "view": {
+        "multi": {
+          "abstain": 2,
+          "answered": 2,
+          "error": 0.0,
+          "hits": 2,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "pixel": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 1,
+          "n": 4,
+          "ties": 0,
+          "unique": 4,
+          "wrong": 0
+        },
+        "single": {
+          "abstain": 4,
+          "answered": 0,
+          "error": null,
+          "hits": 1,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        },
+        "spatial": {
+          "abstain": 2,
+          "answered": 2,
+          "error": 0.0,
+          "hits": 2,
+          "n": 4,
+          "ties": 2,
+          "unique": 2,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "failed": [
+    "view",
+    "series"
+  ],
+  "new": {
+    "absent": {
+      "multi": {
+        "abstain": 28,
+        "answered": 0,
+        "error": null,
+        "hits": 0,
+        "n": 28,
+        "ties": 22,
+        "unique": 6,
+        "wrong": 0
+      },
+      "pixel": {
+        "abstain": 28,
+        "answered": 0,
+        "error": null,
+        "hits": 0,
+        "n": 28,
+        "ties": 0,
+        "unique": 28,
+        "wrong": 0
+      },
+      "single": {
+        "abstain": 28,
+        "answered": 0,
+        "error": null,
+        "hits": 0,
+        "n": 28,
+        "ties": 18,
+        "unique": 10,
+        "wrong": 0
+      },
+      "spatial": {
+        "abstain": 28,
+        "answered": 0,
+        "error": null,
+        "hits": 0,
+        "n": 28,
+        "ties": 26,
+        "unique": 2,
+        "wrong": 0
+      }
+    },
+    "hard": {
+      "multi": {
+        "abstain": 20,
+        "answered": 0,
+        "error": null,
+        "hits": 0,
+        "n": 20,
+        "ties": 16,
+        "unique": 4,
+        "wrong": 0
+      },
+      "pixel": {
+        "abstain": 20,
+        "answered": 0,
+        "error": null,
+        "hits": 0,
+        "n": 20,
+        "ties": 0,
+        "unique": 20,
+        "wrong": 0
+      },
+      "single": {
+        "abstain": 20,
+        "answered": 0,
+        "error": null,
+        "hits": 0,
+        "n": 20,
+        "ties": 16,
+        "unique": 4,
+        "wrong": 0
+      },
+      "spatial": {
+        "abstain": 20,
+        "answered": 0,
+        "error": null,
+        "hits": 0,
+        "n": 20,
+        "ties": 20,
+        "unique": 0,
+        "wrong": 0
+      }
+    },
+    "series": {
+      "multi": {
+        "abstain": 19,
+        "answered": 1,
+        "error": 0.0,
+        "hits": 2,
+        "n": 20,
+        "ties": 18,
+        "unique": 2,
+        "wrong": 0
+      },
+      "pixel": {
+        "abstain": 20,
+        "answered": 0,
+        "error": null,
+        "hits": 6,
+        "n": 20,
+        "ties": 0,
+        "unique": 20,
+        "wrong": 0
+      },
+      "single": {
+        "abstain": 19,
+        "answered": 1,
+        "error": 0.0,
+        "hits": 1,
+        "n": 20,
+        "ties": 17,
+        "unique": 3,
+        "wrong": 0
+      },
+      "spatial": {
+        "abstain": 19,
+        "answered": 1,
+        "error": 0.0,
+        "hits": 1,
+        "n": 20,
+        "ties": 18,
+        "unique": 2,
+        "wrong": 0
+      }
+    },
+    "technical": {
+      "multi": {
+        "abstain": 0,
+        "answered": 28,
+        "error": 0.0,
+        "hits": 28,
+        "n": 28,
+        "ties": 0,
+        "unique": 28,
+        "wrong": 0
+      },
+      "pixel": {
+        "abstain": 4,
+        "answered": 24,
+        "error": 0.0,
+        "hits": 28,
+        "n": 28,
+        "ties": 0,
+        "unique": 28,
+        "wrong": 0
+      },
+      "single": {
+        "abstain": 0,
+        "answered": 28,
+        "error": 0.0,
+        "hits": 28,
+        "n": 28,
+        "ties": 0,
+        "unique": 28,
+        "wrong": 0
+      },
+      "spatial": {
+        "abstain": 0,
+        "answered": 28,
+        "error": 0.0,
+        "hits": 28,
+        "n": 28,
+        "ties": 0,
+        "unique": 28,
+        "wrong": 0
+      }
+    },
+    "tiles": {
+      "multi": {
+        "abstain": 21,
+        "answered": 7,
+        "error": 1.0,
+        "hits": 0,
+        "n": 28,
+        "ties": 11,
+        "unique": 17,
+        "wrong": 7
+      },
+      "pixel": {
+        "abstain": 28,
+        "answered": 0,
+        "error": null,
+        "hits": 0,
+        "n": 28,
+        "ties": 0,
+        "unique": 28,
+        "wrong": 0
+      },
+      "single": {
+        "abstain": 23,
+        "answered": 5,
+        "error": 1.0,
+        "hits": 0,
+        "n": 28,
+        "ties": 13,
+        "unique": 15,
+        "wrong": 5
+      },
+      "spatial": {
+        "abstain": 27,
+        "answered": 1,
+        "error": 1.0,
+        "hits": 0,
+        "n": 28,
+        "ties": 20,
+        "unique": 8,
+        "wrong": 1
+      }
+    },
+    "view": {
+      "multi": {
+        "abstain": 20,
+        "answered": 8,
+        "error": 0.0,
+        "hits": 9,
+        "n": 28,
+        "ties": 17,
+        "unique": 11,
+        "wrong": 0
+      },
+      "pixel": {
+        "abstain": 28,
+        "answered": 0,
+        "error": null,
+        "hits": 8,
+        "n": 28,
+        "ties": 0,
+        "unique": 28,
+        "wrong": 0
+      },
+      "single": {
+        "abstain": 22,
+        "answered": 6,
+        "error": 0.0,
+        "hits": 9,
+        "n": 28,
+        "ties": 14,
+        "unique": 14,
+        "wrong": 0
+      },
+      "spatial": {
+        "abstain": 22,
+        "answered": 6,
+        "error": 0.0,
+        "hits": 9,
+        "n": 28,
+        "ties": 17,
+        "unique": 11,
+        "wrong": 0
+      }
+    }
+  },
+  "release": "HOLD",
+  "screen": "HOLD"
+}

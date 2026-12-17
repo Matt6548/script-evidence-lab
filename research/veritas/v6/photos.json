@@ -1,0 +1,1267 @@
+{
+  "brickstamp": {
+    "groups": [
+      [
+        "2017:01:24",
+        "COOLPIX P330",
+        70
+      ],
+      [
+        "2017:01:24",
+        "Pixel",
+        68
+      ]
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "n": 146,
+    "revision": "28ce7a0bbfd31434318d52b0e3cb6a752d152af0",
+    "selected": [
+      {
+        "camera": "COOLPIX P330",
+        "fold": 0,
+        "gray": "33cd463f4fe67faab7e471ed0c102089db753975c06afa9eeb2824a467274371",
+        "path": "images/DSCN3189.JPG",
+        "role": "refA",
+        "sha256": "8ff5a9f068d33454011432ad1c33054017a8e905986897e35a7f9ee97b4e7ef5",
+        "time": "2017:01:24 20:47:03"
+      },
+      {
+        "camera": "COOLPIX P330",
+        "fold": 0,
+        "gray": "68b7fc3396985cace3950fb14c6a6d3d4050c47a1290692ffe0c65b583899e53",
+        "path": "images/DSCN3205.JPG",
+        "role": "refB",
+        "sha256": "bcbd3006f626cd435fa3eb2efa532cb948f98d91b2e65c65f54ea8ffc319d649",
+        "time": "2017:01:24 20:50:48"
+      },
+      {
+        "camera": "COOLPIX P330",
+        "fold": 0,
+        "gray": "b86831c69751ab9102cdc9fb4586a92984548b27b1b006857f1bd0b49eff7ce0",
+        "path": "images/DSCN3197.JPG",
+        "role": "view",
+        "sha256": "8cdfa37a684dafdafdc2690efc4018b3aeb789c89f364fb15f9fc1de7bd846b4",
+        "time": "2017:01:24 20:49:51"
+      },
+      {
+        "camera": "COOLPIX P330",
+        "fold": 1,
+        "gray": "471a33b4fa04261d1aba04ce68610522222ddc8d6c3da31256682f640f16609a",
+        "path": "images/DSCN3206.JPG",
+        "role": "refA",
+        "sha256": "3c7a1da3ff7d676d72e002fd04457cb551e85dca8191b773d8a00ed23e244562",
+        "time": "2017:01:24 20:50:52"
+      },
+      {
+        "camera": "COOLPIX P330",
+        "fold": 1,
+        "gray": "a80eb7ed4f6537492f4bc29dd5578c2ecbad7f135d0fbd05cd99b14cb12a4848",
+        "path": "images/DSCN3225.JPG",
+        "role": "refB",
+        "sha256": "30aa94516db62ba565ae9774da37307c66d09a9dd4315690a3f87e5f76d6dbd0",
+        "time": "2017:01:24 21:04:48"
+      },
+      {
+        "camera": "COOLPIX P330",
+        "fold": 1,
+        "gray": "d5d5adcfc7c5c2f78906d6eb14f85048c7ba4978271094ea9b0283a50e66ff97",
+        "path": "images/DSCN3217.JPG",
+        "role": "view",
+        "sha256": "c09e8e20114801bb43de40d5695d0d4489c7220168f7f4b745cd548031e2c049",
+        "time": "2017:01:24 20:51:58"
+      },
+      {
+        "camera": "COOLPIX P330",
+        "fold": 2,
+        "gray": "93cdd1165e912a67c8cbffd23b598e996513cd4894c1b736f29bf50de8e0cc48",
+        "path": "images/DSCN3226.JPG",
+        "role": "refA",
+        "sha256": "84ccab084c7451d86b6ecb1f9299a35217d5ab2b78f239598a40fad05c8d4885",
+        "time": "2017:01:24 21:04:53"
+      },
+      {
+        "camera": "COOLPIX P330",
+        "fold": 2,
+        "gray": "caaa7a876802f27a6d2c33834d178e62f5c406e5efb11fca235caa8d8aabd92c",
+        "path": "images/DSCN3242.JPG",
+        "role": "refB",
+        "sha256": "de8ce8540993c0d9804ec52e3730a191f51a1a1c1d6d0602079195b52b9a8b35",
+        "time": "2017:01:24 21:09:30"
+      },
+      {
+        "camera": "COOLPIX P330",
+        "fold": 2,
+        "gray": "006150d37d9f5bfd9ba4817ea82b8f502ac2b0f55374ba40f01bac70a670602a",
+        "path": "images/DSCN3234.JPG",
+        "role": "view",
+        "sha256": "43fecfa793b0af01b93ee8475b9e8e97bd10c2e5c48dbdd7385e78ebc3dd2f4f",
+        "time": "2017:01:24 21:06:07"
+      },
+      {
+        "camera": "COOLPIX P330",
+        "fold": 3,
+        "gray": "d2a169f7f0c150d5574eb94554c2e826d8ea56c8a6e70e335604787b356b231b",
+        "path": "images/DSCN3245.JPG",
+        "role": "refA",
+        "sha256": "789dfa420c7b7739999f8315e74eb51843f4a5ed924ce83b48a8fbfa897b7888",
+        "time": "2017:01:24 21:09:42"
+      },
+      {
+        "camera": "COOLPIX P330",
+        "fold": 3,
+        "gray": "e6475be1cced66366d31d71574d762acd049303f7af710579501c3620ef0d5b2",
+        "path": "images/DSCN3262.JPG",
+        "role": "refB",
+        "sha256": "360b11a97f6b453d1cf29a0a0cbacf7d7259ab5d5af8d56ee86ea1f78d8a8233",
+        "time": "2017:01:24 21:11:07"
+      },
+      {
+        "camera": "COOLPIX P330",
+        "fold": 3,
+        "gray": "4d67f93f698edb57e7ad1add29fc6f33230aec9e0498eb06c3b2d3751e8b240c",
+        "path": "images/DSCN3254.JPG",
+        "role": "view",
+        "sha256": "005422edf046d572d4315e150e263086a992d0e25bd7cccec26d62b54d2ef150",
+        "time": "2017:01:24 21:10:36"
+      },
+      {
+        "camera": "Pixel",
+        "fold": 0,
+        "gray": "484a4ad306aa7b15c74e6be1c66c84cb8a16d35871eb0f208dd5914c4cd8021e",
+        "path": "images/IMG_20170124_114104.jpg",
+        "role": "series",
+        "sha256": "2a819edf4c132298c346dde67854ca581b484749fbd69f3a2537025519b05682",
+        "time": "2017:01:24 11:41:04"
+      },
+      {
+        "camera": "Pixel",
+        "fold": 1,
+        "gray": "2c5923dfc49311057d3258f7eb77b67edfd0b69ef35eae816d17a62c03d5fd14",
+        "path": "images/IMG_20170124_114515.jpg",
+        "role": "series",
+        "sha256": "d115fe51569e38fcb7d7f88091643025c0c55c176d94fee83763b12dc79bcce5",
+        "time": "2017:01:24 11:45:15"
+      },
+      {
+        "camera": "Pixel",
+        "fold": 2,
+        "gray": "e667a9c71b5a0c9f3d6ecdebecdd0aabcf4fba7b602588441f8280975b7652ed",
+        "path": "images/IMG_20170124_115000.jpg",
+        "role": "series",
+        "sha256": "a40ded6321b957fa6c667bab57271f7253c1ea4226781d51b1ccb7750366673b",
+        "time": "2017:01:24 11:50:00"
+      },
+      {
+        "camera": "Pixel",
+        "fold": 3,
+        "gray": "4e8a99466268c126c4904d540d5a950891935e79e7bffc248738ba7cb026e7ad",
+        "path": "images/IMG_20170124_115059.jpg",
+        "role": "series",
+        "sha256": "667aebd595ab65dd5d081e5258a30fbe016bb3a6c85e28c1f19f9704850a7dd3",
+        "time": "2017:01:24 11:50:59"
+      }
+    ],
+    "skipped": {
+      "duplicate_or_previous": 8
+    },
+    "source": "https://github.com/BritishMuseumDH/brickstamp/tree/28ce7a0bbfd31434318d52b0e3cb6a752d152af0",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  },
+  "falseDoorOfPtahshepses": {
+    "groups": [
+      [
+        "2017:10:11",
+        "ILCE-6000",
+        506
+      ],
+      [
+        "2017:09:22",
+        "ILCE-6000",
+        198
+      ],
+      [
+        "2017:09:25",
+        "ILCE-6000",
+        180
+      ]
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "n": 884,
+    "revision": "f4ee55faec0adaf7ff6240529ae58ae410c3166b",
+    "selected": [
+      {
+        "camera": "ILCE-6000",
+        "fold": 0,
+        "gray": "c070ac26f43f17f6ce4523725f6f12a6bf8f68a9fdbfe7634434b1c25fb3703c",
+        "path": "images/chunks/chunk2/DSC09097.JPG",
+        "role": "refA",
+        "sha256": "5dc88332b1ca5efef6642b915859965fbddf3f3ee4d6c6a8ebb6d13d2907817d",
+        "time": "2017:10:11 08:58:00"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 0,
+        "gray": "a01bbee1a549d884e5b66de024534a3ef3a260c40278888f9587fb5ff8b20683",
+        "path": "images/chunks/chunk2/DSC09222.JPG",
+        "role": "refB",
+        "sha256": "5a2ae1cb0ff740984fbb2a9271b5ead9ecd005b632ed2872518bf289b3bfbb4d",
+        "time": "2017:10:11 09:03:18"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 0,
+        "gray": "48e2625cb0f39241051bc5ec9deeb6568ba7a1ef45bbd99a6a3607836bd274d2",
+        "path": "images/chunks/chunk2/DSC09160.JPG",
+        "role": "view",
+        "sha256": "eb2dc43b5cd6462066e481894ba5f2bf63d0cf333145190469bf73459b1e2e1f",
+        "time": "2017:10:11 09:00:56"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 1,
+        "gray": "e6f582059117e5768c4c6bc44a666a078d0ed5697a35a511052bca15465ed2e9",
+        "path": "images/chunks/chunk2/DSC09223.JPG",
+        "role": "refA",
+        "sha256": "bbdec9e36563ce4c5accc2b6c2f38e38fa34e2cdf2178965e81768c9827e9a4f",
+        "time": "2017:10:11 09:03:20"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 1,
+        "gray": "b8054bdd6958b7021e97f9399f39aade57e9fb108fb4891fd28248ccb4adf212",
+        "path": "images/chunks/chunk3/DSC09349.JPG",
+        "role": "refB",
+        "sha256": "d6f618cf9706b7d382d1b4d5df6688c1b0ae29bd1d1206e5cadae1751e281e42",
+        "time": "2017:10:11 09:13:52"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 1,
+        "gray": "316c39651fa9cd79eaa20f5da15c6b7c14bb91b0b6b4375bc06a1d6571630a7b",
+        "path": "images/chunks/chunk3/DSC09286.JPG",
+        "role": "view",
+        "sha256": "0c190be3550b298719224fac082074f686ad3e60d1ae7d78ed5d34522cb56e0e",
+        "time": "2017:10:11 09:11:36"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 2,
+        "gray": "1268db970730342d2727d52f8bd0b9041f1b5726d143b9ef0db62334b58e3ac0",
+        "path": "images/chunks/chunk3/DSC09350.JPG",
+        "role": "refA",
+        "sha256": "0023df23896eb4ddfd3b46cf45899858610397585030a95415df37b35803370d",
+        "time": "2017:10:11 09:13:54"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 2,
+        "gray": "bc93b4e5419d1f23d6210cb29528bfd6b3acd4d64f85bd11467bfe1840df0c04",
+        "path": "images/chunks/chunk4/DSC09475.JPG",
+        "role": "refB",
+        "sha256": "9f48bf0a37e9e277e8ce872be35285369fae71ee559256cdb9ec4d356ee323b4",
+        "time": "2017:10:11 09:27:12"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 2,
+        "gray": "106855c12551cec8dab48ccb93818001745902a8adc4c2acae2d69659181bd07",
+        "path": "images/chunks/chunk4/DSC09413.JPG",
+        "role": "view",
+        "sha256": "f1fa46be154cbdcea3c7b0554ab41110311d8cc90d89ef3b8aefef3b65ff66e6",
+        "time": "2017:10:11 09:25:18"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 3,
+        "gray": "9eee22b437677742111bdbfddf2d0fcfdc9c5f0b816e7e3cc5e747e576944619",
+        "path": "images/chunks/chunk4/DSC09476.JPG",
+        "role": "refA",
+        "sha256": "96cd536828fb8e2648b511ef6c53586d3d192382dbfdba2845402641c1fb07b4",
+        "time": "2017:10:11 09:27:13"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 3,
+        "gray": "e048f433ab2713744859efc1aeda2683e532e50b6be56aa239a389014c8c3f44",
+        "path": "images/chunks/chunk5/DSC09602.JPG",
+        "role": "refB",
+        "sha256": "4a97f2f65cba1dac6956eeab6f9d45d3589eb52598bbfbf2a8b339c44a311bde",
+        "time": "2017:10:11 09:37:08"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 3,
+        "gray": "a984337986343d22f22567eaab051f8f8a3122c12e957d5a90b7313a9f9c7f57",
+        "path": "images/chunks/chunk5/DSC09539.JPG",
+        "role": "view",
+        "sha256": "cef0cd2da25eece8fc15742a04b3605e4c3fd45b56df12e7e0167aa278888091",
+        "time": "2017:10:11 09:34:03"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 0,
+        "gray": "5cba187ccbaa937373b9d3e094ed9f1a60b9018fb020350398ba8ac639f77e8e",
+        "path": "images/chunks/chunk1/DSC06317.JPG",
+        "role": "series",
+        "sha256": "0764a256982766aa21bd673f216e32768d96a5466e7af7d2cad9657914f1bd83",
+        "time": "2017:09:22 09:39:11"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 1,
+        "gray": "b7184c73170176eea45e3d85cf19618d160be7293c0e9b26219d245e2c0b0e72",
+        "path": "images/chunks/chunk1/DSC06367.JPG",
+        "role": "series",
+        "sha256": "dfd640422afb35f7f969546a2d60720d76c7a282bf09126794a43416447e0fb9",
+        "time": "2017:09:22 09:41:07"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 2,
+        "gray": "1c057b6e769b83b683e2ff7675bc031db52b23babb949217001f14813b420a57",
+        "path": "images/chunks/chunk1/DSC06416.JPG",
+        "role": "series",
+        "sha256": "c7438cafd2eca771ffcf162434b188e3deba98923f2c284f6e0e35ce39a66f3b",
+        "time": "2017:09:22 09:46:09"
+      },
+      {
+        "camera": "ILCE-6000",
+        "fold": 3,
+        "gray": "cc8f09f6cab4786e371f52fe11b3acc5a7d56e3e682125c228944b914381be42",
+        "path": "images/chunks/chunk1/DSC06466.JPG",
+        "role": "series",
+        "sha256": "ba8efd59217ebacef7bc5978452b120021cd1a8b504b66e897f44e093809ca04",
+        "time": "2017:09:22 09:48:03"
+      }
+    ],
+    "skipped": {},
+    "source": "https://github.com/BritishMuseumDH/falseDoorOfPtahshepses/tree/f4ee55faec0adaf7ff6240529ae58ae410c3166b",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  },
+  "gudea": {
+    "groups": [
+      [
+        "2016:04:19",
+        "Canon EOS 700D",
+        52
+      ],
+      [
+        "2016:04:02",
+        "Canon EOS 700D",
+        44
+      ]
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "n": 96,
+    "revision": "f8d8c3b52f9e9061d8042b2d9319082c9307ee66",
+    "selected": [
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 0,
+        "gray": "dc30654b3593d9cedb7a403c420ca10f92a67794452241876311d9e499784575",
+        "path": "images/IMG_0682.JPG",
+        "role": "refA",
+        "sha256": "b73a9c87dc0e4d65d3440ab9d3bb45d088081d2f4d4ecba2b043ddb758e49511",
+        "time": "2016:04:19 09:49:28"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 0,
+        "gray": "23ecea4272f0fa43c44dc5eefce1fed67c2bf55237bce0c68e866b7ab0c90002",
+        "path": "images/IMG_0694.JPG",
+        "role": "refB",
+        "sha256": "6e05b35b5e00bb31609ed4b03c0857e98ad2f0f5bf24e766e793988c9cd3e9cc",
+        "time": "2016:04:19 09:54:52"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 0,
+        "gray": "ca57bcddb2b00f0c66783ea1e958c8e3fa2682ed3deffcc4b2f3f2325cb241e0",
+        "path": "images/IMG_0688.JPG",
+        "role": "view",
+        "sha256": "ab361a36c15bc43bf1c28b9e2f12fd1764d253575dc7c9cb14c9cf6b9f859ca3",
+        "time": "2016:04:19 09:54:28"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 1,
+        "gray": "d24e9fab38776b272a56dc524337cb44b65cd780ef1e50b0ef9e37698a30f596",
+        "path": "images/IMG_0695.JPG",
+        "role": "refA",
+        "sha256": "cabe6ee5c6fb413dcebe3403bfb66aecc707d9105375fa71bc2f27b06d2bb6d2",
+        "time": "2016:04:19 09:54:54"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 1,
+        "gray": "246bfbb008007f7a39a74b173ecac8663b4a9ad94d286653803d83e1f7d17d02",
+        "path": "images/IMG_0707.JPG",
+        "role": "refB",
+        "sha256": "fe3d9e51cb087162750f33d35de7e58f054e4b93292b81f263b947f7c3d5c6a3",
+        "time": "2016:04:19 09:55:44"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 1,
+        "gray": "96bcedb34b36ccbe0cfb16f6d5329ba8ad305c89d196bdd7a5b735ae34d821cc",
+        "path": "images/IMG_0701.JPG",
+        "role": "view",
+        "sha256": "12c4794b54a1f216d0d1a679d0a3f3e5acb47dd13c800682cf706e755b55b485",
+        "time": "2016:04:19 09:55:03"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 2,
+        "gray": "a3ee223f5a1d861667adfa43a3a00b53eeeee33df0105d7a005269f2d5560c2f",
+        "path": "images/IMG_0708.JPG",
+        "role": "refA",
+        "sha256": "ac3f2066aa2c6b701962e2c4f3be0b2fefa7d0e9de8245df6c3926eca24c1ca5",
+        "time": "2016:04:19 09:55:46"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 2,
+        "gray": "92213eea549f8d5518d8060414b2def839e0073b7b26307747c85502f642adef",
+        "path": "images/IMG_0720.JPG",
+        "role": "refB",
+        "sha256": "0757cd988a79252cd2eb78ae2ec56a3d94b37c697d4a5c885e5f1bdb400abbdb",
+        "time": "2016:04:19 14:06:39"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 2,
+        "gray": "e7c92427a1591259aec174234bce114ace551d2a55cfdc0b232ec98183f3a823",
+        "path": "images/IMG_0714.JPG",
+        "role": "view",
+        "sha256": "841a030cf589d1e566d219c9a5d628f319c29afda961cb831611928d2f346b61",
+        "time": "2016:04:19 14:06:14"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 3,
+        "gray": "bb41056069bd911a6bc5193742e0472721755d4d25bee92e6abce57096a98396",
+        "path": "images/IMG_0721.JPG",
+        "role": "refA",
+        "sha256": "9f9da2b3428ab2330bd4f886e325217e8d7d6a3188d1083db006ac0e70b9c39b",
+        "time": "2016:04:19 14:06:48"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 3,
+        "gray": "18523a03dd6faefdd1b3154754e70189f96486c853f66419206e32f96e106961",
+        "path": "images/IMG_0733.JPG",
+        "role": "refB",
+        "sha256": "1125bb68f3bbe2c5f5cb36eaa0302951e3a11680e04d39777bd2effa5ecf6b12",
+        "time": "2016:04:19 14:08:06"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 3,
+        "gray": "a41ff223259ddf0e903dc2c708c2540d723cac219f27dcba15857c5558b532e5",
+        "path": "images/IMG_0727.JPG",
+        "role": "view",
+        "sha256": "a187716856e3c210b258012df08122319fa3085db37c669733d8756fbe445784",
+        "time": "2016:04:19 14:07:40"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 0,
+        "gray": "758d92456961e75f4b4b64907c8603c2a415fcadc7711404c3417b7b211239a3",
+        "path": "images/IMG_0641.JPG",
+        "role": "series",
+        "sha256": "ed051dcf6b8e940d7fa49aff174c348763ffb7264c775080b725d84b2c1d9f6f",
+        "time": "2016:04:02 16:13:27"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 1,
+        "gray": "1d7ab232a9dd3860c4fcb8ffbf4be48ef3eb002057bc38e173ad36c6a1213155",
+        "path": "images/IMG_0652.JPG",
+        "role": "series",
+        "sha256": "d200ba30fd34e8b66a468fdde8977615b03f0b7e46b18574a7ab1ce4ede309d5",
+        "time": "2016:04:02 16:14:42"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 2,
+        "gray": "53a52e242eec3c67ab6a4e0d6d1af03914ed261447a7663c1a5d4a10957bb801",
+        "path": "images/IMG_0663.JPG",
+        "role": "series",
+        "sha256": "24017902a56118e862f63312e1f59e325165f2de6bb512f23a9f39b8fd4c7556",
+        "time": "2016:04:02 16:16:09"
+      },
+      {
+        "camera": "Canon EOS 700D",
+        "fold": 3,
+        "gray": "ad1271d7a209a2bdc5336cb9e4951171cc51494f324a404d973ec0cf2ae67c3e",
+        "path": "images/IMG_0674.JPG",
+        "role": "series",
+        "sha256": "da133beca3ca8faa149f79cd301254b38100ba7c256357c3ddb00db284bbfcf7",
+        "time": "2016:04:02 16:17:45"
+      }
+    ],
+    "skipped": {},
+    "source": "https://github.com/BritishMuseumDH/gudea/tree/f8d8c3b52f9e9061d8042b2d9319082c9307ee66",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  },
+  "jerichoSkull": {
+    "groups": [
+      [
+        "2016:08:09",
+        "ONEPLUS A3003",
+        32
+      ]
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "n": 32,
+    "revision": "d9ed8e66188ad31d34aaf1acffe8727bc28a2ad0",
+    "selected": [
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 0,
+        "gray": "ae08ece8d117948873ede960de5cf4bb5ba2a475b1b4388121d43376830f94e4",
+        "path": "images/IMG_20160809_145814.jpg",
+        "role": "refA",
+        "sha256": "247b99c4d6e8b2771ac20b734570422087e66f774199a95934c5e71acedda6e7",
+        "time": "2016:08:09 14:58:14"
+      },
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 0,
+        "gray": "502608e6f7044511f45f443ba2c96b7eb9f9ebdce445d4a56463a50a631f7433",
+        "path": "images/IMG_20160809_145838.jpg",
+        "role": "refB",
+        "sha256": "43da218f512dfa95533b46b8613616b0e0b7f335c03ee0b8e33492dcb1c1b55a",
+        "time": "2016:08:09 14:58:38"
+      },
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 0,
+        "gray": "d0a95db0d6ca0b98b7dcd0ece5d62ecf58a5e43b521e6ad7b2fda36f3aa6f04f",
+        "path": "images/IMG_20160809_145825.jpg",
+        "role": "view",
+        "sha256": "64c0a32a3127ebd20612230660611301f88ed5a3e1d0fd60af0cc86007a65572",
+        "time": "2016:08:09 14:58:24"
+      },
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 1,
+        "gray": "d2f165e50867e50438b42b992a9c17180b60b0d6f857448b8e0ccf80177711bb",
+        "path": "images/IMG_20160809_145840.jpg",
+        "role": "refA",
+        "sha256": "10797de6954a6765d4ec6d9760c8082df506d4aa28599b6b0641bedf0d003a98",
+        "time": "2016:08:09 14:58:40"
+      },
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 1,
+        "gray": "de15519d67425055116804af68fa3456fb3e69e079596de9253c53329620eec8",
+        "path": "images/IMG_20160809_145855.jpg",
+        "role": "refB",
+        "sha256": "6c8fd537ced46e075e0f020a92a6fb429e416bc6f3312f11ac245964276f6a01",
+        "time": "2016:08:09 14:58:55"
+      },
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 1,
+        "gray": "7149f34a91ed11f087e36ca55e4a81a47ae2f9c1ada0eeb87b9944588c0109a7",
+        "path": "images/IMG_20160809_145848.jpg",
+        "role": "view",
+        "sha256": "b7dfaaa7707607015ca7f9bcd9f096927fff788f313bbf06c4963eb4e3aa1c78",
+        "time": "2016:08:09 14:58:48"
+      },
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 2,
+        "gray": "93d7b4738122b01cb2c34b8eefe2ea3e86c283ff9052de2c404c857ecce7aad9",
+        "path": "images/IMG_20160809_145858.jpg",
+        "role": "refA",
+        "sha256": "ee728155c1aaba0938fb2c90247d236620089b1c8ef981aedeb203b15773c386",
+        "time": "2016:08:09 14:58:58"
+      },
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 2,
+        "gray": "fa4da02d0fe777081a5a08346c9e33f45b94b51339f045f3018ac2be757612a2",
+        "path": "images/IMG_20160809_145920.jpg",
+        "role": "refB",
+        "sha256": "5b46a690d00e0ffefc59f8ca2662e24810462d36b374041c4885857c41e28426",
+        "time": "2016:08:09 14:59:20"
+      },
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 2,
+        "gray": "49c727f077680e08b4a27fb2af8e3f9915e5ff4cf41e7063aafd33cde4cdaeb4",
+        "path": "images/IMG_20160809_145910.jpg",
+        "role": "view",
+        "sha256": "4719082f37a1a34147e332604eed02ca633de6ffff1cb53731f0f9d12c6eea40",
+        "time": "2016:08:09 14:59:09"
+      },
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 3,
+        "gray": "420e95d2313677b5686cbd4cbf19f1d5b686f72fe559b10cebcf027e5165a5df",
+        "path": "images/IMG_20160809_145924.jpg",
+        "role": "refA",
+        "sha256": "1f851272637c6a22aa94a65314a95054b0e8395a19ff20f6e05ee8bab680c949",
+        "time": "2016:08:09 14:59:24"
+      },
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 3,
+        "gray": "37f53d023e35377de4fd363e79701d277427b25d1de10051f5741edd29d9f304",
+        "path": "images/IMG_20160809_145943.jpg",
+        "role": "refB",
+        "sha256": "48ea42b8ec9932e427c253a43439fa1ca36a991a45b2491d1b2f6e2cae1dae78",
+        "time": "2016:08:09 14:59:43"
+      },
+      {
+        "camera": "ONEPLUS A3003",
+        "fold": 3,
+        "gray": "ef5c243dc102a2db73e4ad42830bce953157d4cd0e61c4481f66b14768dc5fba",
+        "path": "images/IMG_20160809_145937.jpg",
+        "role": "view",
+        "sha256": "5558e67333b5064618ad7915e187f6fbd228488734ebec5ee35eaa86dd8a06e2",
+        "time": "2016:08:09 14:59:37"
+      }
+    ],
+    "skipped": {},
+    "source": "https://github.com/BritishMuseumDH/jerichoSkull/tree/d9ed8e66188ad31d34aaf1acffe8727bc28a2ad0",
+    "terms_sha256": "58032a8173195237068ab02d429948bc3233d8e6858d1b9ddfdc47e3bbc3d847"
+  },
+  "kourosHead": {
+    "groups": [
+      [
+        "2016:10:28",
+        "NIKON D5100",
+        60
+      ]
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "n": 60,
+    "revision": "f002662738160b7f6e325bbdc9dcd8fa0bf091de",
+    "selected": [
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "2240ba9fff9f2c312d40d9b036d571647f6a70a796e7035baeb7bfa91333269e",
+        "path": "images/DSC_0254.JPG",
+        "role": "refA",
+        "sha256": "92a557654ddd734e9c46a9bb743f6b0294498ab36d0b22415a0061e0171931fb",
+        "time": "2016:10:28 16:21:27"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "d42d3b2b6fce8af6234872c3cc4bdcda4b11f3a4e709619c319a1fd199e95422",
+        "path": "images/DSC_0268.JPG",
+        "role": "refB",
+        "sha256": "71c9163f0a3f34c0beac78ce5cd6e2b82df3ec83c4c72482e52177da6ffacf6e",
+        "time": "2016:10:28 16:21:54"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "5e2085029acb19ada130bf4fac380b31189d95613a0a8235aed279083a945fce",
+        "path": "images/DSC_0261.JPG",
+        "role": "view",
+        "sha256": "85c759d4bb90c938b672e29ff21f5e79a43dfa816f255aad6aaf1d79f4b88866",
+        "time": "2016:10:28 16:21:40"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "c9eae02647ce95c7e50679d8d1c0018cb431b3155bd42b75adb1767c1fab6c4d",
+        "path": "images/DSC_0269.JPG",
+        "role": "refA",
+        "sha256": "ab025eefaa08d9ddc200590a491a89d32fdbdfdf38e92414743f72a6bc17650d",
+        "time": "2016:10:28 16:21:56"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "482becc5c5296566412a4c2e1304b9ec642d47c049748bb1cb890621b57af2f5",
+        "path": "images/DSC_0283.JPG",
+        "role": "refB",
+        "sha256": "df8315468b93bc71a67295b27487aacceadf78371b7f8819a58087bc63af9285",
+        "time": "2016:10:28 16:22:13"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "52312be559b95c541d24a697b31dd9e8ef68c9e873db71b82d07393bd7091bd5",
+        "path": "images/DSC_0276.JPG",
+        "role": "view",
+        "sha256": "340026cc0080bcd607d52a5f3f126a49c00c57227078035c9895664e591c2a45",
+        "time": "2016:10:28 16:22:04"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "fc7dbd3a4c49197d3270db2d71e1417c3610a3581af4c3471115e4d09794e509",
+        "path": "images/DSC_0284.JPG",
+        "role": "refA",
+        "sha256": "dba5e253609090b665efafbb0a3ef3c4788a93f9b2ab22afa677f724e95eeca6",
+        "time": "2016:10:28 16:22:14"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "91e00a3518f56e14f3eb3782e1aeef2b61b66fe8514241aa72be41d63e02d13c",
+        "path": "images/DSC_0298.JPG",
+        "role": "refB",
+        "sha256": "826ab9aea72937babac44e10418ce601aadd5f11a5ced54252dca7cbe0cfc746",
+        "time": "2016:10:28 16:22:40"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "6e1317caeec4975922791101342afaaeb5a06c2ac9ca29b4d46ed9bcc352c5c5",
+        "path": "images/DSC_0291.JPG",
+        "role": "view",
+        "sha256": "4be5d82b69c973683e7e56490bb2c9f68e3c9985f943d49dc87c98a86ff3fbcd",
+        "time": "2016:10:28 16:22:24"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "526991681d472e7491897bb66dc818085e083fff9d22f8c3f540c6867aa9e1f3",
+        "path": "images/DSC_0299.JPG",
+        "role": "refA",
+        "sha256": "abad2cc045fbcdad1624223956812cb5e6f6d851e0e60e1d1b19920d006dd447",
+        "time": "2016:10:28 16:22:41"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "1b01b3dd35c2eb17169538256550776740019b0b56431e5651f4ba3283465ba0",
+        "path": "images/DSC_0313.JPG",
+        "role": "refB",
+        "sha256": "6cb61e909910441e14719da11aeb527181a89efcc5d9814ce46ef4cfe118dd3e",
+        "time": "2016:10:28 16:23:03"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "cfa3fe92fb4fbb13cd8b8cd7a86cd2af7954f0a6b13ac49d4f3c0ccc35e5177e",
+        "path": "images/DSC_0306.JPG",
+        "role": "view",
+        "sha256": "c3f5fe171004698a2d08178f992bd0d26148f184420f3fb7a94594de5f62f3af",
+        "time": "2016:10:28 16:22:48"
+      }
+    ],
+    "skipped": {},
+    "source": "https://github.com/BritishMuseumDH/kourosHead/tree/f002662738160b7f6e325bbdc9dcd8fa0bf091de",
+    "terms_sha256": "58032a8173195237068ab02d429948bc3233d8e6858d1b9ddfdc47e3bbc3d847"
+  },
+  "mentuemhatStatue": {
+    "groups": [
+      [
+        "2016:05:11",
+        "NIKON D5100",
+        37
+      ],
+      [
+        "2016:05:11",
+        "Nexus 5",
+        29
+      ],
+      [
+        "2016:05:13",
+        "NIKON D5100",
+        28
+      ],
+      [
+        "2016:05:10",
+        "NIKON D5100",
+        8
+      ]
+    ],
+    "license": "CC BY-NC-SA (version unspecified)",
+    "n": 103,
+    "revision": "38e88bede99317e336d97f51b43945bbdb912014",
+    "selected": [
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "11b978babf4b1a76edf10020cedce9fb62e85f9ad450c33540bd6344d4e8c4ab",
+        "path": "images/DSC_0365.JPG",
+        "role": "refA",
+        "sha256": "789050a5e915e7667855a0b8096dfc513d382325113b56197f1b6a9913b0e70e",
+        "time": "2016:05:11 11:22:28"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "6c4539b108470ac227699a3688c5519ff6e9530c0593e08d3a9b56ac2c374cf6",
+        "path": "images/DSC_0373.JPG",
+        "role": "refB",
+        "sha256": "54d46eb504d52c49ad068c1325b6728b7cfff549027a991941a15a0f9d671f0a",
+        "time": "2016:05:11 11:22:44"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "25772e9d8e05ef040d64f68bc5a880dff84af6a918491c1ee34e499a27ef8bee",
+        "path": "images/DSC_0369.JPG",
+        "role": "view",
+        "sha256": "6ff8e55cf8e0eaa8c462e6b753a4f2a2f1385a067677ce58b1121f05e170a526",
+        "time": "2016:05:11 11:22:35"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "a582db6da54f3792bf7bae9ac6b9e5fce104de223f0e6d9a63e2860ffe5e43a3",
+        "path": "images/DSC_0374.JPG",
+        "role": "refA",
+        "sha256": "8a7c08cd5f79087427556d52150af5b8a2e450286cef375cf7163018603eb8b1",
+        "time": "2016:05:11 11:22:45"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "56c17ffa3a52d1667679900585d01148eeaf9387ada987824c4b8acd3fa19d76",
+        "path": "images/DSC_0382.JPG",
+        "role": "refB",
+        "sha256": "bcca0027864936a425ddad94a0c7ff860a8d41b7ef9578f1fb91e9691f620723",
+        "time": "2016:05:11 11:23:09"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "d1cb15f0f8ee06a25080269fe66c262ffbe0e47d7894f0a3be6c537af406be45",
+        "path": "images/DSC_0378.JPG",
+        "role": "view",
+        "sha256": "c42d0475c8b5728166f5a3c96e0f109baeff96f9d714e52f904b8d8b2ca05f25",
+        "time": "2016:05:11 11:22:58"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "1ed28a749e3e876b4572cc28ca4561d3b1b8a19ddafc13b5a430a1cf869d563d",
+        "path": "images/DSC_0383.JPG",
+        "role": "refA",
+        "sha256": "274a108e484588622ceda49ec1984531e4ccfb85fb90224bc47736847ffa9a46",
+        "time": "2016:05:11 11:23:11"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "68af710cdc28218f637da6d9ff4ebebb6484c160227ff99f7f09be47249c77df",
+        "path": "images/DSC_0391.JPG",
+        "role": "refB",
+        "sha256": "eed14ec43b4a634c2e414149db1e675c0f491a84ef69cdf4d8d8eece1154491a",
+        "time": "2016:05:11 11:23:31"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "ecfc5046f2417630c6013bdca5ce398149a513b3aa3bb2eaf89bd457ad4353d8",
+        "path": "images/DSC_0387.JPG",
+        "role": "view",
+        "sha256": "e8744c012647d3ae93328955e0c1f6993441c94debdc9e225fcf42f346189ae8",
+        "time": "2016:05:11 11:23:19"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "c15cd725152fe04f2c97003db8e5efb3806450dd69eab5c0988e771e45901731",
+        "path": "images/DSC_0392.JPG",
+        "role": "refA",
+        "sha256": "6dbcaf291ac9a7b657d05c150a4f4a64dc82039f47fa55a728c9cd7e5d20a07c",
+        "time": "2016:05:11 11:23:32"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "13f96ecdf1935767901d2ef05f621403bc23e7cc36e7196051377fd225a1a6b5",
+        "path": "images/DSC_0401.JPG",
+        "role": "refB",
+        "sha256": "fabaaa12925a8fee81e15f740c8a9d8574073ce7443645983448220d8f43a751",
+        "time": "2016:05:11 11:24:20"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "e4c2851f4d91ea6142bd2d6a831cd8a6e3215bd8c62947356f4432d1059005e5",
+        "path": "images/DSC_0397.JPG",
+        "role": "view",
+        "sha256": "1f606e0a46403977659ac88c91aca16bf395bcd78138266a9e5b6388a775f5a6",
+        "time": "2016:05:11 11:23:42"
+      },
+      {
+        "camera": "Nexus 5",
+        "fold": 0,
+        "gray": "85f980c823b93c31bd15263092251ce8c601db50bcb0da69aa43f2dcac25a2a0",
+        "path": "images/IMG_20160511_094743.jpg",
+        "role": "series",
+        "sha256": "91f85cb6edd1cda806d0e5eb8f80b2a0d3c3c1876bacb52ae8bb631a657be9f2",
+        "time": "2016:05:11 09:47:44"
+      },
+      {
+        "camera": "Nexus 5",
+        "fold": 1,
+        "gray": "ccc6b2a257bff22716b682070df0f2fa606b4233d6ac201add2d7fc284ad74f7",
+        "path": "images/IMG_20160511_094807.jpg",
+        "role": "series",
+        "sha256": "f2393c598c266a623bf1853e4df3845adc715bc9acb2a848ed9f5f10fa4c6d75",
+        "time": "2016:05:11 09:48:08"
+      },
+      {
+        "camera": "Nexus 5",
+        "fold": 2,
+        "gray": "f7c0493f2f4b93c6e0810db71448bd6846bf6c22421502ff35b559c9ac2ba8af",
+        "path": "images/IMG_20160511_094826.jpg",
+        "role": "series",
+        "sha256": "9f94b8eeda6113b9af8a80778f91a561ab2c92e7e313271ffa31e2ef8e1525e3",
+        "time": "2016:05:11 09:48:27"
+      },
+      {
+        "camera": "Nexus 5",
+        "fold": 3,
+        "gray": "f67f582a1f3fb17ef0629ae3ccd13f6475fef38cf916e27b35545ca4d43c8a48",
+        "path": "images/IMG_20160511_094848.jpg",
+        "role": "series",
+        "sha256": "c645e1ad6c4ccc2c06419725375d77b45b969451f0feff985e90825b0e77904a",
+        "time": "2016:05:11 09:48:49"
+      }
+    ],
+    "skipped": {
+      "metadata": 1
+    },
+    "source": "https://github.com/BritishMuseumDH/mentuemhatStatue/tree/38e88bede99317e336d97f51b43945bbdb912014",
+    "terms_sha256": "5626e7217beee83da840560a8f4bddd9f97a4a64d5c3abc43110510d7148b735"
+  },
+  "moldGoldCape": {
+    "groups": [
+      [
+        "2016:05:24",
+        "NIKON D5100",
+        217
+      ],
+      [
+        "2016:05:24",
+        "Canon PowerShot G7 X",
+        181
+      ]
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "n": 398,
+    "revision": "531f1e2e04706c8febdf5b2753386ab19b1a27e5",
+    "selected": [
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "52b975e49b5b81b9467892723e493aac681e8883540b3ca9421ff292d4787f43",
+        "path": "images/DSC_0095.JPG",
+        "role": "refA",
+        "sha256": "c5857a94845e1e3a2ea0a60fc4808a22ed8f075bed5fe4dc1cb61e403d5abf65",
+        "time": "2016:05:24 14:43:38"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "cdaea75d677f4f0ac41bbe43b6f61986f5459517b948a4f50dd2349fc57563c2",
+        "path": "images/DSC_0148.JPG",
+        "role": "refB",
+        "sha256": "69f7b6d28dc74997dfbba86d2be1ce40a4c7ac1d92aa7b5b41be53b52980a4f3",
+        "time": "2016:05:24 15:28:24"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "4684c4c09d5b898be2db1a28f201b1fde7e34b6f4763bc836c842f2bbcbc7877",
+        "path": "images/DSC_0122.JPG",
+        "role": "view",
+        "sha256": "1d9480bef4f00c8f3744cb321d7ae3d300f1e13df1d0302ba19be67642d4795e",
+        "time": "2016:05:24 15:24:50"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "ef4d0b927c0939e4a580eadcbcabca2e97a888f2b395ae8c5e7fa16e40b8c73e",
+        "path": "images/DSC_0149.JPG",
+        "role": "refA",
+        "sha256": "73afe4272de01a3ed259caddb1278e8f957d01b4e745e553772c9fbd4fece6f3",
+        "time": "2016:05:24 15:28:30"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "c08f85f5ed4bf96555244fdc903ec1afae932c776a7f6f480c8bbaa918f5f38e",
+        "path": "images/DSC_0202.JPG",
+        "role": "refB",
+        "sha256": "b882e5417553e306e5b7a7c84191edf9ebf1120cf0cd7013119b7c8efe970c41",
+        "time": "2016:05:24 15:36:16"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "6d8a37405ed9b06d2bba564812d22eb4e3f66406060e2b74ae14fc80cf7f1b85",
+        "path": "images/DSC_0176.JPG",
+        "role": "view",
+        "sha256": "f1c7f0c3d06c32af41b75fc9f8154e506a1c930aa327fa6a7506a01d0929679a",
+        "time": "2016:05:24 15:32:22"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "ce874265e5cbe2c74c41f9f1e914c794685d75e3ea8294ab8a93be7ea8e6c1fd",
+        "path": "images/DSC_0203.JPG",
+        "role": "refA",
+        "sha256": "1f2fd9ff467617d000dce2b9da9cb2693416b68fc43c5ebae4a885cf234cb3f2",
+        "time": "2016:05:24 15:36:25"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "d8a95a3503cb3d050dec570840844cfaf2085caf04e75e805d20b7f5a002adad",
+        "path": "images/DSC_0256.JPG",
+        "role": "refB",
+        "sha256": "051c58dfb4644fa9ee3de282fd77a5ceffcadb1308262d58e7b637be28cb1006",
+        "time": "2016:05:24 15:43:37"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "7774898529a968f938a32b353f80c7197d1a599020f01aede531375aa09ae502",
+        "path": "images/DSC_0230.JPG",
+        "role": "view",
+        "sha256": "9b38db9bca9b7c422fdf5e668778b92ebc4f6a4df78a7786143e7ebc4e5553e9",
+        "time": "2016:05:24 15:41:07"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "b04e434f053eefb44aef8b298857359c4ec5c95702a09eea279dbeae63e6208e",
+        "path": "images/DSC_0257.JPG",
+        "role": "refA",
+        "sha256": "9dec054f5a5fe6346eeb795fb138628746a6c2bd80979a3dbedce5bc1a4163ad",
+        "time": "2016:05:24 15:43:39"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "a5997e53fdf0fdaff850ec24b398c42253cf82e689b60725ecc7eadf79772114",
+        "path": "images/DSC_0311.JPG",
+        "role": "refB",
+        "sha256": "72047fe6dd70c14759a5f170f41545a3c16737de327f941beeb0ec25635d3895",
+        "time": "2016:05:24 15:53:25"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "c5186f5b3228dd4dc7045175ea755a0e7dbb432c5c37957982a69db074067bec",
+        "path": "images/DSC_0284.JPG",
+        "role": "view",
+        "sha256": "b0b0628cde6245d65970544c07fca883f0cd3ba616563b3a51925594e10225ae",
+        "time": "2016:05:24 15:45:14"
+      },
+      {
+        "camera": "Canon PowerShot G7 X",
+        "fold": 0,
+        "gray": "9718733c92b8a882189319f60fe45609dbf39006e03308a043e75b2b210b88ad",
+        "path": "images/IMG_5903.JPG",
+        "role": "series",
+        "sha256": "13b25c0c7f1c1172c93c69578b3359acca4cc312c6e94e2b934792b3056b06db",
+        "time": "2016:05:24 15:31:58"
+      },
+      {
+        "camera": "Canon PowerShot G7 X",
+        "fold": 1,
+        "gray": "973741d0996fc49cb26c07071659260147a3c2447461dc23b1933f3f00b13e00",
+        "path": "images/IMG_5948.JPG",
+        "role": "series",
+        "sha256": "2b7a344ecbc068ce2f720aa3bed03b25128d3a0cf5bc0515eb24ccf4cf33146a",
+        "time": "2016:05:24 15:34:19"
+      },
+      {
+        "camera": "Canon PowerShot G7 X",
+        "fold": 2,
+        "gray": "420417dcc787202eaedc8584c686c2c0ec89ea5856741ecfa0d3cd042ae3f3bd",
+        "path": "images/IMG_5993.JPG",
+        "role": "series",
+        "sha256": "cb0578bdb06c95bd47717ca2aaf6f234e4cf9cf5916868f3ab818e903009550c",
+        "time": "2016:05:24 15:36:52"
+      },
+      {
+        "camera": "Canon PowerShot G7 X",
+        "fold": 3,
+        "gray": "13323599aa055cb3533906123017b89de6f2217071ab33d193b2f064c4752c24",
+        "path": "images/IMG_6039.JPG",
+        "role": "series",
+        "sha256": "90056bbf91728207caf17d7deef1b144bce558757643ce48c0587b75a343fbbc",
+        "time": "2016:05:24 15:41:11"
+      }
+    ],
+    "skipped": {},
+    "source": "https://github.com/BritishMuseumDH/moldGoldCape/tree/531f1e2e04706c8febdf5b2753386ab19b1a27e5",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  },
+  "statueOfRy": {
+    "groups": [
+      [
+        "2017:03:22",
+        "NIKON D5100",
+        153
+      ],
+      [
+        "2016:05:11",
+        "NIKON D5100",
+        91
+      ]
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "n": 244,
+    "revision": "bda37cb3b7454139094ff27326b9b4954aeec6f3",
+    "selected": [
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "4f60ed154a27ddbb30d0b8a3b38f16567eccc26db6a32fc22bea3a588618d407",
+        "path": "images/DSC_0004.JPG",
+        "role": "refA",
+        "sha256": "b40775e3bad9c7a7da86acd3429f6a04bbe18105b49bb18d22c62fed0b2a447d",
+        "time": "2017:03:22 10:46:42"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "d8e76164376fff75823df34c1d00c474564a561229220f5e232fdce8ebe09184",
+        "path": "images/DSC_0041.JPG",
+        "role": "refB",
+        "sha256": "3ec425132569a239e2e9e029dfbc549775eeb9cd0c1a67b672e0f869243b6477",
+        "time": "2017:03:22 10:48:58"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "ef81779b6a604e108f1a8abe463fdbad366c8b9ea5c02b51684038a0139f7f5d",
+        "path": "images/DSC_0023.JPG",
+        "role": "view",
+        "sha256": "e7533ff24001fbb84c422053102ec08c6ce43d99d02fb3a05d75b500dcb02ded",
+        "time": "2017:03:22 10:48:18"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "5b1525c1dc72d6def98a9ddf94b65376967965e33c075ed5a39395bb6b3d56a8",
+        "path": "images/DSC_0042.JPG",
+        "role": "refA",
+        "sha256": "a168a277215f50625edf31880558d7a853aa3b178d23e32ce0a3e5c3963aa9e5",
+        "time": "2017:03:22 10:48:59"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "a746749e5daf01c1feba3d18480be665d82c1b8be2ccbb0d4a1e4dfb20186a53",
+        "path": "images/DSC_0079.JPG",
+        "role": "refB",
+        "sha256": "ba98cfa678cccd3b9df9a7037d37b9a2eed1b0d8be3144440f940b4dd08360be",
+        "time": "2017:03:22 10:50:40"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "c101fb20f920845c810b2de2c1e86e6404a5450debaaf50457ec8f61e9af191b",
+        "path": "images/DSC_0061.JPG",
+        "role": "view",
+        "sha256": "15b9e5fd903ac38e05bba305a4ef334b9253d930321d87709b75dd555f2ef60b",
+        "time": "2017:03:22 10:49:45"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "b478e578518a32f32c529fcf2f32dd3a718dff18e336cfdd41251a7f1c79a433",
+        "path": "images/DSC_0080.JPG",
+        "role": "refA",
+        "sha256": "6d4ccd7ce5c0e7f2e3998fc9141eea1c688d54ec5d0979c5dd2d83b7d1fc2b7e",
+        "time": "2017:03:22 10:50:44"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "0c9653914a3bd4c6e54b5661e6da1282683e318b235f9068e60612672f4b6fa3",
+        "path": "images/DSC_0117.JPG",
+        "role": "refB",
+        "sha256": "7a68b33214fc4444f1d43d09e0f4f478f24c080e35dff78b87969954e5fa2ec9",
+        "time": "2017:03:22 10:52:28"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "cf036776ffe62f5835dcbbf74bca3d23ec60e4440bcdf4644ad646d53eb56341",
+        "path": "images/DSC_0099.JPG",
+        "role": "view",
+        "sha256": "522ffe157f42705bb78443584abaffca41e1e901eb6e55edfbc21d9826865ed5",
+        "time": "2017:03:22 10:51:48"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "2185ebe5875e9583125b6382072b10e748d937affdac536e774c8cf82f2836cb",
+        "path": "images/DSC_0118.JPG",
+        "role": "refA",
+        "sha256": "e65ef853fb5987e33a7dfbcd3e54a879ecea10c3fff0957d78647d22592e08f6",
+        "time": "2017:03:22 10:52:29"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "c262416fbf72139b18896853c4c027bf5d040813031db860c36b251cd0800db2",
+        "path": "images/DSC_0156.JPG",
+        "role": "refB",
+        "sha256": "fa310761dece9fd4d26c83d62cbf9969a47a214bc109c1d690e2b98d7f41f692",
+        "time": "2017:03:22 10:54:14"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "42579aef6c8663316066c4340371ca98909d909e310db2b58142d0c1d12c230e",
+        "path": "images/DSC_0137.JPG",
+        "role": "view",
+        "sha256": "00de4e5e75c1c97032a2fa6dae8336f6d0b12fda8cf24280907511994b21e6c7",
+        "time": "2017:03:22 10:53:35"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 0,
+        "gray": "54c1bb1598ac3b1c6449528499b84047815c51b51e516a234f4e355319d18aaa",
+        "path": "images/DSC_0285.JPG",
+        "role": "series",
+        "sha256": "34e32c390766bcda27adfc76bee9ebaff8c70a172918f63060f6751939d1fd2e",
+        "time": "2016:05:11 11:17:14"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 1,
+        "gray": "89eb90b795c67f422becb0fa0efdf19189c0cef3941d1b5627bf064a78cff2e8",
+        "path": "images/DSC_0307.JPG",
+        "role": "series",
+        "sha256": "02f9bb3ac6f1fd0170604cbb1d605ffc5c864a401ce967683fea3cce04ac0f5b",
+        "time": "2016:05:11 11:18:53"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 2,
+        "gray": "130728a39a573993d13069898b33c2a4ea289f9d74f3f45e834f5b4e96981d24",
+        "path": "images/DSC_0330.JPG",
+        "role": "series",
+        "sha256": "ef570b52340d2aa6d9a9187eb22cd9fa03a26b8e0d5ce3a8e2acf40d380d3dd6",
+        "time": "2016:05:11 11:20:40"
+      },
+      {
+        "camera": "NIKON D5100",
+        "fold": 3,
+        "gray": "76e856bb95ac69dad80365b9876b699a29b1b8146781d7efa578e26d0706fdea",
+        "path": "images/DSC_0353.JPG",
+        "role": "series",
+        "sha256": "29dc128db0010cb688aba20c6ee9cacf4b590c7833054d1cc71ab0c33682ca21",
+        "time": "2016:05:11 11:21:39"
+      }
+    ],
+    "skipped": {},
+    "source": "https://github.com/BritishMuseumDH/statueOfRy/tree/bda37cb3b7454139094ff27326b9b4954aeec6f3",
+    "terms_sha256": "24f0f8bf17c460c843fc7b03d941d14a80f4937d4c28c08bb3fbb19aa723dbb6"
+  }
+}
