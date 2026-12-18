@@ -11,7 +11,7 @@ from unittest.mock import patch
 
 from checks.v6 import pages
 
-from . import release
+from . import audit, release
 from .rehearse import launch_args
 
 
@@ -61,6 +61,36 @@ class Release(unittest.TestCase):
                 },
             },
         )
+
+    def test_actual_candidate(self):
+        entries = release.prepare(self.host, True)
+        release.stage(self.root, entries)
+        self.assertEqual(entries["receipt.json"], audit.RECEIPT.read_bytes())
+        self.assertEqual(entries, release.prepare(self.host, True))
+        self.assertEqual(
+            {
+                k
+                for k in entries
+                if k.startswith("public/") and entries[k] != self.entries[k]
+            },
+            {"public/notices.txt", "public/manifest.json"},
+        )
+        result = audit.audit(self.host, self.root / "candidate.zip")
+        self.assertEqual(
+            pages.encode(result), (audit.RECEIPT.parent / "review.json").read_bytes()
+        )
+        self.assertEqual(len(result["public"]), 53)
+        self.assertEqual(result["deployment"], "HOLD")
+
+    def test_audit_refuses_old_candidate(self):
+        with self.assertRaises(ValueError):
+            audit.audit(self.host, self.host)
+
+    def test_audit_refuses_modified_container(self):
+        data = release.prepare(self.host, True)["candidate.zip"]
+        self.root.write_bytes(data[:-1] + b"X")
+        with self.assertRaises(ValueError):
+            audit.audit(self.host, self.root)
 
     def test_refuses_overwrite(self):
         self.root.mkdir()
