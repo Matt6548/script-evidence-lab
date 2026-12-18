@@ -1,0 +1,31 @@
+{
+  "baseline": "4e6f0ebc06e348c8a52f0a94823ff1e67101e764",
+  "baseline_review_sha256": "a72a16356f39fb7471e98131f0f3286cffcb1d2fdff30509b961590940409356",
+  "baseline_zip_sha256": "10df2f35ab0c75928288fe7c44220da7f5e4256eb0f303b06b90b5f88fdd1ba8",
+  "candidate": {
+    "bytes": 1694076,
+    "sha256": "10df2f35ab0c75928288fe7c44220da7f5e4256eb0f303b06b90b5f88fdd1ba8"
+  },
+  "configuration": {
+    "bytes": 292,
+    "sha256": "7f54b58223c2f9fd5cf5884d14361a561d84e8f1b83613ff714e5066d8183a94"
+  },
+  "deployment": "HOLD",
+  "mode": "frozen-baseline",
+  "notice": {
+    "bytes": 2606,
+    "sha256": "ec65751de8175f36544685c4e2f09ea8648d2b8e78e11b275e6d67b43d1bf4ce"
+  },
+  "origin": null,
+  "provider_only": {
+    "_headers": {
+      "bytes": 585,
+      "sha256": "9ea97be6498bca66fce27fa1ec15a8c9ac50697f1b3d5f81750651cdadad98bb"
+    }
+  },
+  "public_count": 53,
+  "public_manifest": {
+    "bytes": 9761,
+    "sha256": "601be47a2b3338b7138e7a549b95e8e3bf5905a100ada2d0818b75cb42a75de4"
+  }
+}

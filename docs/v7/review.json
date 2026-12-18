@@ -1,0 +1,236 @@
+{
+  "archive": {
+    "bytes": 1695057,
+    "sha256": "912370aaec9d1cbb4bbd0899afa12dfe2ad82d4192008769389736eaba1bf967"
+  },
+  "baseline": "4e6f0ebc06e348c8a52f0a94823ff1e67101e764",
+  "changed": [
+    "manifest.json",
+    "notices.txt"
+  ],
+  "configuration": {
+    "bytes": 292,
+    "sha256": "7f54b58223c2f9fd5cf5884d14361a561d84e8f1b83613ff714e5066d8183a94"
+  },
+  "deployment": "HOLD",
+  "provider_only": {
+    "_headers": {
+      "bytes": 585,
+      "sha256": "9ea97be6498bca66fce27fa1ec15a8c9ac50697f1b3d5f81750651cdadad98bb"
+    }
+  },
+  "public": {
+    "404.html": {
+      "bytes": 892,
+      "sha256": "e7b9a6b15b47e650f9dae550a77406bf9b6f9186f7fbd4265b91c294139da42c"
+    },
+    "collection/544320.webp.js": {
+      "bytes": 1015180,
+      "sha256": "f85ad6ef63c2d4a0aa14343699889ca243d0dce97e0f0a86ba299b4cd80c5d4e"
+    },
+    "en-ISic000503-sources.html": {
+      "bytes": 4429,
+      "sha256": "e10331621746e187d3246945ec30bdba76826aa250b0ca76cfe9cb5774fecf3a"
+    },
+    "en-ISic000503.html": {
+      "bytes": 4415,
+      "sha256": "1825d727e7630b7d1a01d27b645c504886ea789b0fa74dd9ee1cca95bf73aa99"
+    },
+    "en-ISic000545-sources.html": {
+      "bytes": 4458,
+      "sha256": "a141a0f91fb2d82ee58fc692dff41565b4e1a1ced1b0c71d41e9936ed2f16093"
+    },
+    "en-ISic000545.html": {
+      "bytes": 3540,
+      "sha256": "95747c3a1bd7c17b7ed777194604cafb84450413775e4df58cc411dcb79f6a1d"
+    },
+    "en-academy.html": {
+      "bytes": 2253,
+      "sha256": "980e48f93780c755b195c66655167bce3f0b70c66fcfa2fec9dab56c683a6b0c"
+    },
+    "en-km-r0-c11-sources.html": {
+      "bytes": 4930,
+      "sha256": "dc1c306791fbc2536081bcdf83a13a1280f31c4c1cb15bda57115ff8ce2e43e5"
+    },
+    "en-km-r0-c11.html": {
+      "bytes": 5782,
+      "sha256": "532538aeff169e2af3b2321f06c8de2b9ea39c76b179203edae9ed13ab786a26"
+    },
+    "en-km-r0-c22-sources.html": {
+      "bytes": 4930,
+      "sha256": "8537cf6832e12d66f556db068e51134836342ce025a4880a0af42bcc7ec4eb0d"
+    },
+    "en-km-r0-c22.html": {
+      "bytes": 5781,
+      "sha256": "1e5b7d1027a679e205a39b9921b8e7530b33d395e90e77792993965e4db310a8"
+    },
+    "en-km-r0-c29-sources.html": {
+      "bytes": 4930,
+      "sha256": "4c5ac699dbdf08d8d3ffcf7fa46e59df9177b7cb0a443a34fd67c86d75e2bfb5"
+    },
+    "en-km-r0-c29.html": {
+      "bytes": 5781,
+      "sha256": "7b68878c9bb16b79248e008e1854661649d03eeedaa0b99d09285a84abf7ca81"
+    },
+    "en-methods.html": {
+      "bytes": 10368,
+      "sha256": "4ced9b0b7e8142b4298cc60d0ea877e762fd8f1cffea361124111a470127e6e3"
+    },
+    "en-museum.html": {
+      "bytes": 8738,
+      "sha256": "07ba39ba5332b8a7d6a6cfbd736cc12215bfbb2c5b80541c3d78b55760642767"
+    },
+    "evidence/mark.svg": {
+      "bytes": 290,
+      "sha256": "484cc972b918aacf79946a13ab9458455901645219a839098be68dfd16099e60"
+    },
+    "evidence/museum.js": {
+      "bytes": 4915,
+      "sha256": "1b3f9eea885b9054427a73268384fa8cdbf06af2fccfafaa0ac1fb94e97776d7"
+    },
+    "evidence/plate.png.js": {
+      "bytes": 190475,
+      "sha256": "42d6bd8daa2996269e640940dcc2902e5d7371817255d16d976d19947921352b"
+    },
+    "evidence/site.css": {
+      "bytes": 213425,
+      "sha256": "56bfb01bbcd8b11b66f57ef9f8cf4ffe5bf240f3712352e84a62adef2ef91c7d"
+    },
+    "evidence/site.js": {
+      "bytes": 3695,
+      "sha256": "c78bea7bebc4a9c150915e197f1dccecf8b1ad615b6604f5de7ec8e232e004fc"
+    },
+    "ibm-plex-sans.txt": {
+      "bytes": 4429,
+      "sha256": "d0283623ef57e722fd0eb688a8041589670c608ab780cd3612d06ba6f153d3fd"
+    },
+    "index.html": {
+      "bytes": 4008,
+      "sha256": "60c669374e25a86e5b745611bab33f6cbfce1c3a85aef991a2c87602cb1489c6"
+    },
+    "manifest.json": {
+      "bytes": 9936,
+      "sha256": "100a96f07c8dd287103247b068858838286ee6b7e938dc5d7bee3874f2e4a3ef"
+    },
+    "notices.txt": {
+      "bytes": 3412,
+      "sha256": "fdb3216979b1b0bea1200c4f48fa87cfef2a4175c2b329031231858d24bf41a3"
+    },
+    "ru-ISic000503-sources.html": {
+      "bytes": 5011,
+      "sha256": "1e4163c4249d7e72358364dd3cc8906482c9c5e621329e748ccf2e43bf806986"
+    },
+    "ru-ISic000503.html": {
+      "bytes": 5284,
+      "sha256": "919066391b0f5974d9e99286ea6503b26f4a8135520718a064d59264dfd08249"
+    },
+    "ru-ISic000545-sources.html": {
+      "bytes": 5040,
+      "sha256": "d74ef925540a31ed7c614cf2c70839c70d101a719d6e6f252a0cd507c51cfa4e"
+    },
+    "ru-ISic000545.html": {
+      "bytes": 4447,
+      "sha256": "9d03045b65bcadeac027ed5e6007cb167eb5e43fd81668fe73b91fe7b4647111"
+    },
+    "ru-academy.html": {
+      "bytes": 2598,
+      "sha256": "6402b5b914ce672fdb55b6a544e29ff9fbfcd26924257aa788ce9bb7430cfc50"
+    },
+    "ru-km-r0-c11-sources.html": {
+      "bytes": 5576,
+      "sha256": "526c37fff5ffb38e555a6ab50115e58796e29bda6a7a88a07c74828f8d3ab290"
+    },
+    "ru-km-r0-c11.html": {
+      "bytes": 6642,
+      "sha256": "2d29df4390c422893993ae7f2e4f21c2f4e2203256c5cf24c046a368c3719f16"
+    },
+    "ru-km-r0-c22-sources.html": {
+      "bytes": 5576,
+      "sha256": "d462c8de45ddfe49a41226d3ecc6269d205bbf71be58b8ffb7e3515e668bc99f"
+    },
+    "ru-km-r0-c22.html": {
+      "bytes": 6661,
+      "sha256": "abe6ffb7662c3301be5270cbff871c7f40c0198ab4d887413286528321c1ba62"
+    },
+    "ru-km-r0-c29-sources.html": {
+      "bytes": 5576,
+      "sha256": "109ea9141446dd330dc00214b069eb90a4dd5ca938e3b28673040742b434fe08"
+    },
+    "ru-km-r0-c29.html": {
+      "bytes": 6661,
+      "sha256": "a29b52b96bba3df68c0f0bf306d76fe2b3a833a34e7d6f1c792667160fdb3c31"
+    },
+    "ru-methods.html": {
+      "bytes": 13067,
+      "sha256": "3b1ba1d5ffb3c321ef577d7bbcad95d58120537d80ac7c93d32e78ddd764cb57"
+    },
+    "ru-museum.html": {
+      "bytes": 10602,
+      "sha256": "790b46978c728231e1e6dcb0d49e7b26eb3e002be9926a0b93ca33076e4ed02b"
+    },
+    "ru.html": {
+      "bytes": 5138,
+      "sha256": "5fe7a63748f1276040065abe0944994d3d28c9ba72296a561acd11e0013d63ae"
+    },
+    "source-serif-4.txt": {
+      "bytes": 4314,
+      "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3"
+    },
+    "uz-ISic000503-sources.html": {
+      "bytes": 4436,
+      "sha256": "0ac93e96c143ae9b9fb726cbb3682df193e9b65f3445fb5364948b97f28ec98f"
+    },
+    "uz-ISic000503.html": {
+      "bytes": 4449,
+      "sha256": "f66b878d38eb2ad6b99f58e642996ae2cb990dfacaa4346fc9e2ffc5514a7e92"
+    },
+    "uz-ISic000545-sources.html": {
+      "bytes": 4465,
+      "sha256": "6c133f2e76f39a487f5b5a432c68487abe0b5f8ed2c47d2b0ba69044b5fc91be"
+    },
+    "uz-ISic000545.html": {
+      "bytes": 3547,
+      "sha256": "ff31350ab3fa96e3c485917a2a71a8f5cd9ff451a0c2746f7facf6ace6a1ce5b"
+    },
+    "uz-academy.html": {
+      "bytes": 2306,
+      "sha256": "ba71b4597a2894cba739c16fabc94752228b035d2ef53a5a881a30281bf35644"
+    },
+    "uz-km-r0-c11-sources.html": {
+      "bytes": 4936,
+      "sha256": "848a66c3aad081932a5845fff63f6bba07678702ccbeaaecd841dcaf1826d033"
+    },
+    "uz-km-r0-c11.html": {
+      "bytes": 5808,
+      "sha256": "6fb3aaf4eb252655957ac0e43ee5b0ee6ca76330b7f77e3579020ebae0ec1078"
+    },
+    "uz-km-r0-c22-sources.html": {
+      "bytes": 4936,
+      "sha256": "92a2fe01b3e909da22fc361710f24bece2cf9269bc1fd55a8d9b6da341a4d92f"
+    },
+    "uz-km-r0-c22.html": {
+      "bytes": 5818,
+      "sha256": "044cc6c9f5291786c08aaf47c58fd7ba469af9f7083308428cccac5edacb46c2"
+    },
+    "uz-km-r0-c29-sources.html": {
+      "bytes": 4936,
+      "sha256": "4e434e880b1411ba19f5aaae2dc9dac47c4eda7f0d6f59e223a2891a40a37fca"
+    },
+    "uz-km-r0-c29.html": {
+      "bytes": 5818,
+      "sha256": "4ce6ffc5331fdfa7a7e52544e136718a229516a6a01608de5a83487ae228949a"
+    },
+    "uz-methods.html": {
+      "bytes": 10773,
+      "sha256": "76959e8b1e4867dea3010f5d9f1cbefeda2fc221c450ae47c0c9865141aaee3a"
+    },
+    "uz-museum.html": {
+      "bytes": 8862,
+      "sha256": "079387448927596d8d05a851cdbd45b1c84fb6c1653183e9acc73599bf1b7559"
+    },
+    "uz.html": {
+      "bytes": 4097,
+      "sha256": "ed9cff91e2868b677e058871206e5ebc867ad302a92a16ebd246afd3c41221cc"
+    }
+  }
+}

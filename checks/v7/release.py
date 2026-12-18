@@ -15,8 +15,8 @@ ZIP_SHA = "10df2f35ab0c75928288fe7c44220da7f5e4256eb0f303b06b90b5f88fdd1ba8"
 REVIEW_SHA = "a72a16356f39fb7471e98131f0f3286cffcb1d2fdff30509b961590940409356"
 CONFIG = Path(__file__).with_name("assets.json")
 CONFIG_SHA = "7f54b58223c2f9fd5cf5884d14361a561d84e8f1b83613ff714e5066d8183a94"
-# No runtime override. BOSH must record the decision and reviewed text in Git.
-APPROVED_NOTICE_SHA = None
+# Owner scope recorded at #22 issuecomment-7833800910. No upload authority.
+APPROVED_NOTICE_SHA = "ea681524b05cb8d093ef884caf2489d18dbc34990df5ed874c938f7c63d3eb39"
 CREDITS = b"The Metropolitan Museum of Art, New York."
 
 
@@ -37,7 +37,7 @@ def read_host(path):
 def derivative(source):
     """Apply only a reviewed front notice. Preserve third-party credits and science."""
     if not APPROVED_NOTICE_SHA:
-        raise ValueError("HOLD: missing owner/BOSH software notice approval")
+        raise ValueError("HOLD: missing owner software notice pin")
     notice = Path(__file__).with_name("approved-notice.txt").read_bytes()
     if sha(notice) != APPROVED_NOTICE_SHA or not notice.decode().strip():
         raise ValueError("Unreviewed software notice")
@@ -52,6 +52,9 @@ def derivative(source):
     manifest["format"] = "sel.assets.v7"
     manifest["parent_zip_sha256"] = ZIP_SHA
     manifest["review"] = "HOLD"
+    manifest["review_scope"] = (
+        "Scientific claims. Release decisions are recorded separately."
+    )
     files["manifest.json"] = encode(manifest)
     return files
 
