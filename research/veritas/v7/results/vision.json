@@ -1,0 +1,254 @@
+{
+  "failures": [
+    "coverage",
+    "tiles"
+  ],
+  "inventory_digest": "aa16c9fbe692f9cf74b051fa9a871145ef0b8b6c0df283fd41fd026f527cf681",
+  "matrix_digest": "d9ae5fa1631667526aac96fff7ea6b868347f8cdcba367730512d012c0cdd67b",
+  "release": "HOLD",
+  "scores": {
+    "oriented": {
+      "absent": {
+        "coverage": [
+          0,
+          26,
+          [
+            0.0,
+            0.12873
+          ]
+        ],
+        "error": [
+          0,
+          0,
+          null
+        ],
+        "hits": 0,
+        "ties": 20
+      },
+      "rotation": {
+        "coverage": [
+          26,
+          26,
+          [
+            0.87127,
+            1.0
+          ]
+        ],
+        "error": [
+          0,
+          26,
+          [
+            0.0,
+            0.12873
+          ]
+        ],
+        "hits": 26,
+        "ties": 0
+      },
+      "tiles": {
+        "coverage": [
+          4,
+          26,
+          [
+            0.0615,
+            0.33531
+          ]
+        ],
+        "error": [
+          4,
+          4,
+          [
+            0.51011,
+            1.0
+          ]
+        ],
+        "hits": 0,
+        "ties": 17
+      },
+      "view": {
+        "coverage": [
+          7,
+          26,
+          [
+            0.13704,
+            0.46083
+          ]
+        ],
+        "error": [
+          0,
+          7,
+          [
+            0.0,
+            0.35433
+          ]
+        ],
+        "hits": 9,
+        "ties": 14
+      }
+    },
+    "reset": {
+      "absent": {
+        "coverage": [
+          0,
+          26,
+          [
+            0.0,
+            0.12873
+          ]
+        ],
+        "error": [
+          0,
+          0,
+          null
+        ],
+        "hits": 0,
+        "ties": 19
+      },
+      "rotation": {
+        "coverage": [
+          1,
+          26,
+          [
+            0.00682,
+            0.18893
+          ]
+        ],
+        "error": [
+          0,
+          1,
+          [
+            0.0,
+            0.79345
+          ]
+        ],
+        "hits": 1,
+        "ties": 22
+      },
+      "tiles": {
+        "coverage": [
+          4,
+          26,
+          [
+            0.0615,
+            0.33531
+          ]
+        ],
+        "error": [
+          4,
+          4,
+          [
+            0.51011,
+            1.0
+          ]
+        ],
+        "hits": 0,
+        "ties": 18
+      },
+      "view": {
+        "coverage": [
+          7,
+          26,
+          [
+            0.13704,
+            0.46083
+          ]
+        ],
+        "error": [
+          0,
+          7,
+          [
+            0.0,
+            0.35433
+          ]
+        ],
+        "hits": 12,
+        "ties": 9
+      }
+    },
+    "upright": {
+      "absent": {
+        "coverage": [
+          1,
+          26,
+          [
+            0.00682,
+            0.18893
+          ]
+        ],
+        "error": [
+          1,
+          1,
+          [
+            0.20655,
+            1.0
+          ]
+        ],
+        "hits": 0,
+        "ties": 22
+      },
+      "rotation": {
+        "coverage": [
+          0,
+          26,
+          [
+            0.0,
+            0.12873
+          ]
+        ],
+        "error": [
+          0,
+          0,
+          null
+        ],
+        "hits": 1,
+        "ties": 20
+      },
+      "tiles": {
+        "coverage": [
+          1,
+          26,
+          [
+            0.00682,
+            0.18893
+          ]
+        ],
+        "error": [
+          1,
+          1,
+          [
+            0.20655,
+            1.0
+          ]
+        ],
+        "hits": 0,
+        "ties": 16
+      },
+      "view": {
+        "coverage": [
+          5,
+          26,
+          [
+            0.08507,
+            0.37876
+          ]
+        ],
+        "error": [
+          1,
+          5,
+          [
+            0.03622,
+            0.62447
+          ]
+        ],
+        "hits": 11,
+        "ties": 13
+      }
+    }
+  },
+  "screen": "HOLD",
+  "skipped": {
+    "metadata unavailable": 1,
+    "no pair": 6,
+    "rights": 7
+  }
+}
