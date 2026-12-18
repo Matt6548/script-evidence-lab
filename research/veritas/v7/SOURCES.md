@@ -1,6 +1,6 @@
 # Attribution, use and limitations
 
-Internal scientific review. No distribution of a new dataset, images, descriptors, trained weights, visitor materials or software binaries. The project owner's software rights decision remains open. Rights of the releases, research inputs and installed dependencies must be assessed separately.
+Internal scientific review. No distribution of a new dataset, images, descriptors, trained weights, visitor materials or software binaries. The [owner’s decision](https://github.com/Matt6548/script-evidence-lab/issues/22#issuecomment-7833800910) limits the preview software to official website display and loading into the browser. No general software license, research redistribution or deployment authorization is implied. Rights of the releases, research inputs and installed dependencies must be assessed separately.
 
 ## Editorial source
 

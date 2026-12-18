@@ -44,15 +44,26 @@ The supported run and fresh checkout reproduced five files byte for byte. The tw
 
 ## Optional educational content audit
 
-Use the actual private copies and absolute path variables HOST_ZIP and PRIVATE_LESSON. This optional audit is independent of V7 research inputs and requires only Python's standard library.
+Use the actual private copies and absolute path variables HOST_ZIP (#24), PRIVATE_LESSON and CANDIDATE (#27). This optional audit is independent of V7 research inputs and requires only Python's standard library.
 
 ~~~bash
-python -BS preview7.py "$HOST_ZIP" "$PRIVATE_LESSON"
+python -BS preview7.py "$HOST_ZIP" "$PRIVATE_LESSON" "$CANDIDATE"
 ~~~
 
 | Input | SHA-256 |
 | --- | --- |
 | ASTRA #24 host ZIP | 10df2f35ab0c75928288fe7c44220da7f5e4256eb0f303b06b90b5f88fdd1ba8 |
+| ASTRA #27 candidate | 912370aaec9d1cbb4bbd0899afa12dfe2ad82d4192008769389736eaba1bf967 |
 | Private lesson | 835cf4cc7083894d1d6fec608adf3da6b1cf3b58e4e334642d564eceed6cc2ec |
 
 The checker deliberately rejects different bytes. The V3 educational counts are independent of the V7 experiments. Do not add these research files, checks, caches or lesson to the hosting tree.
+
+
+The independent static content check above supplements the engineering audit. In a separate #27 checkout at 33d13ade3f792625ce82b2f928cc47aef7f03d80 run the following without any provider commands.
+
+~~~bash
+python -BS -m checks.v7.audit "$HOST_ZIP" "$CANDIDATE"
+sha256sum checks/v7/assets.json docs/v7/review.json
+~~~
+
+Verified config SHA-256 7f54b58223c2f9fd5cf5884d14361a561d84e8f1b83613ff714e5066d8183a94 and review SHA-256 2c15dd7c4d4e26225b7f748bdc9d21ed26dc0cc506da462e4064feb168ccafd1. No browser or provider test by VERITAS.

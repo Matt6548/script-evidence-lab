@@ -1,4 +1,4 @@
-"""Cross-check the actual V6 deliverables against raw V3 scores, without a browser."""
+"""Cross-check the actual V6 and V7 deliverables against raw V3 scores, without a browser."""
 
 import hashlib
 import json
@@ -10,6 +10,7 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent.parent / "preview/results"
 HOST = "10df2f35ab0c75928288fe7c44220da7f5e4256eb0f303b06b90b5f88fdd1ba8"
+CANDIDATE = "912370aaec9d1cbb4bbd0899afa12dfe2ad82d4192008769389736eaba1bf967"
 LESSON = "835cf4cc7083894d1d6fec608adf3da6b1cf3b58e4e334642d564eceed6cc2ec"
 REV = "6d942c2bd601cb127089aed2379b3b4fc54e8d56"
 
@@ -103,7 +104,7 @@ def check(content, fractions, exclusive):
         )
 
 
-def audit(host, lesson):
+def audit(host, lesson, candidate=None):
     for path, pin in [(host, HOST), (lesson, LESSON)]:
         require(
             hashlib.sha256(path.read_bytes()).hexdigest() == pin, "unexpected artifact"
@@ -116,6 +117,39 @@ def audit(host, lesson):
         )
         for lang in ("en", "ru", "uz"):
             check(z.read(lang + "-methods.html").decode(), fractions, pairs)
+    if candidate is not None:
+        require(
+            hashlib.sha256(candidate.read_bytes()).hexdigest() == CANDIDATE,
+            "unexpected V7",
+        )
+        with ZipFile(host) as old, ZipFile(candidate) as new:
+            require(
+                len(old.namelist())
+                == len(new.namelist())
+                == len(set(old.namelist()))
+                == 54
+                and set(old.namelist()) == set(new.namelist()),
+                "inventory",
+            )
+            require(
+                {k for k in old.namelist() if old.read(k) != new.read(k)}
+                == {"manifest.json", "notices.txt"},
+                "payload drift",
+            )
+            anchor = b"The Metropolitan Museum of Art, New York."
+            old_credit = old.read("notices.txt").partition(anchor)
+            new_credit = new.read("notices.txt").partition(anchor)
+            require(old_credit[1] and old_credit[1:] == new_credit[1:], "credit drift")
+            meta7 = json.loads(new.read("manifest.json"))
+            require(
+                meta7["review"] == "HOLD"
+                and meta7["parent_zip_sha256"] == HOST
+                and meta7["comparison_revision"] == REV
+                and meta7["links"] == meta["links"],
+                "V7 manifest",
+            )
+            for lang in ("en", "ru", "uz"):
+                check(new.read(lang + "-methods.html").decode(), fractions, pairs)
     embedded = json.loads(
         re.search(r"const records = (.+);", lesson.read_text(encoding="utf8"))[1]
     )
@@ -124,6 +158,7 @@ def audit(host, lesson):
         "fractions_per_language": len(fractions),
         "exclusive_pairs_per_language": len(pairs),
         "languages": 3,
+        "candidate_checked": candidate is not None,
         "lesson": counts,
         "release": "HOLD",
     }
